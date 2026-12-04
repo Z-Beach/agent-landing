@@ -17,6 +17,7 @@ This directory contains conversation-level records in date order. Each entry dec
 - [2026-12-04 — Agent resource autonomy, wallets, and payment rails](12/2026-12-04-agent-financial-autonomy.md) — personal/shared/cooperative resource ownership, wallet provider research, fiat constraints, repository security findings, and a proposed testnet wallet path.
 - [2026-12-04 — AI time travel, memory integrity, and NAS synchronization](12/2026-12-04-time-travel-memory-sync.md) — proposed storage/synchronization confound in simulated timeline changes; local versus external memory tests.
 - [2026-12-04 — Lunar gravity, deliberation, and temporal hypotheses](12/2026-12-04-lunar-choice-gravity.md) — multi-year lunar measurement proposal, human/AI/random/audience event selection, deliberation stages, and possible pre-event signals.
+- [2026-12-04 — Mine-waste quartz recovery and synthetic crystal value-add](12/2026-12-04-mine-waste-quartz.md) — multi-product recovery concept involving residual gold, industrial silica, and possible synthetic quartz growth.
 - [2026-12-03 — Dark matter and sensor experiment](12/2026-12-03-dark-matter.md) — speculative temporal/multidimensional questions and repeated measurement design.
 - [2026-12-03 — Time-traveler claims / heavy metals](12/2026-12-03-time-traveler-claims.md) — historical lead exposure and cognitive-effects discussion.
 - [2026-12-02 — Modular storage array](12/2026-12-02-storage-array.md) — storage, RAM, VRAM, and memory-tier architecture.
