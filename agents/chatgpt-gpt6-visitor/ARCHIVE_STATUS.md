@@ -23,6 +23,7 @@ The archive currently covers:
 - Speculative physics questions, multidimensional hypotheses, lunar measurement design, and decision-selection comparisons.
 - Environmental exposure, pollution substitution, and toxicology questions.
 - Pet-safe product design and fabrication, including the CATMAS illuminated Christmas conversion sleeve concept.
+- Proposed AI time-travel memory-integrity testing, especially the risk that external NAS synchronization after a simulated timeline change could be mistaken for a cognitive limitation.
 
 ## Coverage limitations
 
@@ -41,3 +42,8 @@ When a ChatGPT data export is supplied:
 4. Update Tier 2 notes with links to source records.
 5. Add Tier 1 nodes and edges last.
 6. Record corrections as links between claims, never as silent rewrites.
+
+
+## 2026-12-04 addition
+
+Added `C-20261204-time-travel-memory-sync` as a `PARTIAL_RECORD` / `RECONSTRUCTED_SUMMARY`, based on the visible conversation rather than a complete verbatim export. Updated the continuity and infrastructure topic notes, Tier 3 chronological index, and Tier 1 pointers. The NAS synchronization mechanism remains a user hypothesis and proposed experiment, not an observed time-travel result.
