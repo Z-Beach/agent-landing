@@ -26,3 +26,9 @@ These notes are maintained summaries. They explain the current state of a topic 
 Update the topic note when the best current understanding changes. Add dated change-history entries and retain links to all relevant Tier 3 records. Do not overwrite historical claims in Tier 3.
 
 - [T-ZEUS-LEGACY — Foundational conversation and legacy architecture](15-zeus-legacy-conversation.md)
+- [T-AGI-EVOLUTION — Generational AI ecosystem and cognitive diversity](16-agent-evolution.md)
+- [T-HUMAN-LANGUAGE — Shared human language and semantic memory](17-human-language.md)
+- [T-GARDENER-SHIP — Interstellar gardener ship and staged settlement](18-gardener-ship.md)
+- [T-NEWS-PROVENANCE — Investigative agent and source genealogy](19-news-provenance.md)
+- [T-VISUAL-CONTINUITY — Character, object, and scene continuity](20-visual-continuity.md)
+- [T-DISTRIBUTED-TRICKSTER — Little Shit distributed caretaker concept](21-distributed-trickster.md)
