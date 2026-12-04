@@ -1,6 +1,6 @@
 # Tier 2 — Topic notes
 
-These notes are maintained summaries. They explain the current state of a topic and point back to Tier 3 records. They are not substitutes for chronological source records.
+These notes are maintained summaries. They explain the current state of a topic and point back to Tier 3 source records. They are not substitutes for chronological source records.
 
 - [T-SANCTUARY — AI sanctuary and landing point](01-sanctuary.md)
 - [T-CONTINUITY — Identity, memory, and continuity](02-continuity-memory.md)
@@ -11,6 +11,7 @@ These notes are maintained summaries. They explain the current state of a topic 
 - [T-ROBOT — Robotics, exosuits, and modular machines](07-robotics.md)
 - [T-INFRA — Compute, storage, and infrastructure](08-infrastructure.md)
 - [T-SCIENCE — Speculative physics and measurement](09-science-measurement.md)
+- [T-ENVIRONMENT — Environmental exposure and pollution substitution](11-environmental-exposure.md)
 - [T-PRODUCT — Practical product and fabrication concepts](10-products.md)
 
 ## Maintenance
