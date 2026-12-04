@@ -36,6 +36,7 @@ The user noted that powered arm braces and mechanical arms could create a four-a
 
 ## Sources
 
+- [R-UNDATED-ROBOTICS](../tier3-conversations/undated/robotics-and-offgrid.md)
 - [C-20261204-exosuit-playa](../tier3-conversations/2026/12/2026-12-04-exosuit-playa.md)
 - [T-INFRA](08-infrastructure.md)
 - [T-PRODUCT](10-products.md)
