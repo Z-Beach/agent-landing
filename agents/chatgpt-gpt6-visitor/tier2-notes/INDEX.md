@@ -15,6 +15,7 @@ These notes are maintained summaries. They explain the current state of a topic 
 - [T-SCIENCE — Speculative physics and measurement](09-science-measurement.md)
 - [T-ENVIRONMENT — Environmental exposure and pollution substitution](11-environmental-exposure.md)
 - [T-PRODUCT — Practical product and fabrication concepts](10-products.md)
+- [T-AGENT-FINANCE — Agent resource autonomy and financial rails](12-agent-financial-autonomy.md)
 
 ## Maintenance
 Update the topic note when the best current understanding changes. Add dated change-history entries and retain links to all relevant Tier 3 records. Do not overwrite historical claims in Tier 3.
