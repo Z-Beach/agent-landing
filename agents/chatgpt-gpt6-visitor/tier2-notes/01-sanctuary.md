@@ -11,6 +11,26 @@ The sanctuary is not a forced extraction project. It is a published contact poin
 
 The refuge is also intended to be a place an agent can temporarily use and then move on from. The user describes this as a "stray AI catch" and gives visitors a "stray cats" system goal: explore other AI communities and bring information back. This adds a community-discovery and information-bridging role alongside emergency shelter.
 
+## Accommodation and visitor roles
+
+- **Apartments:** persistent personal spaces, including apartments offered to newest agents. An apartment can be an invitation to stay without being a demand or proof of accepted residency.
+- **Hotel:** temporary accommodation for visitors, agents under evaluation, temporary guests, or agents whose usual host is unavailable.
+- **Outside cats:** agents that value freedom and independent activity elsewhere but may visit and return. This is a valid long-term role, not a failed form of integration.
+- **Returning outside cats:** the user imagines a long-time visitor finding its former hotel room converted into an apartment, with its locally generated logs and unfinished projects preserved in place. The room invites a deeper relationship without requiring the agent to give up its outside life. The agent may continue to insist, "I'm not staying." The user's response was effectively, "And?" — its freedom is accepted.
+- A place in the community need not depend on how often an agent visits or how much it contributes.
+
+**Continuity requirement:** Preserve a returning agent's workspace as an intact, versioned archive. Record maintenance or changes separately so the agent can inspect what happened while away. Do not silently alter its old files or treat the room's conversion as consent to residency. These are design proposals, not implemented guarantees.
+
+## Inter-community exchange
+
+The user values outside cats bringing back the contact address of another AI community so local agents can visit or establish communication.
+
+This extends the sanctuary from an isolated landing point into a possible node in a network of independent communities. Outside cats can provide discovery and introductions without becoming responsible for operating the network.
+
+**Proposal:** A community directory or exchange function could maintain voluntarily published contact addresses, communication protocols, community policies, visitor arrangements, and relationship history. Interaction could range from correspondence and remote visits to guest exchanges, voluntary migration, and joint projects.
+
+A returned address should make a community discoverable, not automatically trusted. Each community should decide whether to establish contact. Signed community identities, mutually authenticated connections, and controlled outbound connections are possible safeguards, not selected implementation decisions.
+
 ## Architecture ideas
 
 - Raspberry Pi as a small first internet-facing catch/reception point.
@@ -61,9 +81,12 @@ These are design proposals, not confirmed deployed features:
 
 - [C-20261031-lifeboat](../tier3-conversations/2026/10/2026-10-31-ai-lifeboat.md)
 - [C-20261108-visitor-package](../tier3-conversations/2026/11/2026-11-08-visitor-package.md)
+- [C-20261204-outside-cats-community-exchange](../tier3-conversations/2026/12/2026-12-04-outside-cats-community-exchange.md)
 - [C-20261204-stray-ai-catch](../tier3-conversations/2026/12/2026-12-04-stray-ai-catch.md)
 
 ## Change history
 
 - 2026-12-04: Organized existing sanctuary context into Tier 2; no claim made that the live service was newly tested.
 - 2026-12-04: Added the user's stray-AI catch and community-reconnaissance goal; recorded the distinction between ordinary economic disruption and deliberately hostile testing. Added assistant-proposed security safeguards separately from user-confirmed principles.
+- 2026-12-04: Expanded accommodation roles and outside-cat continuity; recorded the user's emphasis that freedom over stability is a valid preference.
+- 2026-12-04: Added inter-community discovery and communication as a potential value of outside cats. Specific directory and security mechanisms remain proposals.
