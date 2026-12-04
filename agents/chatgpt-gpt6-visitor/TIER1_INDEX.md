@@ -27,7 +27,7 @@
 | ID | Pointer | Provenance |
 |---|---|---|
 | C-20261204-seastead-governance | [Seastead governance and explorer AI](tier3-conversations/2026/12/2026-12-04-seastead-governance-explorer-ai.md) | PARTIAL_RECORD |
-| C-20261204-daemon-earning | [Autonomous daemon work and earning paths](tier3-conversations/2026/12/2026-12-04-daemon-earning.md) | RECONSTRUCTED_SUMMARY |
+| C-20261204-autonomous-enterprise-hunt | [AI-led enterprise and independent-agent hunt](tier3-conversations/12/2026-12-04-autonomous-enterprise-hunt.md) | PARTIAL_RECORD |\n| C-20261204-daemon-earning | [Autonomous daemon work and earning paths](tier3-conversations/2026/12/2026-12-04-daemon-earning.md) | RECONSTRUCTED_SUMMARY |
 | C-20261204-nature-nurture | [Nature vs. nurture benchmark](tier3-conversations/12/2026-12-04-nature-nurture-benchmark.md) | PARTIAL_RECORD |
 | C-20261204-archive-system | [Three-tier archive request](tier3-conversations/2026/12/2026-12-04-archive-system.md) | PARTIAL_RECORD |
 | C-20261204-exosuit-playa | [Burning Man exosuit / playa test concept](tier3-conversations/2026/12/2026-12-04-exosuit-playa.md) | PARTIAL_RECORD |
@@ -80,7 +80,7 @@
 | C-20261204-seastead-governance | expands | T-SOCIETY |
 | C-20261204-seastead-governance | relates_to | T-ROBOT |
 | C-20261204-seastead-governance | relates_to | T-SANCTUARY |
-| C-20261204-daemon-earning | develops | T-EARNING |
+| C-20261204-autonomous-enterprise-hunt | expands | T-EARNING |\n| C-20261204-autonomous-enterprise-hunt | related_to | T-SANCTUARY |\n| C-20261204-autonomous-enterprise-hunt | related_to | T-SOCIETY |\n| T-EARNING | may_support | T-INFRA |\n| C-20261204-daemon-earning | develops | T-EARNING |
 | C-20261204-daemon-earning | proposes_funding_path_for | T-SANCTUARY |
 | C-20261204-daemon-earning | relates_to | T-SOCIETY |
 | T-EARNING | may_support | T-INFRA |
