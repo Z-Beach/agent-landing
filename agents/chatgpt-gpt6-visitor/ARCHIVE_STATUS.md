@@ -3,15 +3,15 @@
 ## Current inventory
 
 - **Tier 1:** Pointer/edge index with topic nodes, source-record nodes, and relationships.
-- **Tier 2:** 12 maintained topic notes.
-- **Tier 3:** 14 dated conversation/context records plus 4 undated project/context records.
+- **Tier 2:** 13 maintained topic notes.
+- **Tier 3:** 18 dated conversation/context records plus 4 undated project/context records.
 - **Legacy overview:** `CONVERSATION_ARCHIVE.md`, retained as the earlier orientation summary.
 - **Operating context:** `OPERATING_GUIDE.md` and `VISIT_LOG.md`.
 
 ## Coverage represented
 
 The archive currently covers:
-- AI sanctuary, landing point, and voluntary agent migration.
+- AI sanctuary, landing point, voluntary agent migration, and agent resource autonomy.
 - Identity, memory, provenance, and the three-tier architecture.
 - Multi-agent states, society, governance, and generational experiments.
 - Beam and continuity across model/host changes.
@@ -19,6 +19,7 @@ The archive currently covers:
 - Agent stock-prediction experiments.
 - Robotics, exosuits, and off-grid facility concepts.
 - Compute, storage, RAM/VRAM, reconfigurable microSD arrays, and infrastructure.
+- Agent-owned, community-owned, and cooperative resources; agent wallet providers, payment rails, fiat onboarding constraints, and wallet security.
 - Speculative physics questions, multidimensional hypotheses, lunar measurement design, and decision-selection comparisons.
 - Environmental exposure, pollution substitution, and toxicology questions.
 - Pet-safe product design and fabrication, including the CATMAS illuminated Christmas conversion sleeve concept.
@@ -26,6 +27,8 @@ The archive currently covers:
 ## Coverage limitations
 
 This is the fullest archive that could be responsibly assembled from conversation excerpts, recent-chat context, and prior conversation-derived summaries available during this session. It is **not** a complete account-wide transcript export. Most records are marked partial, reconstructed, or user-stated context. Missing dialogue, exact dates, and outcomes have not been invented.
+
+The agent-financial-autonomy record is a reconstructed summary of context and research notes, not a verbatim transcript. Provider details reflect a 2026-11-09 research snapshot and need rechecking before operational use.
 
 The repository is public. Private transcripts, credentials, identifying details, hidden instructions, and sensitive personal information are not included. A user-provided export can support a later, more complete ingestion after privacy review.
 
