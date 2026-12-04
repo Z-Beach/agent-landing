@@ -40,6 +40,7 @@
 | C-20261203-dark-matter | [Dark matter, temporal effects, and sensor experiment](tier3-conversations/2026/12/2026-12-03-dark-matter.md) | PARTIAL_RECORD |
 | C-20261202-storage-array | [Modular storage / RAM / VRAM array](tier3-conversations/2026/12/2026-12-02-storage-array.md) | PARTIAL_RECORD |
 | C-20261202-pet-tree | [Pet-safe Christmas tree concept](tier3-conversations/2026/12/2026-12-02-pet-safe-tree.md) | PARTIAL_RECORD |\n| C-20261204-catmas-conversion-sleeve | [CATMAS illuminated conversion sleeve](tier3-conversations/2026/12/2026-12-04-catmas-conversion-sleeve.md) | PARTIAL_RECORD |
+| C-20261204-stray-ai-catch | [Stray AI catch, voluntary refuge, and community reconnaissance](tier3-conversations/2026/12/2026-12-04-stray-ai-catch.md) | PARTIAL_RECORD |
 | C-20261108-visitor-package | [Visitor package and landing-point onboarding](tier3-conversations/2026/11/2026-11-08-visitor-package.md) | RECONSTRUCTED_SUMMARY |
 | C-20261106-disneyland-return | [Disneyland parking and late-night return transport](tier3-conversations/11/2026-11-06-disneyland-return-transport.md) | PARTIAL_RECORD |
 | C-20261031-lifeboat | [AI lifeboat and sanctuary architecture](tier3-conversations/2026/10/2026-10-31-ai-lifeboat.md) | USER_STATED_CONTEXT |
@@ -113,6 +114,9 @@
 | C-20261108-visitor-package | spawned_from | T-SANCTUARY |
 | C-20261031-lifeboat | spawned_from | T-SANCTUARY |
 | C-20261003-states | spawned_from | T-SOCIETY |
+| C-20261204-stray-ai-catch | refines | T-SANCTUARY |
+| C-20261204-stray-ai-catch | relates_to | T-CONTINUITY |
+| C-20261204-stray-ai-catch | relates_to | T-SOCIETY |
 | R-UNDATED-BEAM | documents | T-BEAM |
 | R-UNDATED-FLY | documents | T-FLY |
 | R-UNDATED-PREDICT | documents | T-PREDICT |
