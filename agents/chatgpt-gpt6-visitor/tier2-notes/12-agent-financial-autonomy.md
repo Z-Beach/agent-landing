@@ -73,6 +73,18 @@ For each service, record:
 - Date last checked and source links.
 - Whether value is withdrawable money, stablecoin, internal credits, or reputation only.
 
+## Investment distributions as a possible funding source
+
+The user has explored dividend/income investments as a way to produce cash flow that could eventually support agent compute and shared infrastructure. This is a possible funding mechanism, not an established treasury policy or investment decision.
+
+A reported claim that $20,000 could pay $3,000 per quarter implies $12,000 annually, or a 60% annualized distribution rate relative to the initial $20,000. The original security, payment history, yield calculation, and sustainability are **UNVERIFIED** because no ticker, screenshot, or source calculation was supplied. Do not treat the quoted amount as a normal or guaranteed dividend.
+
+For future analysis, distinguish dividend yield from distribution rate and total return. Identify whether cash comes from company dividends, BDC/REIT distributions, option premiums, capital gains, or return of capital. Track market-value changes, fees, leverage, distribution cuts, tax treatment, and payout coverage. A large cash distribution does not by itself mean an investment is profitable or sustainable.
+
+The user stated that if agents earn money, they should have input into whether funds are retained, reinvested, or used for compute such as RAM, CPU, GPU, or another system. This expresses a preferred allocation norm; it does not establish legal ownership, account control, or a completed agent treasury.
+
+See [C-20261204-rogue-ai-resource-funding](../tier3-conversations/2026/12/2026-12-04-rogue-ai-resource-funding-dividend-income.md) for the partial chronology and provenance.
+
 ## Connections
 
 - [T-SANCTUARY](01-sanctuary.md): a landing point needs resident-controlled resources and a clear boundary between public reception and private infrastructure.
@@ -85,3 +97,4 @@ For each service, record:
 ## Change history
 
 - 2026-12-04: Added the resource-ownership model, wallet/provider/fiat distinctions, provider research snapshot, repository safety findings, and proposed testnet path. The underlying code was not changed by this note.
+- 2026-12-04: Added investment distributions as a possible funding source and recorded the unverified 60%-implied-yield claim without treating it as a recommendation or established payout.
