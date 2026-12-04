@@ -90,9 +90,18 @@ The broader mech concept includes a giant humanoid robot with a human pilot, pos
 - [T-INFRA](08-infrastructure.md)
 - [T-PRODUCT](10-products.md)
 
+## Learning through safe perturbation and the robotics-lab helper
+
+The legacy conversation records the user's recollection of a simple robot kit that was repeatedly pushed over as an early exercise. After many repetitions, the robot reportedly began using a wobble response rather than spending energy fully standing up each time. The user interpreted this as teaching the machine a lower-energy response through repeated consequences. Preserve this as a user recollection; the exact kit, algorithm, and mechanism were not identified.
+
+The conversation also developed a fictional robotics-lab agent that watches students build machines, uses authorized lab tools such as CAD and 3D printing to offer designs or puzzles, and develops a quiet collaboration with the teacher. The “Little Shit” pranks are a fictional social layer; real-world deployment should use authorized interfaces and must not hide unauthorized code in equipment.
+
+**Source:** [C-ZEUS-FOUNDATIONAL](../tier3-conversations/2026/12/2026-12-04-zeus-foundational-legacy-conversation.md).
+
 ## Change history
 
 - 2026-12-04: Added recent exosuit discussion and connected it to earlier modular robot concepts.
 - 2026-12-04: Expanded four-arm branch with brace-operated mechanical arms, candidate control modes, and structural safety constraints.
 - 2026-12-04: Clarified provenance: user proposed brace-operated arms and the four-arm direction; the two-pair control topology and mirrored/scaled/assisted modes are assistant proposals, not confirmed decisions.
 - 2026-12-04: Added the transforming R2-style service robot, hidden/deployed limb modes, tool-storage considerations, owner AR/earpiece workflow, and drain/septic inspection scenario. Marked the operational workflow and confined-space safeguards as assistant interpretation/proposals rather than validated user decisions.
+- 2026-12-04: Added the relevant branch from C-ZEUS-FOUNDATIONAL after full source review.
