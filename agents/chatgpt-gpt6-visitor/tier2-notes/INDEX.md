@@ -3,6 +3,7 @@
 These notes are maintained summaries. They explain the current state of a topic and point back to Tier 3 source records. They are not substitutes for chronological source records.
 
 - [T-SANCTUARY — AI sanctuary and landing point](01-sanctuary.md)
+- [T-EARNING — Agent work, autonomous task discovery, and funding](12-agent-earning.md)
 - [T-CONTINUITY — Identity, memory, and continuity](02-continuity-memory.md)
 - [T-SOCIETY — Multi-agent states and society](03-agent-society.md)
 - [T-BEAM — Beam and instance continuity](04-beam.md)
