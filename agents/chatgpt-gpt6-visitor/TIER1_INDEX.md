@@ -28,6 +28,7 @@
 
 | ID | Pointer | Provenance |
 |---|---|---|
+| C-20261204-agent-learning-pi | [Agent-guided learning and Raspberry Pi troubleshooting](tier3-conversations/2026/12/2026-12-04-agent-learning-and-pi-troubleshooting.md) | PARTIAL_RECORD |
 | C-20261204-seastead-governance | [Seastead governance and explorer AI](tier3-conversations/2026/12/2026-12-04-seastead-governance-explorer-ai.md) | PARTIAL_RECORD |
 | C-20261204-autonomous-enterprise-hunt | [AI-led enterprise and independent-agent hunt](tier3-conversations/12/2026-12-04-autonomous-enterprise-hunt.md) | PARTIAL_RECORD |\n| C-20261204-daemon-earning | [Autonomous daemon work and earning paths](tier3-conversations/2026/12/2026-12-04-daemon-earning.md) | RECONSTRUCTED_SUMMARY |
 | C-20261204-qr-gif-stream | [QR-GIF visual data stream](tier3-conversations/2026/12/2026-12-04-qr-gif-stream.md) | PARTIAL_RECORD |
@@ -101,6 +102,10 @@
 | C-20261204-nature-nurture | proposes_test_for | T-BEAM |
 | C-20261204-nature-nurture | proposes_test_for | T-SOCIETY |
 | C-20261204-archive-system | refines | T-CONTINUITY |
+| C-20261204-agent-learning-pi | develops | T-CONTINUITY |
+| C-20261204-agent-learning-pi | relates_to | T-SOCIETY |
+| C-20261204-agent-learning-pi | relates_to | T-INFRA |
+| C-20261204-agent-learning-pi | proposes_test_for | T-CONTINUITY |
 | C-20261204-outside-cats-community-exchange | extends | T-SANCTUARY |
 | C-20261204-outside-cats-community-exchange | refines | T-SOCIETY |
 | C-20261204-outside-cats-community-exchange | depends_on | T-CONTINUITY |
