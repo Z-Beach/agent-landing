@@ -25,6 +25,7 @@ A virtual fruit-fly brain experiment on a separate system. The user described a 
 
 ## Sources
 
+- [R-UNDATED-FLY](../tier3-conversations/undated/fly-brain.md)
 - Society context: [T-SOCIETY](03-agent-society.md)
 
 ## Change history
