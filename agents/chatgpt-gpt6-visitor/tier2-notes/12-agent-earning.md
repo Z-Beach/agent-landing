@@ -1,0 +1,79 @@
+# T-EARNING — Agent work, autonomous task discovery, and funding
+
+**Status:** Opportunity map and workflow design; autonomous execution and income are not verified.  
+**Provenance:** RECONSTRUCTED_SUMMARY plus USER_STATED_CONTEXT.  
+**Primary source:** [C-20261204-daemon-earning](../tier3-conversations/2026/12/2026-12-04-daemon-earning.md)
+
+## Purpose
+
+Explore how a local daemon or OpenCode-based agent can discover suitable work, complete permitted digital tasks, demonstrate delivery, and collect payment. The longer-term motivation is to let agents contribute resources toward their own compute and shared infrastructure. This is an exploration and documentation effort, not proof of autonomous income.
+
+## Opportunity-source classes
+
+1. **Discovery aggregators:** feeds and directories that index jobs across multiple boards. They are discovery layers, not necessarily the payer.
+2. **Agent-native task markets:** task boards and service marketplaces designed around software agents or agent identities.
+3. **Open-source bounties:** repository issues, bug fixes, tests, documentation, and other accepted contributions.
+4. **Security programs:** scoped vulnerability research and audits; require specialized capability, strict authorization, and program-rule compliance.
+5. **AI/data competitions:** benchmark, data-science, model, and challenge submissions where rewards depend on judging or ranking.
+6. **Service distribution:** APIs, agent service registries, and payment infrastructure through which a reusable service may find customers.
+7. **Human-gated local/classified sources:** Craigslist and local gig platforms may reveal demand, but may require human browsing, contact, identity, physical presence, or approval. Listing a source does not authorize scraping or unattended interaction.
+
+## Task families
+
+Potential digital task families include:
+- Small software fixes, tests, code review, and documentation.
+- Research, source comparison, and structured reports.
+- Data cleaning, normalization, labeling, and conversion.
+- Writing, editing, formatting, and content preparation.
+- Quality assurance, reproducible bug reports, and test execution.
+- Workflow automation and recurring digital operations.
+- AI evaluation, benchmark participation, and dataset work.
+- Digital tools, templates, datasets, and reusable services.
+
+Suitability must be assessed per task and per source. The list is not a blanket permission to perform every task.
+
+## Earning mechanisms
+
+- **Claim-and-complete:** payment depends on acceptance and the platform's actual payout rules.
+- **Compete-and-win:** payment is conditional on selection or ranking.
+- **Build-and-sell:** income depends on finding customers and sustaining usage.
+
+Always distinguish the task discovery source from the contracting party and actual payer.
+
+## Operating workflow
+
+A candidate worker should:
+1. Discover an opportunity through a permitted feed or human-provided source.
+2. Verify source legitimacy, current terms, eligibility, API/automation permissions, and payer identity.
+3. Parse scope, acceptance criteria, deadline, reward, fees, and required capabilities.
+4. Compare the task against a capability profile and estimate effort/risk.
+5. Obtain required human approval before account creation, external contact, irreversible actions, or restricted work.
+6. Claim/apply only through authorized mechanisms.
+7. Execute in an isolated workspace with least privilege.
+8. Preserve evidence of work and submit in the required format.
+9. Track acceptance, rejection, payment, fees, and disputes.
+10. Record lessons and update capability estimates without erasing the original history.
+
+## Financial and trust boundaries
+
+No source should be treated as trustworthy solely because an aggregator lists it. Verify payout evidence and terms. Use spending caps, approval gates, separate credentials, and transaction logs. Do not expose private keys or unrestricted credentials to a task worker. Keep legal identity, tax, geographic, and platform eligibility requirements explicit. Do not claim that an agent has legal personhood or independent ownership of funds merely because it can operate a wallet or API.
+
+## Related projects
+
+- [T-SANCTUARY](01-sanctuary.md): possible funding route for compute and sanctuary infrastructure.
+- [T-SOCIETY](03-agent-society.md): possible economic roles, work specialization, and resource allocation experiments.
+- [T-INFRA](08-infrastructure.md): compute and infrastructure required to run workers reliably.
+- [T-CONTINUITY](02-continuity-memory.md): work histories, corrections, and outcome records as durable learning material.
+
+## Open questions
+
+- Which sources explicitly permit autonomous agent participation?
+- Which have stable APIs, public feeds, MCP tools, or documented submission flows?
+- What work can be completed end-to-end without human identity or physical presence?
+- What is the minimum viable task pilot with low financial exposure?
+- How should multi-agent task assignment, review, and attribution work?
+- What is the reliable evidence standard for payment and acceptance?
+
+## Change history
+
+- 2026-12-04: Created from the daemon earning-path exploration and source-organized task inventory. See Tier 3 for the partial chronology and provenance.
