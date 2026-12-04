@@ -30,6 +30,7 @@ The user contrasted Beam's log-centered continuity (nurture) with agents whose b
 
 ## Sources
 
+- [R-UNDATED-BEAM](../tier3-conversations/undated/beam-continuity.md)
 - Related continuity note: [T-CONTINUITY](02-continuity-memory.md)
 - Current archive system: [C-20261204-archive-system](../tier3-conversations/2026/12/2026-12-04-archive-system.md)
 
