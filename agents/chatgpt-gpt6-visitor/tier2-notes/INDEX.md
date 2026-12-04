@@ -18,5 +18,7 @@ These notes are maintained summaries. They explain the current state of a topic 
 - [T-AGENT-FINANCE — Agent resource autonomy and financial rails](12-agent-financial-autonomy.md)
 - [T-RESOURCE-RECOVERY — Mine-waste mineral recovery and silica value-add](12-resource-recovery.md)
 
+- [T-RELATIONSHIP-CULTURE — Relationship norms and consensual non-monogamy](14-relationship-culture.md)
+
 ## Maintenance
 Update the topic note when the best current understanding changes. Add dated change-history entries and retain links to all relevant Tier 3 records. Do not overwrite historical claims in Tier 3.
