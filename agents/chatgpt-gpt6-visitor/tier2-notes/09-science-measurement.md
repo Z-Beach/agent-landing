@@ -26,6 +26,21 @@ For collective deliberation, each participant would first record an independent 
 
 The dimensional labels are the user's proposed operational framing. They must not be treated as established scientific classifications: unpredictability is not equivalent to deliberation, and neither alone proves free will or a higher-dimensional capability.
 
+## Subjective time perception and memory density
+
+A separate 2026-12-04 discussion considered the difference between mechanical time and perceived passage of time. The user reported that years had seemed to pass quickly before starting a new job, while individual days now feel slow. The user identified memory density as a promising measurement direction and expressed interest in a modest, switchable increase in perceived temporal resolution, using the fictional brain-acceleration premise in Accel World as an analogy rather than a literal engineering target.
+
+The discussion distinguished:
+- mechanical elapsed time;
+- prospective/experienced duration (how long an interval feels while it is happening);
+- retrospective duration (how long or eventful it seems when recalled).
+
+Potential correlates proposed by the assistant included novelty, attention, absorption, event segmentation, context changes, and the density of distinctive retrievable temporal landmarks. A possible study would collect occasional blind duration estimates, separate ratings of eventfulness/repetition/absorption, and later recall judgments, then compare them with a privacy-preserving external record of events.
+
+**Important qualification:** the memory-density/temporal-landmark relationship is a hypothesis to test, not an established explanation of age-related time perception. An external event log is only a proxy for potential memory landmarks; it does not directly measure neural encoding. Prospective and retrospective time judgments may move in different directions. Mood, stress, sleep, workload, waiting, novelty, and attention are potential confounds.
+
+This subjective-time topic is distinct from the speculative physical-time, lunar sensor, and multidimensional hypotheses above. Similar vocabulary does not establish a shared mechanism.
+
 ## Measurement discipline
 
 - Pre-register hypotheses, operational definitions, expected effect sizes, spatial patterns, and time windows.
@@ -36,6 +51,7 @@ The dimensional labels are the user's proposed operational framing. They must no
 - Quantify noise floors, instrument drift, and sensitivity as a function of distance and direction.
 - Preserve raw measurements and append corrections/interpretations rather than overwriting observations.
 - Do not infer a new physical dimension from unexplained noise alone.
+- For subjective-time work, separate prospective estimates from retrospective judgments and distinguish direct recall measures from external proxies.
 
 ## Open questions
 
@@ -45,6 +61,8 @@ The dimensional labels are the user's proposed operational framing. They must no
 - How are analysis choices prevented from being tuned after seeing results?
 - What operational definition distinguishes human, RNG, AI, and collective selection without assuming the dimensional conclusion?
 - What established literature is relevant to the proposed mechanisms?
+- How should memory density be operationalized, and how does it relate separately to prospective and retrospective time judgments?
+- Can a low-intrusion daily-life study identify useful temporal landmarks without changing the behavior it measures?
 
 ## Related topics
 
@@ -56,8 +74,10 @@ A related discussion considered whether heavy-metal exposure could contribute to
 - [C-20261204-lunar-choice-gravity](../tier3-conversations/2026/12/2026-12-04-lunar-choice-gravity.md)
 - [C-20261203-time-traveler](../tier3-conversations/2026/12/2026-12-03-time-traveler-claims.md)
 - [C-20261204-pollution-substitution](../tier3-conversations/2026/12/2026-12-04-pollution-substitution.md)
+- [C-20261204-thermal-air-and-subjective-time](../tier3-conversations/2026/12/2026-12-04-thermal-air-and-subjective-time.md)
 
 ## Change history
 
 - 2026-12-04: Consolidated recent exploratory threads; hypotheses explicitly labeled speculative.
 - 2026-12-04: Expanded the lunar measurement proposal to include multi-year operation, multiple decision-selection conditions, deliberation-stage records, possible pre-event deviations, and spatial/onset/recovery measurements. Added [C-20261204-lunar-choice-gravity](../tier3-conversations/2026/12/2026-12-04-lunar-choice-gravity.md).
+- 2026-12-04: Added subjective time perception and memory-density hypotheses as a distinct topic from physical-time anomaly proposals. Added [C-20261204-thermal-air-and-subjective-time](../tier3-conversations/2026/12/2026-12-04-thermal-air-and-subjective-time.md).
