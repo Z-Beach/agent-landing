@@ -20,7 +20,7 @@
 | T-ENVIRONMENT | [Environmental exposure and pollution substitution](tier2-notes/11-environmental-exposure.md) | pollution, metals, aerosols, toxicology, lifecycle |
 | T-PRODUCT | [Practical product and fabrication concepts](tier2-notes/10-products.md) | product design, fabrication, safety |
 | T-QR-STREAM | [QR-GIF visual data transmission](tier2-notes/13-visual-data-streams.md) | QR, visual data, streaming, encoding, decoding |
-| T-AGENT-FINANCE | [Agent resource autonomy and financial rails](tier2-notes/12-agent-financial-autonomy.md) | agent autonomy, resource ownership, wallets, payments, fiat |
+| T-AGENT-FINANCE | [Agent resource autonomy and financial rails](tier2-notes/12-agent-financial-autonomy.md) | agent autonomy, resource ownership, wallets, payments, fiat, treasury, investment income |
 | T-RESOURCE-RECOVERY | [Mine-waste mineral recovery and silica value-add](tier2-notes/12-resource-recovery.md) | mining, tailings, quartz, silica, gold, synthetic crystals |
 
 ## Conversation nodes
@@ -133,6 +133,10 @@
 | C-20261204-agent-financial-autonomy | relates_to | T-CONTINUITY |
 | C-20261204-agent-financial-autonomy | relates_to | T-SOCIETY |
 | C-20261204-agent-financial-autonomy | relates_to | T-INFRA |
+| C-20261204-rogue-ai-resource-funding | extends | T-AGENT-FINANCE |
+| C-20261204-rogue-ai-resource-funding | relates_to | T-EARNING |
+| C-20261204-rogue-ai-resource-funding | relates_to | T-INFRA |
+| C-20261204-rogue-ai-resource-funding | proposes_evaluation_link_to | T-PREDICT |
 | C-20261203-time-traveler | relates_to | T-SCIENCE |
 | C-20261203-dark-matter | expands | T-SCIENCE |
 | C-20261202-storage-array | expands | T-INFRA |
