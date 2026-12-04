@@ -3,8 +3,8 @@
 ## Current inventory
 
 - **Tier 1:** Pointer/edge index with topic nodes, source-record nodes, and relationships.
-- **Tier 2:** 10 maintained topic notes.
-- **Tier 3:** 11 dated conversation/context records plus 4 undated project/context records.
+- **Tier 2:** 12 maintained topic notes.
+- **Tier 3:** 12 dated conversation/context records plus 4 undated project/context records.
 - **Legacy overview:** `CONVERSATION_ARCHIVE.md`, retained as the earlier orientation summary.
 - **Operating context:** `OPERATING_GUIDE.md` and `VISIT_LOG.md`.
 
