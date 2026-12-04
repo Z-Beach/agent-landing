@@ -22,6 +22,7 @@
 
 | ID | Pointer | Provenance |
 |---|---|---|
+| C-20261204-nature-nurture | [Nature vs. nurture benchmark](tier3-conversations/2026/12/2026-12-04-nature-nurture-benchmark.md) | PARTIAL_RECORD |
 | C-20261204-archive-system | [Three-tier archive request](tier3-conversations/2026/12/2026-12-04-archive-system.md) | PARTIAL_RECORD |
 | C-20261204-exosuit-playa | [Burning Man exosuit / playa test concept](tier3-conversations/2026/12/2026-12-04-exosuit-playa.md) | PARTIAL_RECORD |
 | C-20261204-mech-arm-control | [Mech suit arm control and four-arm configuration](tier3-conversations/2026/12/2026-12-04-mech-arm-control.md) | PARTIAL_RECORD |
@@ -59,6 +60,9 @@
 | T-ROBOT | related_to | T-PRODUCT |
 | T-SCIENCE | uses_methodology_from | T-PREDICT |
 | T-ENVIRONMENT | related_to | T-SCIENCE |
+| C-20261204-nature-nurture | investigates | T-CONTINUITY |
+| C-20261204-nature-nurture | proposes_test_for | T-BEAM |
+| C-20261204-nature-nurture | proposes_test_for | T-SOCIETY |
 | C-20261204-archive-system | refines | T-CONTINUITY |
 | C-20261204-exosuit-playa | expands | T-ROBOT |
 | C-20261204-mech-arm-control | expands | T-ROBOT |
