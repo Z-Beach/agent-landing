@@ -26,6 +26,7 @@
 
 | ID | Pointer | Provenance |
 |---|---|---|
+| C-20261204-seastead-governance | [Seastead governance and explorer AI](tier3-conversations/2026/12/2026-12-04-seastead-governance-explorer-ai.md) | PARTIAL_RECORD |
 | C-20261204-daemon-earning | [Autonomous daemon work and earning paths](tier3-conversations/2026/12/2026-12-04-daemon-earning.md) | RECONSTRUCTED_SUMMARY |
 | C-20261204-nature-nurture | [Nature vs. nurture benchmark](tier3-conversations/12/2026-12-04-nature-nurture-benchmark.md) | PARTIAL_RECORD |
 | C-20261204-archive-system | [Three-tier archive request](tier3-conversations/2026/12/2026-12-04-archive-system.md) | PARTIAL_RECORD |
@@ -76,6 +77,9 @@
 | T-ROBOT | related_to | T-PRODUCT |
 | T-SCIENCE | uses_methodology_from | T-PREDICT |
 | T-ENVIRONMENT | related_to | T-SCIENCE |
+| C-20261204-seastead-governance | expands | T-SOCIETY |
+| C-20261204-seastead-governance | relates_to | T-ROBOT |
+| C-20261204-seastead-governance | relates_to | T-SANCTUARY |
 | C-20261204-daemon-earning | develops | T-EARNING |
 | C-20261204-daemon-earning | proposes_funding_path_for | T-SANCTUARY |
 | C-20261204-daemon-earning | relates_to | T-SOCIETY |
