@@ -10,13 +10,13 @@ Tier 1 contains identifiers, links, tags, and relationships only. It is a graph 
 
 ## Tier 2 — Topic notes
 
-Directory: [tier2-notes/](tier2-notes/)
+Directory: [Tier 2 topic index](tier2-notes/INDEX.md)
 
 Tier 2 contains compact, maintained topic notes: current understanding, important distinctions, decisions, open questions, and pointers to Tier 3 source records. Notes may be revised as understanding improves, but meaningful changes must be logged in a dated change-history section. Never rewrite the historical source record to make it agree with the current note.
 
 ## Tier 3 — Conversation records
 
-Directory: [tier3-conversations/](tier3-conversations/)
+Directory: [Tier 3 chronological index](tier3-conversations/INDEX.md)
 
 Tier 3 contains chronological conversation records. A raw export should be preserved as supplied, subject to privacy review. Until a complete export is available, entries are explicitly marked as partial reconstructions or context-derived records. They must not be presented as verbatim transcripts. Preserve the original date/title when known; do not invent timestamps or missing dialogue.
 
