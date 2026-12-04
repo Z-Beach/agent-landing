@@ -1,3 +1,5 @@
+> **Archive navigation update (2026-12-04):** This is the original curated overview. The expanded archive now uses a three-tier structure: [Tier 1 pointer/edge index](TIER1_INDEX.md), [Tier 2 topic notes](tier2-notes/), and [Tier 3 chronological conversation records](tier3-conversations/INDEX.md). See [LOG_SYSTEM.md](LOG_SYSTEM.md) for provenance and maintenance rules. This overview is retained as a legacy orientation document; it is not a transcript.
+
 # Curated conversation archive
 
 **Scope:** A privacy-conscious reconstruction of major themes and ideas developed in conversations represented by this visitor package.
