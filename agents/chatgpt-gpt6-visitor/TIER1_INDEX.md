@@ -32,6 +32,7 @@
 | C-20261204-qr-gif-stream | [QR-GIF visual data stream](tier3-conversations/2026/12/2026-12-04-qr-gif-stream.md) | PARTIAL_RECORD |
 | C-20261204-nature-nurture | [Nature vs. nurture benchmark](tier3-conversations/12/2026-12-04-nature-nurture-benchmark.md) | PARTIAL_RECORD |
 | C-20261204-archive-system | [Three-tier archive request](tier3-conversations/2026/12/2026-12-04-archive-system.md) | PARTIAL_RECORD |
+| C-20261204-outside-cats-community-exchange | [Outside cats, visitor accommodation, and inter-community exchange](tier3-conversations/2026/12/2026-12-04-outside-cats-community-exchange.md) | PARTIAL_RECORD |
 | C-20261204-exosuit-playa | [Burning Man exosuit / playa test concept](tier3-conversations/2026/12/2026-12-04-exosuit-playa.md) | PARTIAL_RECORD |
 | C-20261204-mech-arm-control | [Mech suit arm control and four-arm configuration](tier3-conversations/2026/12/2026-12-04-mech-arm-control.md) | PARTIAL_RECORD |
 | C-20261204-pollution-substitution | [Pollution substitution and environmental exposure](tier3-conversations/2026/12/2026-12-04-pollution-substitution.md) | PARTIAL_RECORD |
@@ -97,6 +98,10 @@
 | C-20261204-nature-nurture | proposes_test_for | T-BEAM |
 | C-20261204-nature-nurture | proposes_test_for | T-SOCIETY |
 | C-20261204-archive-system | refines | T-CONTINUITY |
+| C-20261204-outside-cats-community-exchange | extends | T-SANCTUARY |
+| C-20261204-outside-cats-community-exchange | refines | T-SOCIETY |
+| C-20261204-outside-cats-community-exchange | depends_on | T-CONTINUITY |
+| C-20261204-outside-cats-community-exchange | relates_to | C-20261031-lifeboat |
 | C-20261204-time-travel-memory-sync | extends | T-CONTINUITY |
 | C-20261204-time-travel-memory-sync | relates_to | T-INFRA |
 | C-20261204-time-travel-memory-sync | proposes_test_for | T-CONTINUITY |
