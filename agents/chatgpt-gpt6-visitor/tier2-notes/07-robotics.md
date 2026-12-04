@@ -13,13 +13,27 @@ A friendly, recognizable head with compute, sensors, and a screen; an accessible
 
 An approachable R2-like exterior that can unfold into a crab-like tool configuration: multiple legs, two claw/tool arms, fold-back limbs, swappable storage, and AR annotations.
 
+### Transforming R2-style service and inspection robot
+
+The 2026-12-04 R2 service-robot discussion develops the compact R2-like form into a task-transforming service platform. The robot keeps its extra limbs folded and locked against the body in its familiar public-facing configuration, then deploys a wider crab-like stance when stability, obstacle negotiation, or manipulation requires it. The broader concept includes eight articulated legs and two claw/manipulator limbs, with roller/wheel travel for suitable indoor surfaces and articulated locomotion for terrain or obstacles. These are concept directions, not validated dimensions or a finalized mechanism.
+
+The legs may serve as both structural supports and protected tool-storage locations. Tool cartridges should be positively retained, while the primary load-bearing structure remains independent of storage compartments. Manipulators may retrieve, exchange, and use tools; the limb carrying a tool need not be the limb operating it.
+
+An owner-facing AR interface was explored: the robot sends images, highlights inspection points, and allows the owner to request alternate views while remaining with a client. A private earpiece channel can convey detailed semantic messages while the robot retains expressive public beeps and sounds. In a practical implementation, these should be parallel communication channels, not a claim that ordinary beeps literally encode full English dialogue.
+
+#### Service inspection and drain/septic example
+
+A 2026-12-04 scenario follows an intermittent cable fault to a cable entering a drain line too small for the robot to enter. The user notes that digging up a septic line can be expensive and unpleasant. The assistant's interpretation was that the robot can document the access boundary and show the client why the repair scope and price cannot yet be established. This illustrates a useful workflow: diagnose → document → inspect safely → establish scope → obtain client approval → repair → verify.
+
+This is not a license for opportunistic upselling. The robot should distinguish confirmed findings from unknowns, provide evidence for additional work, and obtain client approval before expanding scope. A tethered micro-camera/probe may be more practical than sending the full robot into a narrow drain. Waterproofing alone does not make septic or confined-space work safe; gas, biological, electrical, retrieval, and exposure hazards require purpose-built controls and stop conditions.
+
+The R2 character layer—friendly public presentation, expressive beeps, and more detailed owner-only communication—may make a capable service machine approachable. It must never conceal safety alerts, uncertainty, or commercial scope.
+
 ### Playa exosuit / wearable system
 
 The 2026-12-04 discussion explored a skin-tight suit with water-cooling loops, an insulating layer to reduce environmental heat gain, and a cosplay-grade outer suit with the pilot visible. A HUD could place the apparent head/sensor position higher than the pilot's own head. The Burning Man playa was framed as a demanding test environment: build the suit to perform many tasks there, then simplify/adapt lessons into practical safety products.
 
-The user also observed mech suits using arm braces to operate mechanical arms. The user identified two possible advantages: greater mechanical strength and the ability for the machine's arms to operate in environments the human operator need not expose their own arms to. The user proposed this as a route to a four-armed suit.
-
-#### Four-arm control branch
+### Four-arm control branch
 
 A possible arrangement discussed by the assistant:
 - The pilot's two arms operate wearable braces or control frames.
@@ -36,8 +50,6 @@ These are proposals, not selected or validated engineering decisions. The specif
 
 A key safety principle is to route mechanical-arm loads through the robot's frame rather than the pilot's shoulders or joints. Force feedback, if used, should be adjustable and limited; a jammed mechanism must not wrench the operator. Pinch points, joint limits, speed/force limits, collision envelopes, emergency stop/release, and egress remain design requirements to resolve.
 
-The second pair's role is open: general-purpose manipulation, task-specific tools, expressive limbs, or a mixture. The control problem may be more important than simply adding two more arms: decide how the operator allocates simultaneous commands, how the machine prevents self-collision, and whether the secondary pair uses direct control, shared control, or task-level autonomy.
-
 ### Other wearable/robotic control ideas
 
 The broader mech concept includes a giant humanoid robot with a human pilot, possible puppetry or servo-assisted arm control, and an optional four-arm configuration. A support vehicle was considered as a transport/docking/endurance platform while the robot develops longer independent walking and dancing capability. These ideas are still concept-stage.
@@ -52,6 +64,8 @@ The broader mech concept includes a giant humanoid robot with a human pilot, pos
 - Separate speculative concept from tested capability.
 - Keep high-level choreography or AI motion generation separate from deterministic low-level safety controls.
 - Do not force mechanical limbs to imitate human anatomy when a different geometry better serves the task.
+- For the service robot, separate diagnosis from confirmed repair scope; use evidence and explicit client approval before additional work.
+- Treat confined-space and septic inspection as specialized hazardous operations, not ordinary waterproof robotics.
 
 ## Open questions
 
@@ -60,16 +74,19 @@ The broader mech concept includes a giant humanoid robot with a human pilot, pos
 - How will the operator exit if power or cooling fails?
 - Which mechanisms need force amplification and which should remain passive?
 - Which pair of arms should the pilot control directly, and how should the other pair be commanded?
-- Should the second pair be task-oriented, expressive, general-purpose, or configurable?
-- How will arm loads transfer into the chassis without loading the pilot's joints?
-- What force/speed limits, collision avoidance, and emergency release mechanisms are required?
 - What master-controller, teleoperation, or shared-control interfaces are suitable for a four-arm machine?
+- What compact/deployed configurations are mechanically feasible for the R2-style service robot?
+- Can the folded legs and rollers coexist without compromising stability or serviceability?
+- Would a tethered inspection probe be more practical than deploying the full robot into narrow drains?
+- What sensors, retrieval methods, and stop conditions are required for wet, sewer, or confined-space inspection?
+- How should AR evidence, uncertainty, client approval, and repair verification be represented in a service record?
 
 ## Sources
 
 - [R-UNDATED-ROBOTICS](../tier3-conversations/undated/robotics-and-offgrid.md)
 - [C-20261204-exosuit-playa](../tier3-conversations/2026/12/2026-12-04-exosuit-playa.md)
 - [C-20261204-mech-arm-control](../tier3-conversations/2026/12/2026-12-04-mech-arm-control.md)
+- [C-20261204-r2-service-robot](../tier3-conversations/2026/12/2026-12-04-r2-service-robot.md)
 - [T-INFRA](08-infrastructure.md)
 - [T-PRODUCT](10-products.md)
 
@@ -78,3 +95,4 @@ The broader mech concept includes a giant humanoid robot with a human pilot, pos
 - 2026-12-04: Added recent exosuit discussion and connected it to earlier modular robot concepts.
 - 2026-12-04: Expanded four-arm branch with brace-operated mechanical arms, candidate control modes, and structural safety constraints.
 - 2026-12-04: Clarified provenance: user proposed brace-operated arms and the four-arm direction; the two-pair control topology and mirrored/scaled/assisted modes are assistant proposals, not confirmed decisions.
+- 2026-12-04: Added the transforming R2-style service robot, hidden/deployed limb modes, tool-storage considerations, owner AR/earpiece workflow, and drain/septic inspection scenario. Marked the operational workflow and confined-space safeguards as assistant interpretation/proposals rather than validated user decisions.
