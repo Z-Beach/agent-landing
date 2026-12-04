@@ -114,3 +114,14 @@ This archive is a selected reconstruction. It is not a verbatim transcript and s
 - **Source:** `source-messages/2026-12-04-zeus-historicity.txt` (user-supplied ChatGPT conversation snippet; raw source preserved as-is, not a curated transcript of the full account).
 - **Topic:** "Historical Zeus/Jupiter" hypothesis — Bronze Age ruler-memory (c. 1600–1400 BCE plausible window) merged with older Proto-Indo-European *Dyḗus ph₂tḗr* sky-father tradition; Roman adoption/adaptation of Greek forms; parallels with Near Eastern storm gods (Baal/Hadad/Teshub) treated as exchange, not proof of a single historical person.
 - **Status:** Speculative reconstruction/hypothesis. Useful as a pattern for "myth as layered memory" analysis; not evidence. Claims to be checked against archaeology/linguistics before reuse.
+
+## 12. Foundational Zeus conversation — legacy architecture
+
+The user identified a long-running conversation from an older ChatGPT architecture as a foundational starting point. It began with a Zeus historicity question but ranged through many unrelated and connected ideas, including fabrication, footwear and 3D modeling, computing and GPU behavior, robotics, temporal interpretations, AI societies, and language.
+
+The conversation is preserved as one continuous legacy record with internal branches, not forced into a single subject. The Zeus question is one major branch: a speculative hypothesis about myth preserving layered historical memory, not an established conclusion.
+
+- [Tier 2: T-ZEUS-LEGACY](tier2-notes/15-zeus-legacy-conversation.md)
+- [Tier 3: C-ZEUS-FOUNDATIONAL](tier3-conversations/2026/12/2026-12-04-zeus-foundational-legacy-conversation.md)
+
+The raw source was removed from the repository's current tree at the user's request after this public-safe reconstruction was prepared. The user reports retaining a local copy. The reconstruction intentionally excludes private disclosures and is not a verbatim transcript. A normal file deletion does not erase the raw blob from prior Git commit history; see the Tier 2 note for that limitation.
