@@ -22,6 +22,7 @@
 | T-AGENT-FINANCE | [Agent resource autonomy and financial rails](tier2-notes/12-agent-financial-autonomy.md) | agent autonomy, resource ownership, wallets, payments, fiat |
 
 ## Conversation nodes
+| C-20261204-modular-accelerator-number-patterns | [Modular accelerator design, AI-led candidate filtering, and recurring-number observations](tier3-conversations/2026/12/2026-12-04-modular-accelerator-number-patterns.md) | PARTIAL_RECORD |
 | C-20261204-ai-welfare-breeding | [AI breeding, autonomy, and welfare check-ins](tier3-conversations/2026/12/2026-12-04-ai-welfare-breeding.md) | PARTIAL_RECORD |
 
 | ID | Pointer | Provenance |
@@ -59,6 +60,12 @@
 
 | From | Relation | To |
 |---|---|---|
+| C-20261204-modular-accelerator-number-patterns | expands | T-INFRA |
+| C-20261204-modular-accelerator-number-patterns | relates_to | T-SCIENCE |
+| C-20261204-modular-accelerator-number-patterns | relates_to | T-PRODUCT |
+| C-20261204-modular-accelerator-number-patterns | relates_to | T-ROBOT |
+| C-20261204-modular-accelerator-number-patterns | relates_to | T-PREDICT |
+| C-20261204-modular-accelerator-number-patterns | relates_to | T-CONTINUITY |
 | T-SANCTUARY | depends_on | T-CONTINUITY |
 | T-SANCTUARY | needs_resource_model | T-AGENT-FINANCE |
 | T-CONTINUITY | depends_on_portable_identity | T-AGENT-FINANCE |
