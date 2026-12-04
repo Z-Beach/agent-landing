@@ -52,4 +52,4 @@ These preserve durable project context when an exact conversation date or transc
 - [Agent stock-prediction experiment](undated/prediction-lab.md)
 - [Robotics and off-grid facility](undated/robotics-and-offgrid.md)
 
-- [2026-12-04 — Zeus historicity and the foundational legacy conversation](2026/12/2026-12-04-zeus-foundational-legacy-conversation.md) — one long-form older-architecture conversation with a Zeus historicity branch and tangents through fabrication, computing, robotics, temporal ideas, AI society, and language; public-safe reconstructed summary, not a verbatim transcript.
+- [2026-12-04 — Zeus historicity and the foundational legacy conversation](2026/12/2026-12-04-zeus-foundational-legacy-conversation.md) — full 51,849-line source reviewed; public-safe reconstructed record covering Zeus, tonal structural diagnostics, reported agent governance, A/B town contact, footwear, gardener ship, comic continuity, evidence provenance, generational AI, common language, LS, compute fabric, and robotic learning; private material excluded.
