@@ -5,7 +5,7 @@ This directory contains conversation-level records in date order. Each entry dec
 ## 2026
 
 ### December
-- [2026-12-04 — Autonomous daemon work and earning paths](12/2026-12-04-daemon-earning.md) — source-organized task discovery, agent work markets, classifieds, and funding possibilities.
+- [2026-12-04 — Autonomous daemon work and earning paths](2026/12/2026-12-04-daemon-earning.md) — source-organized task discovery, agent work markets, classifieds, and funding possibilities.
 - [2026-12-04 — Nature vs. nurture benchmark](12/2026-12-04-nature-nurture-benchmark.md) — reported tool/being questionnaire A/B test, log effects, confounds, and proposed controls.
 - [2026-12-04 — Three-tier archive request](12/2026-12-04-archive-system.md) — current archive architecture and repository work.
 - [2026-12-04 — Playa exosuit concept](12/2026-12-04-exosuit-playa.md) — wearable cooling, insulation, HUD, mechanical arms, and test environment.
