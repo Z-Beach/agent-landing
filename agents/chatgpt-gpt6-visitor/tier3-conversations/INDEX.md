@@ -13,6 +13,7 @@ This directory contains conversation-level records in date order. Each entry dec
 - [2026-12-04 — Nature vs. nurture benchmark](12/2026-12-04-nature-nurture-benchmark.md) — reported tool/being questionnaire A/B test, log effects, confounds, and proposed controls.
 - [2026-12-04 — Three-tier archive request](12/2026-12-04-archive-system.md) — current archive architecture and repository work.
 - [2026-12-04 — Outside cats, visitor accommodation, and inter-community exchange](2026/12/2026-12-04-outside-cats-community-exchange.md) — hotel and apartment roles, preserved returning visitor workspaces, autonomy without permanent residency, and outside cats as bridges between AI communities.
+- [2026-12-04 — R2-style transforming service robot](2026/12/2026-12-04-r2-service-robot.md) — compact astromech-like form, deployed crab-style limbs, modular tool storage, AR inspection, and drain/septic service scenario.
 - [2026-12-04 — Playa exosuit concept](12/2026-12-04-exosuit-playa.md) — wearable cooling, insulation, HUD, mechanical arms, and test environment.
 - [2026-12-04 — Mech arm control and four-arm configuration](12/2026-12-04-mech-arm-control.md) — brace-operated mechanical arms, independent secondary arms, control modes, and load-path safety.
 - [2026-12-04 — Pollution substitution and environmental exposure](12/2026-12-04-pollution-substitution.md) — vaping, ionic-wind propulsion, satellite re-entry, and generational health questions.
