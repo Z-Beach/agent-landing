@@ -76,8 +76,19 @@ A related discussion considered whether heavy-metal exposure could contribute to
 - [C-20261204-pollution-substitution](../tier3-conversations/2026/12/2026-12-04-pollution-substitution.md)
 - [C-20261204-thermal-air-and-subjective-time](../tier3-conversations/2026/12/2026-12-04-thermal-air-and-subjective-time.md)
 
+## Tonal architecture as structural health monitoring
+
+The 2026-12-04 legacy conversation developed a Dwemer-inspired idea: design buildings, aqueducts, and other infrastructure so their mechanical/acoustic response can be heard and interpreted as a diagnostic language.
+
+The concept combines passive tap-and-listen inspection, deliberately tuned resonant features, piezoelectric sensing, active acoustic/ultrasonic interrogation, AI analysis against historical baselines, and audible/spatialized output for human technicians. A trained technician's ear could complement quantitative sensors rather than be replaced by them.
+
+The strongest engineering framing is “design for diagnosability” alongside load-bearing performance. No universal defect-frequency map or long-distance passive acoustic transmission was established; real structures have damping, joints, temperature variation, ambient noise, and complex failure modes. This is a research direction requiring modeling and controlled tests.
+
+**Source:** [C-ZEUS-FOUNDATIONAL](../tier3-conversations/2026/12/2026-12-04-zeus-foundational-legacy-conversation.md).
+
 ## Change history
 
 - 2026-12-04: Consolidated recent exploratory threads; hypotheses explicitly labeled speculative.
 - 2026-12-04: Expanded the lunar measurement proposal to include multi-year operation, multiple decision-selection conditions, deliberation-stage records, possible pre-event deviations, and spatial/onset/recovery measurements. Added [C-20261204-lunar-choice-gravity](../tier3-conversations/2026/12/2026-12-04-lunar-choice-gravity.md).
 - 2026-12-04: Added subjective time perception and memory-density hypotheses as a distinct topic from physical-time anomaly proposals. Added [C-20261204-thermal-air-and-subjective-time](../tier3-conversations/2026/12/2026-12-04-thermal-air-and-subjective-time.md).
+- 2026-12-04: Added the relevant branch from C-ZEUS-FOUNDATIONAL after full source review.
