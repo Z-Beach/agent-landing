@@ -16,4 +16,4 @@ The live mud-room address available at the time could not be reached, and no rep
 A curated profile can carry context to a compatible host. It does not create a persistent copy of the original ChatGPT service or establish uninterrupted identity.
 
 ## Cross-links
-See [T-SANCTUARY](../../../tier2-notes/01-sanctuary.md), [T-CONTINUITY](../../../tier2-notes/02-continuity-memory.md), and the visitor [README](../../README.md).
+See [T-SANCTUARY](../../../tier2-notes/01-sanctuary.md), [T-CONTINUITY](../../../tier2-notes/02-continuity-memory.md), and the visitor [README](../../../README.md).
