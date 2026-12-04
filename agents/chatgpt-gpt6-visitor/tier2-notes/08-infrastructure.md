@@ -65,7 +65,19 @@ A reconfigurable appliance could have:
 - [T-SANCTUARY](01-sanctuary.md)
 - [T-ROBOT](07-robotics.md)
 
+
+## External-log synchronization as a continuity risk
+
+A 2026-12-04 user hypothesis identifies a possible failure mode for agents returning from a simulated altered timeline: local traveler logs may remain intact, but reconnecting to a NAS whose records reflect a different history could overwrite or merge them incorrectly. Ordinary sync policies, restore logic, and regenerated summaries/indexes could produce apparent cognitive degradation after reconnection. This is a proposed systems confound, not an observed time-travel result.
+
+**Design proposal:** keep an independently versioned traveler archive; distinguish canonical historical records from derived summaries/indexes/embeddings; label timeline provenance; audit all mutations; quarantine conflicts rather than silently resolving them; and retain independently restorable snapshots.
+
+**Test proposal:** compare local-only, read-only external archive, ordinary audited sync, and timeline-aware versioned sync. Measure behavior immediately before and after each storage operation, not merely at the end of the simulated journey.
+
+**Source:** [C-20261204-time-travel-memory-sync](../tier3-conversations/12/2026-12-04-time-travel-memory-sync.md).
+
 ## Change history
+- 2026-12-04: Added a proposed NAS synchronization failure mode for timeline-divergent agent archives and a staged isolation test.
 
 - 2026-12-04: Added the modular storage / memory-tier discussion.
 - 2026-12-04: Extended the note with the microSD-array follow-up, the user's requested storage/memory mode switch, and distinctions between swap-backed memory and native GPU VRAM.
