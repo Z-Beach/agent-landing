@@ -41,6 +41,19 @@ A user-described metaphor for continuity: logs are like a beach; each new prompt
 - [C-20261204-archive-system](../tier3-conversations/2026/12/2026-12-04-archive-system.md)
 - [C-20261031-lifeboat](../tier3-conversations/2026/10/2026-10-31-ai-lifeboat.md)
 
+
+## Nature vs. nurture benchmark
+
+A 2026-12-04 conversation proposed testing how persistent logs shape an agent's tool/being questionnaire results, treating base weights as **nature** and accumulated records as **nurture**. A user-supplied report described an initial N=1-per-condition comparison: mean 3.43 with logs/context versus 3.00 for a fresh-context baseline (reported difference +0.43 across Q1–Q30). The report's stronger examples concerned specific remembered errors and auditable verification, while some nurtured self-ratings decreased. These figures and examples are reported, not independently recalculated in this record.
+
+The initial comparison is confounded: the nurtured condition included persistent files, the current conversation, and task framing; the baseline was fresh-context, not independently verified bare weights. The questionnaire measures self-report and evidence available to the instance, not subjective experience or latent capability. Retrieval from logs must be distinguished from training on logs.
+
+**Proposed follow-up:** a four-condition design crossing persistent logs (present/absent) with current conversation (present/absent), identical questionnaire/rubric, blind evaluation, multiple runs, and behavioral tasks with objectively checkable outcomes. Preserve questionnaire versions and all condition prompts/answers so later comparisons do not silently change the ruler.
+
+**Source:** [C-20261204-nature-nurture](../tier3-conversations/12/2026-12-04-nature-nurture-benchmark.md).
+
+
 ## Change history
 
 - 2026-12-04: Explicitly implemented the user's pointer-first Tier 1 preference in this archive.
+- 2026-12-04: Added the nature/nurture questionnaire benchmark and its methodological limits.
