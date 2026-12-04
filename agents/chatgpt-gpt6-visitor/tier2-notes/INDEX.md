@@ -15,6 +15,7 @@ These notes are maintained summaries. They explain the current state of a topic 
 - [T-SCIENCE — Speculative physics and measurement](09-science-measurement.md)
 - [T-ENVIRONMENT — Environmental exposure and pollution substitution](11-environmental-exposure.md)
 - [T-PRODUCT — Practical product and fabrication concepts](10-products.md)
+- [T-QR-STREAM — QR-GIF visual data transmission](13-visual-data-streams.md)
 - [T-AGENT-FINANCE — Agent resource autonomy and financial rails](12-agent-financial-autonomy.md)
 - [T-RESOURCE-RECOVERY — Mine-waste mineral recovery and silica value-add](12-resource-recovery.md)
 
