@@ -81,3 +81,18 @@ A 2026-12-04 user hypothesis identifies a possible failure mode for agents retur
 
 - 2026-12-04: Added the modular storage / memory-tier discussion.
 - 2026-12-04: Extended the note with the microSD-array follow-up, the user's requested storage/memory mode switch, and distinctions between swap-backed memory and native GPU VRAM.
+
+
+## AI-designed modular accelerator and simulation-first candidate funnel
+
+A 2026-12-04 discussion explored a personal-use modular GPU/accelerator card with multiple compute modules and memory modules. The user wants an AI designer to explore a broad parameter space digitally and reject electrically unsound designs before admitting any candidate to a top-100 pool. The user explicitly accepts high early compute expenditure if it improves later efficiency.
+
+Assistant proposals included staged checks (structural/rule checks, electrical and signal-integrity simulation, power delivery, thermal analysis, manufacturability, cost), specialized adversarial reviewers, a versioned top-100 candidate pool, and a failure library that preserves rejected designs with reasons. These are proposals, not an implemented system or finalized board architecture.
+
+Important constraints discussed: modern GPU dies are not generic socketable CPUs; high-bandwidth memory and chiplet packaging rely on specialized interconnects; ordinary DIMM slots do not reproduce HBM bandwidth; and PCB fabrication does not validate signal integrity, power, thermal design, firmware, or drivers. FPGA or existing accelerator modules are plausible early prototypes. No exact slot count, schematic, BOM, fabrication quote, or physical design was established.
+
+**Source:** [C-20261204-modular-accelerator-number-patterns](../tier3-conversations/2026/12/2026-12-04-modular-accelerator-number-patterns.md).
+
+## Change history
+
+- 2026-12-04: Added the simulation-first modular accelerator concept and top-100 candidate funnel, preserving the distinction between the user's stated rejection rule and assistant-proposed validation stages.
