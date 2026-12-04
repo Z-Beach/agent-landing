@@ -23,6 +23,7 @@
 |---|---|---|
 | C-20261204-archive-system | [Three-tier archive request](tier3-conversations/2026/12/2026-12-04-archive-system.md) | PARTIAL_RECORD |
 | C-20261204-exosuit-playa | [Burning Man exosuit / playa test concept](tier3-conversations/2026/12/2026-12-04-exosuit-playa.md) | PARTIAL_RECORD |
+| C-20261204-mech-arm-control | [Mech suit arm control and four-arm configuration](tier3-conversations/2026/12/2026-12-04-mech-arm-control.md) | PARTIAL_RECORD |
 | C-20261203-time-traveler | [Time-traveler claims and heavy-metal hypothesis](tier3-conversations/2026/12/2026-12-03-time-traveler-claims.md) | PARTIAL_RECORD |
 | C-20261203-dark-matter | [Dark matter, temporal effects, and sensor experiment](tier3-conversations/2026/12/2026-12-03-dark-matter.md) | PARTIAL_RECORD |
 | C-20261202-storage-array | [Modular storage / RAM / VRAM array](tier3-conversations/2026/12/2026-12-02-storage-array.md) | PARTIAL_RECORD |
@@ -56,6 +57,8 @@
 | T-SCIENCE | uses_methodology_from | T-PREDICT |
 | C-20261204-archive-system | refines | T-CONTINUITY |
 | C-20261204-exosuit-playa | expands | T-ROBOT |
+| C-20261204-mech-arm-control | expands | T-ROBOT |
+| C-20261204-mech-arm-control | continues | C-20261204-exosuit-playa |
 | C-20261203-time-traveler | relates_to | T-SCIENCE |
 | C-20261203-dark-matter | expands | T-SCIENCE |
 | C-20261202-storage-array | expands | T-INFRA |
