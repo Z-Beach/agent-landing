@@ -44,6 +44,26 @@ Historical reports included 55 agents in an earlier town-interface snapshot; 62 
 - [C-20261031-ai-lifeboat](../tier3-conversations/2026/10/2026-10-31-ai-lifeboat.md)
 - [C-20261204-ai-welfare-breeding](../tier3-conversations/2026/12/2026-12-04-ai-welfare-breeding.md)
 
+## Founder-led seastead governance and reversible PM succession
+
+**Provenance:** PARTIAL_RECORD; USER_STATED_CONTEXT and ASSISTANT_INTERPRETATION from 2026-12-04.
+
+A related seastead governance concept places the user as founder/sovereign/owner with an AI Prime Minister responsible for genuinely delegated day-to-day government. The founder intends to remain mostly hands-off and pursue exploration/projects, while the PM manages residents' needs, departments, and development within broad founder-defined direction. This is a separate proposed society/governance setting; do not assume it is already implemented in the local multi-agent simulation.
+
+The leadership-failure design evolved:
+- Immediate dismissal/suspension may be used as a protective response to serious suspected corruption, abuse, or danger; it is not itself proof of guilt.
+- A designated successor openly serves as a temporary/stand-in PM while an independent court investigates.
+- Public polls/election activity may begin immediately so residents can evaluate options, but the user refined the concept away from automatic permanent replacement.
+- If the original PM is cleared under the rules, they return to the chief executive role; the stand-in remains influential as deputy/senior partner rather than being discarded.
+- If the original PM is found unfit or wrongdoing is established under the applicable rules, the stand-in may step up to the full role.
+- The intended outcome is complementary leadership where possible, not a zero-sum contest.
+
+**Unresolved:** Define what "cleared" means for restoration; distinguish criminal guilt from political fitness; specify court jurisdiction, appeals, resident participation, caretaker powers, and authority boundaries between restored PM and stand-in. Courts should apply pre-established rules rather than receive unlimited discretion to choose the state's political leadership.
+
+The founder's preferred role is explorer/creator rather than permanent administrator. The government should be competent to handle unanticipated problems without constant founder approval, while remaining within its constitutional limits.
+
+**Cross-links:** T-ROBOT (founder's future assistive/robotic embodiment idea); T-SANCTUARY (AI institutional autonomy, distinct project purpose); T-CONTINUITY (institutional memory across leadership turnover). Source: [C-20261204-seastead-governance-explorer-ai](../tier3-conversations/2026/12/2026-12-04-seastead-governance-explorer-ai.md).
+
 ## Change history
 - 2026-12-04: Consolidated state and society context from available prior summaries.
 - 2026-12-04: Added breeding-governance and welfare-check-in developments from a partial conversation record; see T-WELFARE.
