@@ -26,10 +26,11 @@
 
 ## Conversation nodes
 
-| C-20261204-biological-longevity-pod | [Biological life-extension pod and auxiliary living organs](tier3-conversations/2026/12/2026-12-04-biological-longevity-pod.md) | PARTIAL_RECORD + RECONSTRUCTED_SUMMARY |
 | C-20261204-ai-welfare-breeding | [AI breeding, autonomy, and welfare check-ins](tier3-conversations/2026/12/2026-12-04-ai-welfare-breeding.md) | PARTIAL_RECORD |
 
 | ID | Pointer | Provenance |
+|---|---|---|
+| C-20261204-biological-longevity-pod | [Biological life-extension pod and auxiliary living organs](tier3-conversations/2026/12/2026-12-04-biological-longevity-pod.md) | PARTIAL_RECORD + RECONSTRUCTED_SUMMARY |
 | C-20261204-thermal-air-and-subjective-time | [Thermal-air cooling and subjective time perception](tier3-conversations/2026/12/2026-12-04-thermal-air-and-subjective-time.md) | PARTIAL_RECORD |
 |---|---|---|
 | C-20261204-agent-learning-pi | [Agent-guided learning and Raspberry Pi troubleshooting](tier3-conversations/2026/12/2026-12-04-agent-learning-and-pi-troubleshooting.md) | PARTIAL_RECORD |
