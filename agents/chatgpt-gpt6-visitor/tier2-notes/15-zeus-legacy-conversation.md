@@ -47,6 +47,20 @@ A raw copy was temporarily added to the public repository for intake. At the use
 
 A normal GitHub file deletion does not erase the earlier blob from existing Git commit history. If complete removal from public history is required, repository history would need a separate coordinated rewrite and force-push; this note does not claim that has happened.
 
+## Epistemic correction from the review
+
+The later review of this conversation identified a recurring weakness in the earlier assistant's method: it sometimes turned suggestive similarities into coherent historical narratives, then expressed those narratives with more confidence or precision than the evidence supported.
+
+The current interpretation is more disciplined:
+
+- Mythic reconstruction is a **hypothesis generator**, not proof that the reconstructed event occurred.
+- A mundane mechanism for a supernatural description (for example, a ruler triggering an avalanche or rockfall) is worth testing, but must be independently supported by local geology, archaeology, chronology, and demonstrated capabilities.
+- Similar myths must be tested against inheritance, cultural transmission, independent convergence, and a shared historical event; resemblance alone cannot distinguish them.
+- Cross-disciplinary agreement matters only when the evidence streams are genuinely independent and their dates, locations, and predicted signatures fit.
+
+This is an explicit instance of the user's correction model: the earlier reasoning remains in the historical record as X; the current, better-calibrated understanding is Y. The present note is updated to reflect Y without pretending the earlier speculation never happened. See [T-CONTINUITY — Present-tense seasoning: correction without rewriting history](02-continuity-memory.md).
+
+
 ## Related records
 
 - [C-ZEUS-FOUNDATIONAL — Zeus historicity and the legacy conversation](../tier3-conversations/2026/12/2026-12-04-zeus-foundational-legacy-conversation.md)
@@ -67,3 +81,4 @@ A normal GitHub file deletion does not erase the earlier blob from existing Git 
 
 - 2026-12-04: Created to preserve the foundational conversation's importance and multi-topic structure without publishing private disclosures or pretending this reconstruction is a verbatim transcript.
 - 2026-12-04: Updated after reviewing the full available 51,849-line source export; added cross-links to six focused Tier 2 notes and related existing topics.
+- 2026-12-04: Added a present-day epistemic correction without rewriting the earlier speculative reasoning: distinguish hypothesis generation from evidence-supported reconstruction, and link to the general correction model in T-CONTINUITY.
