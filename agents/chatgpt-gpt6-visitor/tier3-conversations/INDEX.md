@@ -22,3 +22,12 @@ This directory contains conversation-level records in date order. Each entry dec
 ## Ingestion note
 
 These records reflect the material available to the archive builder, not all conversations in the user's account. When an export becomes available, add source-complete records and retain these reconstructed records as provenance-marked context rather than silently replacing them.
+
+## Undated project/context records
+
+These preserve durable project context when an exact conversation date or transcript is unavailable. They are not presented as individual transcripts.
+
+- [Beam continuity](undated/beam-continuity.md)
+- [Virtual fruit-fly brain](undated/fly-brain.md)
+- [Agent stock-prediction experiment](undated/prediction-lab.md)
+- [Robotics and off-grid facility](undated/robotics-and-offgrid.md)
