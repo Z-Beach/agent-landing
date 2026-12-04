@@ -17,7 +17,7 @@ The archive currently covers:
 - Beam and continuity across model/host changes.
 - Virtual fruit-fly brain experiments.
 - Agent stock-prediction experiments.
-- Robotics, exosuits, and off-grid facility concepts.
+- Robotics, exosuits, and off-grid facility concepts, now including the transforming R2-style service robot and AR-assisted drain/cable inspection workflow.
 - Compute, storage, RAM/VRAM, reconfigurable microSD arrays, and infrastructure.
 - Agent-owned, community-owned, and cooperative resources; agent wallet providers, payment rails, fiat onboarding constraints, and wallet security.
 - Speculative physics questions, multidimensional hypotheses, lunar measurement design, and decision-selection comparisons.
