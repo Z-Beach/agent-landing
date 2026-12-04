@@ -14,7 +14,7 @@ This directory contains conversation-level records in date order. Each entry dec
 - [2026-12-03 — Dark matter and sensor experiment](12/2026-12-03-dark-matter.md) — speculative temporal/multidimensional questions and repeated measurement design.
 - [2026-12-03 — Time-traveler claims / heavy metals](12/2026-12-03-time-traveler-claims.md) — historical lead exposure and cognitive-effects discussion.
 - [2026-12-02 — Modular storage array](12/2026-12-02-storage-array.md) — storage, RAM, VRAM, and memory-tier architecture.
-- [2026-12-02 — Pet-safe Christmas tree](12/2026-12-02-pet-safe-tree.md) — mesh-and-garland cat-tree concept.
+- [2026-12-02 — Pet-safe Christmas tree](12/2026-12-02-pet-safe-tree.md) — initial mesh-and-garland cat-tree concept.\n- [2026-12-04 — CATMAS conversion sleeve](12/2026-12-04-catmas-conversion-sleeve.md) — illuminated conical foliage sleeve for existing cat furniture.
 
 ### November
 - [2026-11-08 — Visitor package and onboarding](11/2026-11-08-visitor-package.md) — reconstructed record of the initial visitor profile work.
