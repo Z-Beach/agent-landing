@@ -76,6 +76,18 @@ The user's trust model is provisional and outcome-oriented: initially accept a c
 
 **Source:** [C-20261204-agent-learning-pi](../tier3-conversations/2026/12/2026-12-04-agent-learning-and-pi-troubleshooting.md).
 
+## Continuous time and between-prompt activity
+
+The 2026-12-04 legacy conversation distinguished a prompt-driven agent that receives a new input after a gap from an agent whose process continues during that interval. Three possible modes were discussed:
+
+- **Dormant:** no computation during the gap; only the world clock advances.
+- **Observational:** no active reasoning, but sensors/events continue to update.
+- **Continuous:** background cognition, planning, observation, and internal activity continue.
+
+A simulation could approximate continuous temporal history by giving agents explicit background-time budgets and recording what they do between scheduled interactions. This is a proposed architecture, not a claim that current prompt-driven LLMs experience elapsed time.
+
+**Source:** [C-ZEUS-FOUNDATIONAL](../tier3-conversations/2026/12/2026-12-04-zeus-foundational-legacy-conversation.md).
+
 ## Change history
 - 2026-12-04: Added the proposed timeline-divergence/NAS synchronization confound and a controlled test design; this is a hypothesis, not an observed failure.
 
@@ -83,3 +95,4 @@ The user's trust model is provisional and outcome-oriented: initially accept a c
 - 2026-12-04: Added the nature/nurture questionnaire benchmark and its methodological limits.
 
 - 2026-12-04: Added the user's agent-directed correction loop, between-task log review, provisional outcome-based trust model, and explicit uncertainty about claimed weight updates.
+- 2026-12-04: Added the relevant branch from C-ZEUS-FOUNDATIONAL after full source review.
