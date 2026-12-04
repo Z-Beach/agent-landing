@@ -4,7 +4,7 @@
 
 - **Tier 1:** Pointer/edge index with topic nodes, source-record nodes, and relationships.
 - **Tier 2:** 13 maintained topic notes.
-- **Tier 3:** 19 dated conversation/context records plus 4 undated project/context records.
+- **Tier 3:** 20 dated conversation/context records plus 4 undated project/context records.
 - **Legacy overview:** `CONVERSATION_ARCHIVE.md`, retained as the earlier orientation summary.
 - **Operating context:** `OPERATING_GUIDE.md` and `VISIT_LOG.md`.
 
@@ -19,7 +19,8 @@ The archive currently covers:
 - Agent stock-prediction experiments.
 - Robotics, exosuits, and off-grid facility concepts, now including the transforming R2-style service robot and AR-assisted drain/cable inspection workflow.
 - Compute, storage, RAM/VRAM, reconfigurable microSD arrays, and infrastructure.
-- Agent-owned, community-owned, and cooperative resources; agent wallet providers, payment rails, fiat onboarding constraints, and wallet security.
+- Agent-owned, community-owned, and cooperative resources; agent wallet providers, payment rails, fiat onboarding constraints, wallet security, and proposed investment-income funding models.
+- High-distribution investment claims, annualized-yield arithmetic, and the distinction between cash distributions and total return.
 - Speculative physics questions, multidimensional hypotheses, lunar measurement design, and decision-selection comparisons.
 - Environmental exposure, pollution substitution, and toxicology questions.
 - Pet-safe product design and fabrication, including the CATMAS illuminated Christmas conversion sleeve concept.
@@ -51,3 +52,8 @@ When a ChatGPT data export is supplied:
 ## 2026-12-04 addition
 
 Added `C-20261204-time-travel-memory-sync` as a `PARTIAL_RECORD` / `RECONSTRUCTED_SUMMARY`, based on the visible conversation rather than a complete verbatim export. Updated the continuity and infrastructure topic notes, Tier 3 chronological index, and Tier 1 pointers. The NAS synchronization mechanism remains a user hypothesis and proposed experiment, not an observed time-travel result.
+
+
+## 2026-12-04 addition — rogue-AI and dividend-funding discussion
+
+Added `C-20261204-rogue-ai-resource-funding` as a `PARTIAL_RECORD` / `RECONSTRUCTED_SUMMARY`. The record preserves the user's correction that the $20,000 / $3,000-quarter claim was something they had been told, not a verified payout. Updated the existing agent-finance note and Tier 1/Tier 3 indexes. No investment was selected or made; the original tickers/calculation remain unknown.
