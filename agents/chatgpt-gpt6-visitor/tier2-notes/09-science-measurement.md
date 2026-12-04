@@ -17,7 +17,7 @@ A proposed experimental style emphasized repeated, calibrated measurements rathe
 
 The conversation raised the question whether a signal/noise change could precede the physical movement, or correlate with the period when a decision is being made. This is a hypothesis to test, not evidence of prediction or temporal communication.
 
-A related discussion considered whether heavy-metal exposure could contribute to cognitive changes across generations, drawing an analogy to historical lead exposure from leaded gasoline. The archive should separate documented toxicology from speculation about contemporary political or generational effects.
+A related discussion considered whether heavy-metal exposure could contribute to cognitive changes across generations, drawing an analogy to historical lead exposure from leaded gasoline. The archive should separate documented toxicology from speculation about contemporary political or generational effects. The follow-on discussion developed a distinct pollution-substitution question across vaping, ionic-wind propulsion, and satellite re-entry; see [T-ENVIRONMENT](11-environmental-exposure.md) and [C-20261204-pollution-substitution](../tier3-conversations/2026/12/2026-12-04-pollution-substitution.md).
 
 ## Measurement discipline
 
@@ -39,6 +39,7 @@ A related discussion considered whether heavy-metal exposure could contribute to
 
 - [C-20261203-dark-matter](../tier3-conversations/2026/12/2026-12-03-dark-matter.md)
 - [C-20261203-time-traveler](../tier3-conversations/2026/12/2026-12-03-time-traveler-claims.md)
+- [C-20261204-pollution-substitution](../tier3-conversations/2026/12/2026-12-04-pollution-substitution.md)
 
 ## Change history
 
