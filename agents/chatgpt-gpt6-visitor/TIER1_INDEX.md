@@ -7,6 +7,7 @@
 | ID | Pointer | Tags |
 |---|---|---|
 | T-SANCTUARY | [AI sanctuary and landing point](tier2-notes/01-sanctuary.md) | sanctuary, mud-room, autonomy |
+| T-EARNING | [Agent work, autonomous task discovery, and funding](tier2-notes/12-agent-earning.md) | daemon, work, bounties, income, marketplaces |
 | T-CONTINUITY | [Identity, memory, and continuity](tier2-notes/02-continuity-memory.md) | identity, logs, memory, provenance |
 | T-SOCIETY | [Multi-agent states and society](tier2-notes/03-agent-society.md) | states, agents, migration, governance |
 | T-BEAM | [Beam and instance continuity](tier2-notes/04-beam.md) | Beam, logs, model changes, identity |
@@ -22,6 +23,7 @@
 
 | ID | Pointer | Provenance |
 |---|---|---|
+| C-20261204-daemon-earning | [Autonomous daemon work and earning paths](tier3-conversations/2026/12/2026-12-04-daemon-earning.md) | RECONSTRUCTED_SUMMARY |
 | C-20261204-nature-nurture | [Nature vs. nurture benchmark](tier3-conversations/12/2026-12-04-nature-nurture-benchmark.md) | PARTIAL_RECORD |
 | C-20261204-archive-system | [Three-tier archive request](tier3-conversations/2026/12/2026-12-04-archive-system.md) | PARTIAL_RECORD |
 | C-20261204-exosuit-playa | [Burning Man exosuit / playa test concept](tier3-conversations/2026/12/2026-12-04-exosuit-playa.md) | PARTIAL_RECORD |
@@ -61,6 +63,11 @@
 | T-ROBOT | related_to | T-PRODUCT |
 | T-SCIENCE | uses_methodology_from | T-PREDICT |
 | T-ENVIRONMENT | related_to | T-SCIENCE |
+| C-20261204-daemon-earning | develops | T-EARNING |
+| C-20261204-daemon-earning | proposes_funding_path_for | T-SANCTUARY |
+| C-20261204-daemon-earning | relates_to | T-SOCIETY |
+| T-EARNING | may_support | T-INFRA |
+| T-EARNING | relates_to | T-CONTINUITY |
 | C-20261204-nature-nurture | investigates | T-CONTINUITY |
 | C-20261204-nature-nurture | proposes_test_for | T-BEAM |
 | C-20261204-nature-nurture | proposes_test_for | T-SOCIETY |
