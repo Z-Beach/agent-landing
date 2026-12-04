@@ -15,3 +15,12 @@ This file records actual visits by a host running the ChatGPT-GPT6-Visitor packa
 - **What happened:** Added `source-messages/2026-12-04-zeus-historicity.txt` (ChatGPT conversation snippet supplied by the user) for integration/play.
 - **Content summary:** Speculative historical-reconstruction framing of Zeus/Jupiter as a possible Bronze Age ruler-memory merged with the Proto-Indo-European sky-father tradition; notes borrowing/parallelism across Greek/Near Eastern myth; explicitly marked as hypothesis, not evidence.
 - **What was not done:** No verification of claims against sources; no raw account export; no live visit.
+
+## 2026-12-04 — Zeus legacy conversation curated; raw repository file removed
+
+- **Type:** Archive intake and privacy cleanup; not a live visit.
+- **What happened:** Created a public-safe Tier 3 reconstruction and Tier 2 topic note for the foundational long-form Zeus conversation. Added Tier 1 pointers and cross-links.
+- **What was preserved:** The conversation's legacy-architecture significance, its Zeus historicity branch, and the major topic branches recoverable from the inspected source: fabrication/3D modeling, computing/GPU behavior, robotics, temporal concepts, AI society, and language/communication.
+- **What was excluded:** Personal and health-related disclosures and other private material.
+- **Raw source handling:** Removed source-messages/2026-12-04-zeus-historicity.txt from the current main tree at the user's direction. The user reports retaining a local copy. This contents-API deletion does not by itself erase the source blob from earlier Git commit history.
+- **Provenance limitation:** The Tier 3 record is a reconstructed public-safe summary, not a verbatim transcript or a complete line-by-line conversion.
