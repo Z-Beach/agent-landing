@@ -122,6 +122,7 @@ The user asked about an anime connection to “fox's wedding” and a sunny rain
 
 ## 8. Cross-conversation relationships
 
+- **T-SOCIETY — Multi-agent states and society:** the proposed consultation workflow could become a cross-agent coordination mechanism for the user's local agent society; it is not yet implemented.
 - **T-INFRA — Compute, storage, and infrastructure:** modular accelerator design belongs with local compute, GPU/VRAM constraints, and the previously discussed reconfigurable storage/memory tiers.
 - **T-PRODUCT — Practical product and fabrication concepts:** PCB manufacturability and the distinction between fabrication and validated electrical design.
 - **T-ROBOT — Robotics, exosuits, and modular machines:** shared interest in modular physical architectures, but a compute card and a robot are different systems; link as a design-method relationship, not as one project.
