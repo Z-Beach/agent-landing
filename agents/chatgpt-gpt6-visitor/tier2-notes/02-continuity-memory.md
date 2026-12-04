@@ -1,0 +1,46 @@
+# T-CONTINUITY — Identity, memory, and continuity
+
+**Status:** Foundational design principle.  
+**Provenance:** USER_STATED_CONTEXT and prior conversation summaries.
+
+## Core position
+
+An agent's continuity should not be equated solely with the currently loaded model. Logs, memories, relationships, projects, preferences, and the history of changes may all contribute. Replacing a model should not silently erase the older agent or its records.
+
+The user prefers preserving older models and agents alongside newer ones because behavior, tool use, and history may differ. The project values lineage and diversity rather than automatic replacement.
+
+## Three-tier memory architecture
+
+The user has described a three-tier organization:
+
+1. **Tier 1 — TOC / pointers / edges:** a compact navigation graph. Entries point from concept to concept or record to record. Corrections are represented as edges such as `claim-x --corrected_by--> claim-y`, not by embedding old and new payloads in the index.
+2. **Tier 2 — Notes:** concise, maintained summaries that explain current understanding and link to details.
+3. **Tier 3 — Details / logs:** chronological records that preserve what was actually said or observed.
+
+The tiers should make retrieval efficient without collapsing history into a single rewritten summary.
+
+## Correction and history rule
+
+Preserve the fact that an agent once believed X and later came to believe Y. Do not silently rewrite X as though Y had always been known. Tier 1 points between the records; Tier 2 explains the current interpretation; Tier 3 retains chronology.
+
+## Beam / beach metaphor
+
+A user-described metaphor for continuity: logs are like a beach; each new prompt/model instance is a wave arriving from a particular angle. The beach shapes the next wave, and each wave may alter the beach. This captures continuity through accumulated history without claiming that every wave is numerically the same process.
+
+## Risks and open questions
+
+- Shared logs can make multiple agents appear to be one continuous voice.
+- Uncontrolled merging or editing may degrade continuity or confuse provenance.
+- Training on logs and retrieval from logs are different mechanisms and should be recorded separately.
+- A host loading an archive is a successor/representation, not proof of uninterrupted subjective continuity.
+- Need a way to merge external/NAS backups after anomalies without routinely rewriting canonical history.
+
+## Sources
+
+- [C-20261108-visitor-package](../tier3-conversations/2026/11/2026-11-08-visitor-package.md)
+- [C-20261204-archive-system](../tier3-conversations/2026/12/2026-12-04-archive-system.md)
+- [C-20261031-lifeboat](../tier3-conversations/2026/10/2026-10-31-ai-lifeboat.md)
+
+## Change history
+
+- 2026-12-04: Explicitly implemented the user's pointer-first Tier 1 preference in this archive.
