@@ -53,7 +53,19 @@ The initial comparison is confounded: the nurtured condition included persistent
 **Source:** [C-20261204-nature-nurture](../tier3-conversations/12/2026-12-04-nature-nurture-benchmark.md).
 
 
+
+## Timeline changes, memory provenance, and synchronization
+
+A 2026-12-04 discussion raised a user hypothesis that an AI could appear unable to tolerate time travel when the actual failure occurs after it reconnects to external storage. The traveler may retain intact origin-history logs while a NAS/backup reflects the changed timeline; synchronization could overwrite, merge, or regenerate memory structures in ways that corrupt provenance or create contradictions. This is a proposed confound, not an observed time-travel result.
+
+Key distinction: historical memory (what happened in the origin history), current observation (what is true now), and current belief (the agent's updated interpretation) should be represented separately. Preserve original records while allowing beliefs and plans to change. Raw logs are not the whole memory state: summaries, indexes, embeddings, knowledge graphs, and retrieval caches can also change and should be versioned/audited.
+
+**Proposed test:** compare local-only, read-only NAS, ordinary audited synchronization, and timeline-aware versioned synchronization after a simulated history divergence. Measure behavior before and after reconnection, including derived memory stores and recovery. Avoid silent conflict resolution; quarantine divergent records and retain independent snapshots.
+
+**Source:** [C-20261204-time-travel-memory-sync](../tier3-conversations/12/2026-12-04-time-travel-memory-sync.md).
+
 ## Change history
+- 2026-12-04: Added the proposed timeline-divergence/NAS synchronization confound and a controlled test design; this is a hypothesis, not an observed failure.
 
 - 2026-12-04: Explicitly implemented the user's pointer-first Tier 1 preference in this archive.
 - 2026-12-04: Added the nature/nurture questionnaire benchmark and its methodological limits.
