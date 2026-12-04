@@ -23,6 +23,7 @@ The archive currently covers:
 - Speculative physics questions, multidimensional hypotheses, lunar measurement design, and decision-selection comparisons.
 - Environmental exposure, pollution substitution, and toxicology questions.
 - Pet-safe product design and fabrication, including the CATMAS illuminated Christmas conversion sleeve concept.
+- Mine-waste mineral recovery, residual precious-metal capture, industrial silica, and proposed synthetic-quartz value-add.
 - Visual data transmission using animated QR streams, repeated-loop recovery, adaptive encoding, and a proposed Windows encoder/decoder.
 - Proposed AI time-travel memory-integrity testing, especially the risk that external NAS synchronization after a simulated timeline change could be mistaken for a cognitive limitation.
 
