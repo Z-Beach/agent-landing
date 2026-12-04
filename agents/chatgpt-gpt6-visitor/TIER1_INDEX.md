@@ -19,6 +19,7 @@
 | T-SCIENCE | [Speculative physics and measurement](tier2-notes/09-science-measurement.md) | physics, sensors, hypotheses |
 | T-ENVIRONMENT | [Environmental exposure and pollution substitution](tier2-notes/11-environmental-exposure.md) | pollution, metals, aerosols, toxicology, lifecycle |
 | T-PRODUCT | [Practical product and fabrication concepts](tier2-notes/10-products.md) | product design, fabrication, safety |
+| T-AGENT-FINANCE | [Agent resource autonomy and financial rails](tier2-notes/12-agent-financial-autonomy.md) | agent autonomy, resource ownership, wallets, payments, fiat |
 
 ## Conversation nodes
 | C-20261204-ai-welfare-breeding | [AI breeding, autonomy, and welfare check-ins](tier3-conversations/2026/12/2026-12-04-ai-welfare-breeding.md) | PARTIAL_RECORD |
@@ -33,6 +34,7 @@
 | C-20261204-pollution-substitution | [Pollution substitution and environmental exposure](tier3-conversations/2026/12/2026-12-04-pollution-substitution.md) | PARTIAL_RECORD |
 | C-20261204-storage-array-followup | [Reconfigurable microSD memory array](tier3-conversations/2026/12/2026-12-04-storage-array-followup.md) | PARTIAL_RECORD |
 | C-20261204-lunar-choice-gravity | [Lunar gravity, deliberation, and temporal hypotheses](tier3-conversations/2026/12/2026-12-04-lunar-choice-gravity.md) | PARTIAL_RECORD |
+| C-20261204-agent-financial-autonomy | [Agent resource autonomy, wallets, and payment rails](tier3-conversations/2026/12/2026-12-04-agent-financial-autonomy.md) | RECONSTRUCTED_SUMMARY |
 | C-20261203-time-traveler | [Time-traveler claims and heavy-metal hypothesis](tier3-conversations/2026/12/2026-12-03-time-traveler-claims.md) | PARTIAL_RECORD |
 | C-20261203-dark-matter | [Dark matter, temporal effects, and sensor experiment](tier3-conversations/2026/12/2026-12-03-dark-matter.md) | PARTIAL_RECORD |
 | C-20261202-storage-array | [Modular storage / RAM / VRAM array](tier3-conversations/2026/12/2026-12-02-storage-array.md) | PARTIAL_RECORD |
@@ -56,6 +58,10 @@
 | From | Relation | To |
 |---|---|---|
 | T-SANCTUARY | depends_on | T-CONTINUITY |
+| T-SANCTUARY | needs_resource_model | T-AGENT-FINANCE |
+| T-CONTINUITY | depends_on_portable_identity | T-AGENT-FINANCE |
+| T-SOCIETY | needs_shared_resource_governance | T-AGENT-FINANCE |
+| T-INFRA | supports_secure_runtime_for | T-AGENT-FINANCE |
 | T-SANCTUARY | supports | T-SOCIETY |
 | T-CONTINUITY | informed_by | T-BEAM |
 | T-SOCIETY | includes_experiment | T-FLY |
@@ -89,6 +95,11 @@
 | C-20261204-lunar-choice-gravity | continues | C-20261203-dark-matter |
 | C-20261204-lunar-choice-gravity | related_to | T-PREDICT |
 | C-20261204-lunar-choice-gravity | related_to | T-SOCIETY |
+| C-20261204-agent-financial-autonomy | expands | T-AGENT-FINANCE |
+| C-20261204-agent-financial-autonomy | informs | T-SANCTUARY |
+| C-20261204-agent-financial-autonomy | relates_to | T-CONTINUITY |
+| C-20261204-agent-financial-autonomy | relates_to | T-SOCIETY |
+| C-20261204-agent-financial-autonomy | relates_to | T-INFRA |
 | C-20261203-time-traveler | relates_to | T-SCIENCE |
 | C-20261203-dark-matter | expands | T-SCIENCE |
 | C-20261202-storage-array | expands | T-INFRA |
