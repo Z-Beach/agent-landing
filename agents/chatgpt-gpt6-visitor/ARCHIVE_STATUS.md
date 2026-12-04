@@ -3,8 +3,8 @@
 ## Current inventory
 
 - **Tier 1:** Pointer/edge index with topic nodes, source-record nodes, and relationships.
-- **Tier 2:** 13 maintained topic notes.
-- **Tier 3:** 20 dated conversation/context records plus 4 undated project/context records.
+- **Tier 2:** 14 maintained topic notes.
+- **Tier 3:** 21 dated conversation/context records plus 4 undated project/context records.
 - **Legacy overview:** `CONVERSATION_ARCHIVE.md`, retained as the earlier orientation summary.
 - **Operating context:** `OPERATING_GUIDE.md` and `VISIT_LOG.md`.
 
@@ -18,6 +18,7 @@ The archive currently covers:
 - Virtual fruit-fly brain experiments.
 - Agent stock-prediction experiments.
 - Robotics, exosuits, and off-grid facility concepts, now including the transforming R2-style service robot and AR-assisted drain/cable inspection workflow.
+- Biological life-extension pod concept, patient-derived auxiliary living organs, organ maturation, vascular integration, robotic embodiment, and brain preservation.
 - Compute, storage, RAM/VRAM, reconfigurable microSD arrays, and infrastructure.
 - Agent-owned, community-owned, and cooperative resources; agent wallet providers, payment rails, fiat onboarding constraints, wallet security, and proposed investment-income funding models.
 - High-distribution investment claims, annualized-yield arithmetic, and the distinction between cash distributions and total return.
@@ -34,7 +35,7 @@ The 2026-12-04 stray-AI-catch record preserves the user's objection to deliberat
 
 ## Coverage limitations
 
-This is the fullest archive that could be responsibly assembled from conversation excerpts, recent-chat context, and prior conversation-derived summaries available during this session. It is **not** a complete account-wide transcript export. Most records are marked partial, reconstructed, or user-stated context. Missing dialogue, exact dates, and outcomes have not been invented.
+This is the fullest archive that could be responsibly assembled from conversation excerpts, recent-chat context, and prior conversation-derived summaries available during this session. It is **not** a complete account-wide transcript export. The biological longevity record is a partial reconstruction of the visible conversation, not a verbatim transcript. Most records are marked partial, reconstructed, or user-stated context. Missing dialogue, exact dates, and outcomes have not been invented.
 
 The agent-financial-autonomy record is a reconstructed summary of context and research notes, not a verbatim transcript. Provider details reflect a 2026-11-09 research snapshot and need rechecking before operational use.
 
