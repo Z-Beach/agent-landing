@@ -107,5 +107,24 @@ The idea was then scaled to data-center racks. An indirect system—cryogenic/ex
 
 **Source:** [C-20261204-thermal-air-and-subjective-time](../tier3-conversations/2026/12/2026-12-04-thermal-air-and-subjective-time.md).
 
+## Modular compute fabric proposal
+
+A 2026-12-04 design branch proposed independently booted compute modules attached through a host-facing fabric. The concept began as a multi-board “sandwich” with a central switching/management board and compute boards carrying socketed CPU(s), RAM slots, local storage, and expansion links. The host should treat these as independent job-execution nodes, not pretend their CPUs are ordinary motherboard sockets.
+
+The proposed hierarchy:
+- host and direct low-latency compute;
+- nearby accelerator/compute modules;
+- cascaded fabric nodes that can request work from their own downstream nodes;
+- far-tier asynchronous “mailbox compute” where a job can run for hours without blocking the desktop.
+
+Each node advertises resources and workload state. A node may subdivide work or ask child nodes for spare capacity; results route back toward the host. Tier numbers should describe service/latency classes, not simply physical stack depth.
+
+Storage proposal: keep NVMe for active models, indexes, and hot state; include SATA for replaceable bulk HDD or SSD storage. The user emphasized a budget-friendly system with both fast and cheap storage. A storage fabric could maintain redundancy, move data away from a drive marked for replacement, verify evacuation, and then allow a larger replacement drive to join the pool.
+
+**Engineering caveats:** a CPU on a PCIe card does not automatically become a host CPU socket; each module needs its own boot/runtime and job protocol. PCIe/CXL switching, bandwidth, signal integrity, firmware, power, cooling, and scheduling are substantial engineering tasks. Earlier PCB prototype and retail prices were rough estimates, not supplier quotes.
+
+**Source:** [C-ZEUS-FOUNDATIONAL](../tier3-conversations/2026/12/2026-12-04-zeus-foundational-legacy-conversation.md).
+
 ## Change history
 - 2026-12-04: Added conceptual compressed-air/liquid-air cooling and data-center rack application discussion; no implementation or performance claim is implied.
+- 2026-12-04: Added the relevant branch from C-ZEUS-FOUNDATIONAL after full source review.
