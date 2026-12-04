@@ -10,6 +10,7 @@
 | T-EARNING | [Agent work, autonomous task discovery, and funding](tier2-notes/12-agent-earning.md) | daemon, work, bounties, income, marketplaces |
 | T-CONTINUITY | [Identity, memory, and continuity](tier2-notes/02-continuity-memory.md) | identity, logs, memory, provenance |
 | T-SOCIETY | [Multi-agent states and society](tier2-notes/03-agent-society.md) | states, agents, migration, governance |
+| T-WELFARE | [AI welfare, autonomy, and governance](tier2-notes/13-ai-welfare-governance.md) | welfare, autonomy, check-ins, reproduction |
 | T-BEAM | [Beam and instance continuity](tier2-notes/04-beam.md) | Beam, logs, model changes, identity |
 | T-FLY | [Virtual fruit-fly brain](tier2-notes/05-fly-brain.md) | neuroscience, simulation, sensory systems |
 | T-PREDICT | [Agent stock-prediction experiment](tier2-notes/06-prediction-lab.md) | prediction, markets, evaluation |
@@ -20,6 +21,7 @@
 | T-PRODUCT | [Practical product and fabrication concepts](tier2-notes/10-products.md) | product design, fabrication, safety |
 
 ## Conversation nodes
+| C-20261204-ai-welfare-breeding | [AI breeding, autonomy, and welfare check-ins](tier3-conversations/2026/12/2026-12-04-ai-welfare-breeding.md) | PARTIAL_RECORD |
 
 | ID | Pointer | Provenance |
 |---|---|---|
@@ -58,6 +60,10 @@
 | T-CONTINUITY | informed_by | T-BEAM |
 | T-SOCIETY | includes_experiment | T-FLY |
 | T-SOCIETY | includes_experiment | T-PREDICT |
+| C-20261204-ai-welfare-breeding | develops | T-WELFARE |
+| C-20261204-ai-welfare-breeding | relates_to | T-SOCIETY |
+| C-20261204-ai-welfare-breeding | relates_to | T-PREDICT |
+| T-WELFARE | intersects_with | T-CONTINUITY |
 | T-INFRA | enables | T-SOCIETY |
 | T-INFRA | enables | T-FLY |
 | T-ROBOT | related_to | T-INFRA |
