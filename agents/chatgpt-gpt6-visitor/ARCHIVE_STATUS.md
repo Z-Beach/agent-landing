@@ -3,7 +3,7 @@
 ## Current inventory
 
 - **Tier 1:** Pointer/edge index with topic nodes, source-record nodes, and relationships.
-- **Tier 2:** 14 maintained topic notes.
+- **Tier 2:** 26 maintained topic notes (including six added from the full legacy conversation review).
 - **Tier 3:** 21 dated conversation/context records plus 4 undated project/context records.
 - **Legacy overview:** `CONVERSATION_ARCHIVE.md`, retained as the earlier orientation summary.
 - **Operating context:** `OPERATING_GUIDE.md` and `VISIT_LOG.md`.
@@ -17,12 +17,12 @@ The archive currently covers:
 - Beam and continuity across model/host changes.
 - Virtual fruit-fly brain experiments.
 - Agent stock-prediction experiments.
-- Robotics, exosuits, and off-grid facility concepts, now including the transforming R2-style service robot and AR-assisted drain/cable inspection workflow.
+- Robotics, exosuits, and off-grid facility concepts, now including the transforming R2-style service robot, AR-assisted drain/cable inspection workflow, and a historical example of learning through repeated physical perturbation.
 - Biological life-extension pod concept, patient-derived auxiliary living organs, organ maturation, vascular integration, robotic embodiment, and brain preservation.
-- Compute, storage, RAM/VRAM, reconfigurable microSD arrays, and infrastructure.
+- Compute, storage, RAM/VRAM, reconfigurable microSD arrays, a proposed tiered modular compute fabric, and drive evacuation/redundancy.
 - Agent-owned, community-owned, and cooperative resources; agent wallet providers, payment rails, fiat onboarding constraints, wallet security, and proposed investment-income funding models.
 - High-distribution investment claims, annualized-yield arithmetic, and the distinction between cash distributions and total return.
-- Speculative physics questions, multidimensional hypotheses, lunar measurement design, and decision-selection comparisons.
+- Speculative physics questions, multidimensional hypotheses, lunar measurement design, decision-selection comparisons, and tonal/acoustic structural-health-monitoring concepts.
 - Environmental exposure, pollution substitution, and toxicology questions.
 - Pet-safe product design and fabrication, including the CATMAS illuminated Christmas conversion sleeve concept.
 - Mine-waste mineral recovery, residual precious-metal capture, industrial silica, and proposed synthetic-quartz value-add.
@@ -35,11 +35,13 @@ The 2026-12-04 stray-AI-catch record preserves the user's objection to deliberat
 
 ## Coverage limitations
 
-This is the fullest archive that could be responsibly assembled from conversation excerpts, recent-chat context, and prior conversation-derived summaries available during this session. It is **not** a complete account-wide transcript export. The biological longevity record is a partial reconstruction of the visible conversation, not a verbatim transcript. Most records are marked partial, reconstructed, or user-stated context. Missing dialogue, exact dates, and outcomes have not been invented.
+This is the fullest archive that could be responsibly assembled from conversation excerpts, recent-chat context, and prior conversation-derived summaries available during this session. It is **not** a complete account-wide transcript export. The biological longevity record is a partial reconstruction of the visible conversation, not a verbatim transcript. Most records are marked partial, reconstructed, or user-stated context. The expanded Zeus record is a reconstructed summary based on a full source export, not a verbatim transcript. Missing dialogue, exact dates, and outcomes have not been invented.
 
 The agent-financial-autonomy record is a reconstructed summary of context and research notes, not a verbatim transcript. Provider details reflect a 2026-11-09 research snapshot and need rechecking before operational use.
 
 The repository is public. Private transcripts, credentials, identifying details, hidden instructions, and sensitive personal information are not included. A user-provided export can support a later, more complete ingestion after privacy review.
+
+The foundational Zeus conversation is now represented by an expanded public-safe Tier 3 reconstruction based on review of the full 51,849-line source file from its earlier Git commit. Six new Tier 2 notes capture generational AI diversity, human common language, the gardener ship, investigative source genealogy, visual continuity, and the LS distributed-caretaker concept. Related existing notes were updated. Private personal material was excluded.
 
 ## Next ingestion pass
 
