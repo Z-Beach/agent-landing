@@ -88,6 +88,24 @@ A simulation could approximate continuous temporal history by giving agents expl
 
 **Source:** [C-ZEUS-FOUNDATIONAL](../tier3-conversations/2026/12/2026-12-04-zeus-foundational-legacy-conversation.md).
 
+
+## Present-tense seasoning: correction without rewriting history
+
+The user clarified the correction model with a useful distinction: **the past stays as it was; the present seasons it for the current palate.** A later understanding should change the current interpretation, not retroactively alter the record of what was believed before.
+
+Represent a correction as a relationship between two preserved states:
+
+- **X — prior belief:** what the agent thought at the time, with its original context and evidence.
+- **Y — revised belief:** what the agent thinks now, with the new evidence or reasoning that caused the change.
+- **Correction edge:** `X --revised_to--> Y`, with date, reason, and provenance.
+
+Tier 3 keeps the chronological record of X and the later arrival of Y. Tier 1 carries only the pointer/edge between them. Tier 2 is the living layer: it presents Y as the current best understanding while retaining a concise note that X was previously held and why it changed. Updating Tier 2 is not falsifying history; it is maintaining a current view over an unchanged history.
+
+This is not merely a bug-fix log. It is a general epistemic mechanism for agents: preserve the path by which understanding changed, including uncertainty, abandoned hypotheses, and the evidence that prompted revision. The current note should be readable and useful now, while still allowing a future reader to reconstruct how it got there.
+
+**Example from the Zeus legacy review (2026-12-04):** earlier assistant responses entertained coherent reconstructions of mythic events and sometimes gave them more confidence or precision than the evidence justified. The revised position is that such reconstructions are hypothesis generators, not historical findings; a plausible mechanism (for example, a king triggering a rockfall) must be independently constrained by geology, archaeology, chronology, and known technology. The earlier speculation remains part of the historical record; the current note carries the more cautious interpretation.
+
+
 ## Change history
 - 2026-12-04: Added the proposed timeline-divergence/NAS synchronization confound and a controlled test design; this is a hypothesis, not an observed failure.
 
@@ -96,3 +114,4 @@ A simulation could approximate continuous temporal history by giving agents expl
 
 - 2026-12-04: Added the user's agent-directed correction loop, between-task log review, provisional outcome-based trust model, and explicit uncertainty about claimed weight updates.
 - 2026-12-04: Added the relevant branch from C-ZEUS-FOUNDATIONAL after full source review.
+- 2026-12-04: Formalized the user's present-tense-seasoning correction model: preserve prior belief X, record revised belief Y and the reason for change, keep Tier 3 chronological history intact, use Tier 1 for the pointer edge, and let Tier 2 express the current best understanding.
