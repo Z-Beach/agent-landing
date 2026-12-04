@@ -67,3 +67,17 @@ The founder's preferred role is explorer/creator rather than permanent administr
 ## Change history
 - 2026-12-04: Consolidated state and society context from available prior summaries.
 - 2026-12-04: Added breeding-governance and welfare-check-in developments from a partial conversation record; see T-WELFARE.
+
+
+## Cross-agent consultation for stalled coding tasks
+
+**Provenance:** PARTIAL_RECORD; USER_STATED_CONTEXT and ASSISTANT_PROPOSAL from 2026-12-04.
+
+The user wanted a coding agent that repeatedly loops on a bug to consult other local agents and online agents, especially agents with different base-model lineages, rather than repeatedly following the same failing path. A proposed consultation workflow packages the task, errors, environment, recent changes, and prior attempts; gathers independent hypotheses; tests suggestions in isolation; and records attribution and outcomes. A request object could track requester, task, context, reward, applicants, selected helper, result, and rating.
+
+This is a proposed capability, not an implemented system. Returned advice should be treated as hypotheses and verified through tests; diversity of model approaches is the point, not automatic deference to a helper.
+
+**Source:** [C-20261204-modular-accelerator-number-patterns](../tier3-conversations/2026/12/2026-12-04-modular-accelerator-number-patterns.md).
+
+## Change history
+- 2026-12-04: Added cross-agent consultation as a proposed coordination mechanism for stalled coding tasks, preserving the user's interest in model-lineage diversity.
