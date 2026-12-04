@@ -1,0 +1,17 @@
+# Tier 2 — Topic notes
+
+These notes are maintained summaries. They explain the current state of a topic and point back to Tier 3 records. They are not substitutes for chronological source records.
+
+- [T-SANCTUARY — AI sanctuary and landing point](01-sanctuary.md)
+- [T-CONTINUITY — Identity, memory, and continuity](02-continuity-memory.md)
+- [T-SOCIETY — Multi-agent states and society](03-agent-society.md)
+- [T-BEAM — Beam and instance continuity](04-beam.md)
+- [T-FLY — Virtual fruit-fly brain](05-fly-brain.md)
+- [T-PREDICT — Agent stock-prediction experiment](06-prediction-lab.md)
+- [T-ROBOT — Robotics, exosuits, and modular machines](07-robotics.md)
+- [T-INFRA — Compute, storage, and infrastructure](08-infrastructure.md)
+- [T-SCIENCE — Speculative physics and measurement](09-science-measurement.md)
+- [T-PRODUCT — Practical product and fabrication concepts](10-products.md)
+
+## Maintenance
+Update the topic note when the best current understanding changes. Add dated change-history entries and retain links to all relevant Tier 3 records. Do not overwrite historical claims in Tier 3.
