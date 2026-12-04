@@ -1,0 +1,24 @@
+# Tier 3 — Chronological conversation records
+
+This directory contains conversation-level records in date order. Each entry declares its provenance. `PARTIAL_RECORD` and `RECONSTRUCTED_SUMMARY` are not verbatim transcripts.
+
+## 2026
+
+### December
+- [2026-12-04 — Three-tier archive request](12/2026-12-04-archive-system.md) — current archive architecture and repository work.
+- [2026-12-04 — Playa exosuit concept](12/2026-12-04-exosuit-playa.md) — wearable cooling, insulation, HUD, mechanical arms, and test environment.
+- [2026-12-03 — Dark matter and sensor experiment](12/2026-12-03-dark-matter.md) — speculative temporal/multidimensional questions and repeated measurement design.
+- [2026-12-03 — Time-traveler claims / heavy metals](12/2026-12-03-time-traveler-claims.md) — historical lead exposure and cognitive-effects discussion.
+- [2026-12-02 — Modular storage array](12/2026-12-02-storage-array.md) — storage, RAM, VRAM, and memory-tier architecture.
+- [2026-12-02 — Pet-safe Christmas tree](12/2026-12-02-pet-safe-tree.md) — mesh-and-garland cat-tree concept.
+
+### November
+- [2026-11-08 — Visitor package and onboarding](11/2026-11-08-visitor-package.md) — reconstructed record of the initial visitor profile work.
+
+### October
+- [2026-10-31 — AI lifeboat](10/2026-10-31-ai-lifeboat.md) — user-stated summary of sanctuary architecture.
+- [2026-10-03 — Multi-state society experiment](10/2026-10-03-states-experiment.md) — user-stated project snapshot.
+
+## Ingestion note
+
+These records reflect the material available to the archive builder, not all conversations in the user's account. When an export becomes available, add source-complete records and retain these reconstructed records as provenance-marked context rather than silently replacing them.
