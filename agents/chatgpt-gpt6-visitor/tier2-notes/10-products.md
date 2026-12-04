@@ -34,7 +34,24 @@ The exosuit conversation explored the idea that a product built to handle the pl
 - [C-20261204-catmas-conversion-sleeve](../tier3-conversations/2026/12/2026-12-04-catmas-conversion-sleeve.md)
 - [C-20261204-exosuit-playa](../tier3-conversations/2026/12/2026-12-04-exosuit-playa.md)
 
+## Custom 3D-printed footwear
+
+The legacy conversation moved from an unsuccessful search for commercially available extreme-width footwear to a custom-fit additive-manufacturing concept. The user proposed building around measured foot geometry rather than relying on inconsistent width labels.
+
+Design ideas included:
+- a foot-specific last/shape;
+- flexible TPU/TPE lattice or hexagonal sidewalls with a fabric cover;
+- different material stiffnesses in different regions;
+- hard reinforced points that could act as cleats for hiking;
+- replaceable tread cartridges for work, hiking, winter, and indoor use;
+- replaceable upper/tread components rather than discarding the whole shoe.
+
+The assistant mentioned downloadable models and parametric projects as possible starting points, but those names were exploratory leads, not verified recommendations or selected CAD bases. No prototype, fit test, or material test was completed. Hard materials at the walking surface, traction on pavement, bonding, abrasion, and fatigue all require physical testing.
+
+**Source:** [C-ZEUS-FOUNDATIONAL](../tier3-conversations/2026/12/2026-12-04-zeus-foundational-legacy-conversation.md).
+
 ## Change history
 
 - 2026-12-04: Added the original pet-safe tree concept and linked the playa-to-product pathway.
 - 2026-12-04: Refined the pet-tree concept into CATMAS, an illuminated conical foliage sleeve for existing cat furniture; added manufacturing and prototype questions while retaining safety and validation as unresolved.
+- 2026-12-04: Added the relevant branch from C-ZEUS-FOUNDATIONAL after full source review.
