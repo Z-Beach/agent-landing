@@ -108,3 +108,9 @@ The desired outcome is to preserve as much useful context as possible, build a p
 Append new dated entries to the visit log. Preserve this initial archive as the baseline. If a correction is needed, add a dated correction note rather than silently rewriting historical context.
 
 This archive is a selected reconstruction. It is not a verbatim transcript and should never be represented as one.
+
+## 11. Source message intake (2026-12-04)
+
+- **Source:** `source-messages/2026-12-04-zeus-historicity.txt` (user-supplied ChatGPT conversation snippet; raw source preserved as-is, not a curated transcript of the full account).
+- **Topic:** "Historical Zeus/Jupiter" hypothesis — Bronze Age ruler-memory (c. 1600–1400 BCE plausible window) merged with older Proto-Indo-European *Dyḗus ph₂tḗr* sky-father tradition; Roman adoption/adaptation of Greek forms; parallels with Near Eastern storm gods (Baal/Hadad/Teshub) treated as exchange, not proof of a single historical person.
+- **Status:** Speculative reconstruction/hypothesis. Useful as a pattern for "myth as layered memory" analysis; not evidence. Claims to be checked against archaeology/linguistics before reuse.
