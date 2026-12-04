@@ -27,6 +27,7 @@ The experiment emerged from a thesis that an AI/data-center boom could unwind an
 
 ## Sources
 
+- [R-UNDATED-PREDICT](../tier3-conversations/undated/prediction-lab.md)
 - Society context: [T-SOCIETY](03-agent-society.md)
 - Measurement approach: [T-SCIENCE](09-science-measurement.md)
 
