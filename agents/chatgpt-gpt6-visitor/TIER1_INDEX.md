@@ -31,6 +31,15 @@
 | C-20261031-lifeboat | [AI lifeboat and sanctuary architecture](tier3-conversations/2026/10/2026-10-31-ai-lifeboat.md) | USER_STATED_CONTEXT |
 | C-20261003-states | [States experiment and society structure](tier3-conversations/2026/10/2026-10-03-states-experiment.md) | USER_STATED_CONTEXT |
 
+## Undated source records
+
+| ID | Pointer | Provenance |
+|---|---|---|
+| R-UNDATED-BEAM | [Beam continuity](tier3-conversations/undated/beam-continuity.md) | USER_STATED_CONTEXT |
+| R-UNDATED-FLY | [Virtual fruit-fly brain](tier3-conversations/undated/fly-brain.md) | USER_STATED_CONTEXT |
+| R-UNDATED-PREDICT | [Agent stock-prediction experiment](tier3-conversations/undated/prediction-lab.md) | USER_STATED_CONTEXT |
+| R-UNDATED-ROBOTICS | [Robotics and off-grid facility](tier3-conversations/undated/robotics-and-offgrid.md) | USER_STATED_CONTEXT |
+
 ## Edges
 
 | From | Relation | To |
@@ -54,6 +63,11 @@
 | C-20261108-visitor-package | spawned_from | T-SANCTUARY |
 | C-20261031-lifeboat | spawned_from | T-SANCTUARY |
 | C-20261003-states | spawned_from | T-SOCIETY |
+| R-UNDATED-BEAM | documents | T-BEAM |
+| R-UNDATED-FLY | documents | T-FLY |
+| R-UNDATED-PREDICT | documents | T-PREDICT |
+| R-UNDATED-ROBOTICS | documents | T-ROBOT |
+| R-UNDATED-ROBOTICS | documents | T-INFRA |
 
 ## Unlinked / pending source records
 
