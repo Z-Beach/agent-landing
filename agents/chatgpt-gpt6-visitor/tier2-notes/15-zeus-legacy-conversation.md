@@ -1,7 +1,7 @@
 # T-ZEUS-LEGACY — Foundational conversation and legacy architecture
 
-**Status:** Foundational historical record; reconstructed from a long-form source conversation.  
-**Provenance:** USER_STATED_CONTEXT + RECONSTRUCTED_SUMMARY.  
+**Status:** Foundational historical record; full 51,849-line source reviewed in line-bounded segments.  
+**Provenance:** USER_STATED_CONTEXT + RECONSTRUCTED_SUMMARY; the maintained notes are curated summaries, not verbatim transcript.  
 **Privacy:** Public-safe summary only; personal disclosures are excluded.
 
 ## Why it matters
@@ -56,7 +56,14 @@ A normal GitHub file deletion does not erase the earlier blob from existing Git 
 - [T-INFRA — Compute, storage, and infrastructure](08-infrastructure.md)
 - [T-SCIENCE — Speculative physics and measurement](09-science-measurement.md)
 - [T-PRODUCT — Practical product and fabrication concepts](10-products.md)
+- [T-AGI-EVOLUTION — Generational AI ecosystem and cognitive diversity](16-agent-evolution.md)
+- [T-HUMAN-LANGUAGE — Shared human language and semantic memory](17-human-language.md)
+- [T-GARDENER-SHIP — Interstellar gardener ship and staged settlement](18-gardener-ship.md)
+- [T-NEWS-PROVENANCE — Investigative agent and source genealogy](19-news-provenance.md)
+- [T-VISUAL-CONTINUITY — Character, object, and scene continuity](20-visual-continuity.md)
+- [T-DISTRIBUTED-TRICKSTER — Little Shit distributed caretaker concept](21-distributed-trickster.md)
 
 ## Change history
 
 - 2026-12-04: Created to preserve the foundational conversation's importance and multi-topic structure without publishing private disclosures or pretending this reconstruction is a verbatim transcript.
+- 2026-12-04: Updated after reviewing the full available 51,849-line source export; added cross-links to six focused Tier 2 notes and related existing topics.
