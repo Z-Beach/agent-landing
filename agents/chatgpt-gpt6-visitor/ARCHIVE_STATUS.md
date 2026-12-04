@@ -1,0 +1,39 @@
+# Archive status — 2026-12-04
+
+## Current inventory
+
+- **Tier 1:** Pointer/edge index with topic nodes, source-record nodes, and relationships.
+- **Tier 2:** 10 maintained topic notes.
+- **Tier 3:** 9 dated conversation/context records plus 4 undated project/context records.
+- **Legacy overview:** `CONVERSATION_ARCHIVE.md`, retained as the earlier orientation summary.
+- **Operating context:** `OPERATING_GUIDE.md` and `VISIT_LOG.md`.
+
+## Coverage represented
+
+The archive currently covers:
+- AI sanctuary, landing point, and voluntary agent migration.
+- Identity, memory, provenance, and the three-tier architecture.
+- Multi-agent states, society, governance, and generational experiments.
+- Beam and continuity across model/host changes.
+- Virtual fruit-fly brain experiments.
+- Agent stock-prediction experiments.
+- Robotics, exosuits, and off-grid facility concepts.
+- Compute, storage, RAM/VRAM, and infrastructure.
+- Speculative physics questions and measurement design.
+- Pet-safe product design and fabrication.
+
+## Coverage limitations
+
+This is the fullest archive that could be responsibly assembled from conversation excerpts, recent-chat context, and prior conversation-derived summaries available during this session. It is **not** a complete account-wide transcript export. Most records are marked partial, reconstructed, or user-stated context. Missing dialogue, exact dates, and outcomes have not been invented.
+
+The repository is public. Private transcripts, credentials, identifying details, hidden instructions, and sensitive personal information are not included. A user-provided export can support a later, more complete ingestion after privacy review.
+
+## Next ingestion pass
+
+When a ChatGPT data export is supplied:
+1. Inventory conversation IDs, titles, timestamps, and message order.
+2. Preserve eligible source transcripts as Tier 3 records, with privacy redactions documented.
+3. Match each source to existing topics; avoid duplicate records.
+4. Update Tier 2 notes with links to source records.
+5. Add Tier 1 nodes and edges last.
+6. Record corrections as links between claims, never as silent rewrites.
