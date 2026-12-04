@@ -24,3 +24,5 @@ These notes are maintained summaries. They explain the current state of a topic 
 
 ## Maintenance
 Update the topic note when the best current understanding changes. Add dated change-history entries and retain links to all relevant Tier 3 records. Do not overwrite historical claims in Tier 3.
+
+- [T-ZEUS-LEGACY — Foundational conversation and legacy architecture](15-zeus-legacy-conversation.md)
