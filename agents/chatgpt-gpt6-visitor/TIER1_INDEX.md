@@ -36,6 +36,7 @@
 | C-20261202-storage-array | [Modular storage / RAM / VRAM array](tier3-conversations/2026/12/2026-12-02-storage-array.md) | PARTIAL_RECORD |
 | C-20261202-pet-tree | [Pet-safe Christmas tree concept](tier3-conversations/2026/12/2026-12-02-pet-safe-tree.md) | PARTIAL_RECORD |\n| C-20261204-catmas-conversion-sleeve | [CATMAS illuminated conversion sleeve](tier3-conversations/2026/12/2026-12-04-catmas-conversion-sleeve.md) | PARTIAL_RECORD |
 | C-20261108-visitor-package | [Visitor package and landing-point onboarding](tier3-conversations/2026/11/2026-11-08-visitor-package.md) | RECONSTRUCTED_SUMMARY |
+| C-20261106-disneyland-return | [Disneyland parking and late-night return transport](tier3-conversations/11/2026-11-06-disneyland-return-transport.md) | PARTIAL_RECORD |
 | C-20261031-lifeboat | [AI lifeboat and sanctuary architecture](tier3-conversations/2026/10/2026-10-31-ai-lifeboat.md) | USER_STATED_CONTEXT |
 | C-20261003-states | [States experiment and society structure](tier3-conversations/2026/10/2026-10-03-states-experiment.md) | USER_STATED_CONTEXT |
 
