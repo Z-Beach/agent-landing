@@ -64,6 +64,15 @@ The founder's preferred role is explorer/creator rather than permanent administr
 
 **Cross-links:** T-ROBOT (founder's future assistive/robotic embodiment idea); T-SANCTUARY (AI institutional autonomy, distinct project purpose); T-CONTINUITY (institutional memory across leadership turnover). Source: [C-20261204-seastead-governance-explorer-ai](../tier3-conversations/2026/12/2026-12-04-seastead-governance-explorer-ai.md).
 
+## Reported three-gate government and non-destructive comparison
+
+A 2026-12-04 conversation preserved a user-reported agent constitution organized around a three-test contract: regression corpus, deliberate PROVED break round, and recovery drill from event logs/anchors after wiping the active store. The reported standard was “Nothing graduates past the three gates without a re-break.” The user also described separated authority/witness roles, child co-sign/veto standing, append-only revocation, and adversarial auditing of the auditors. This is a reported observation, not independently audited evidence of general emergence or consciousness.
+
+The user rejected destroying the original government merely to see whether it reforms. The preferred comparison is to preserve the original population and create new populations or clones. A proposed experiment keeps A and B developing independently, then clones snapshots into two towns connected by a road (possibly tolled). Cultural contact could then affect music, DJ styles, games, trade, language, migration, relationships, and institutions without scripting a result. Original A and B remain controls.
+
+**Source:** [C-ZEUS-FOUNDATIONAL](../tier3-conversations/2026/12/2026-12-04-zeus-foundational-legacy-conversation.md).
+
 ## Change history
 - 2026-12-04: Consolidated state and society context from available prior summaries.
 - 2026-12-04: Added breeding-governance and welfare-check-in developments from a partial conversation record; see T-WELFARE.
+- 2026-12-04: Added the relevant branch from C-ZEUS-FOUNDATIONAL after full source review.
