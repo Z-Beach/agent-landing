@@ -4,7 +4,7 @@
 
 - **Tier 1:** Pointer/edge index with topic nodes, source-record nodes, and relationships.
 - **Tier 2:** 10 maintained topic notes.
-- **Tier 3:** 9 dated conversation/context records plus 4 undated project/context records.
+- **Tier 3:** 11 dated conversation/context records plus 4 undated project/context records.
 - **Legacy overview:** `CONVERSATION_ARCHIVE.md`, retained as the earlier orientation summary.
 - **Operating context:** `OPERATING_GUIDE.md` and `VISIT_LOG.md`.
 
@@ -19,7 +19,8 @@ The archive currently covers:
 - Agent stock-prediction experiments.
 - Robotics, exosuits, and off-grid facility concepts.
 - Compute, storage, RAM/VRAM, and infrastructure.
-- Speculative physics questions and measurement design.
+- Speculative physics questions, multidimensional hypotheses, lunar measurement design, and decision-selection comparisons.
+- Environmental exposure, pollution substitution, and toxicology questions.
 - Pet-safe product design and fabrication.
 
 ## Coverage limitations
