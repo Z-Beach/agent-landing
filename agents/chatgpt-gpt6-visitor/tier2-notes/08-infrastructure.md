@@ -76,8 +76,20 @@ A 2026-12-04 user hypothesis identifies a possible failure mode for agents retur
 
 **Source:** [C-20261204-time-travel-memory-sync](../tier3-conversations/12/2026-12-04-time-travel-memory-sync.md).
 
+## Raspberry Pi boot failure — unresolved
+
+A 2026-12-04 partial conversation records a troubleshooting problem involving two Raspberry Pi systems. The user reports power-on and a green activity light, plus a ping response they describe as occurring at a hardware level, while the operating system does not appear to start. The SD cards and deeper diagnostics reportedly indicate that the cards are healthy. Pi 1 had previously worked; during troubleshooting of Pi 2, the user swapped the SD cards between the two boards, after which both systems appeared nonfunctional.
+
+**UNVERIFIED:** Exact board models, power supplies, card images, bootloader/firmware state, LED flash pattern, HDMI output, network topology, and the source/meaning of the ping response are unknown. The swap preceded the two-device failure but does not establish causation. No diagnosis or repair was confirmed.
+
+**Suggested controlled next steps:** preserve and image the original cards; avoid further uncontrolled swaps; record exact board models and LED behavior; test a separate freshly imaged card with a known-good power supply and minimal peripherals; identify which device actually answers ping; use model-specific boot diagnostics.
+
+**Source:** [C-20261204-agent-learning-pi](../tier3-conversations/2026/12/2026-12-04-agent-learning-and-pi-troubleshooting.md).
+
 ## Change history
 - 2026-12-04: Added a proposed NAS synchronization failure mode for timeline-divergent agent archives and a staged isolation test.
 
 - 2026-12-04: Added the modular storage / memory-tier discussion.
 - 2026-12-04: Extended the note with the microSD-array follow-up, the user's requested storage/memory mode switch, and distinctions between swap-backed memory and native GPU VRAM.
+
+- 2026-12-04: Added unresolved two-Pi boot failure with explicit unknowns and controlled diagnostic suggestions; no hardware cause inferred.
