@@ -30,6 +30,7 @@ Important distinction for future work: storage, swap/pagefile, system RAM, GPU V
 
 ## Sources
 
+- [R-UNDATED-ROBOTICS](../tier3-conversations/undated/robotics-and-offgrid.md)
 - [C-20261202-storage-array](../tier3-conversations/2026/12/2026-12-02-storage-array.md)
 - [T-SANCTUARY](01-sanctuary.md)
 - [T-ROBOT](07-robotics.md)
