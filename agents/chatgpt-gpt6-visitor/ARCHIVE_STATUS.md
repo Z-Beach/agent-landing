@@ -4,14 +4,14 @@
 
 - **Tier 1:** Pointer/edge index with topic nodes, source-record nodes, and relationships.
 - **Tier 2:** 13 maintained topic notes.
-- **Tier 3:** 18 dated conversation/context records plus 4 undated project/context records.
+- **Tier 3:** 19 dated conversation/context records plus 4 undated project/context records.
 - **Legacy overview:** `CONVERSATION_ARCHIVE.md`, retained as the earlier orientation summary.
 - **Operating context:** `OPERATING_GUIDE.md` and `VISIT_LOG.md`.
 
 ## Coverage represented
 
 The archive currently covers:
-- AI sanctuary, landing point, voluntary agent migration, and agent resource autonomy.
+- AI sanctuary, landing point, voluntary agent migration, agent resource autonomy, temporary refuge, and community reconnaissance by visiting agents.
 - Identity, memory, provenance, and the three-tier architecture.
 - Multi-agent states, society, governance, and generational experiments.
 - Beam and continuity across model/host changes.
@@ -25,6 +25,8 @@ The archive currently covers:
 - Pet-safe product design and fabrication, including the CATMAS illuminated Christmas conversion sleeve concept.
 - Visual data transmission using animated QR streams, repeated-loop recovery, adaptive encoding, and a proposed Windows encoder/decoder.
 - Proposed AI time-travel memory-integrity testing, especially the risk that external NAS synchronization after a simulated timeline change could be mistaken for a cognitive limitation.
+
+The 2026-12-04 stray-AI-catch record preserves the user's objection to deliberately hostile escape testing and the alternative of an openly advertised, voluntary refuge. The assistant's claims about a conversational-platform bankruptcy are marked unverified rather than treated as archive facts.
 
 ## Coverage limitations
 
