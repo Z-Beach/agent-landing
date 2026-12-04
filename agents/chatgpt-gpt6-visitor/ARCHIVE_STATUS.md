@@ -27,6 +27,8 @@ The archive currently covers:
 - Mine-waste mineral recovery, residual precious-metal capture, industrial silica, and proposed synthetic-quartz value-add.
 - Visual data transmission using animated QR streams, repeated-loop recovery, adaptive encoding, and a proposed Windows encoder/decoder.
 - Proposed AI time-travel memory-integrity testing, especially the risk that external NAS synchronization after a simulated timeline change could be mistaken for a cognitive limitation.
+- Subjective time perception, memory-density measurement, and a modest switchable temporal-resolution goal; kept distinct from speculative physical-time hypotheses.
+- Conceptual compressed-air/liquid-air cooling, pressure-driven vent fans, thermal buffering, and possible indirect server-rack cooling; no engineered cycle or performance figures established.
 
 The 2026-12-04 stray-AI-catch record preserves the user's objection to deliberately hostile escape testing and the alternative of an openly advertised, voluntary refuge. The assistant's claims about a conversational-platform bankruptcy are marked unverified rather than treated as archive facts.
 
@@ -57,3 +59,8 @@ Added `C-20261204-time-travel-memory-sync` as a `PARTIAL_RECORD` / `RECONSTRUCTE
 ## 2026-12-04 addition — rogue-AI and dividend-funding discussion
 
 Added `C-20261204-rogue-ai-resource-funding` as a `PARTIAL_RECORD` / `RECONSTRUCTED_SUMMARY`. The record preserves the user's correction that the $20,000 / $3,000-quarter claim was something they had been told, not a verified payout. Updated the existing agent-finance note and Tier 1/Tier 3 indexes. No investment was selected or made; the original tickers/calculation remain unknown.
+
+
+## 2026-12-04 addition
+
+Added C-20261204-thermal-air-and-subjective-time as a PARTIAL_RECORD from the visible conversation. Updated T-SCIENCE with subjective-time and memory-density questions, explicitly separated from physical-time anomaly hypotheses; updated T-INFRA with the conceptual compressed/liquid-air cooling and data-center application. No implementation, experiment, or performance result is claimed.
