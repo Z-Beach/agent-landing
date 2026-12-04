@@ -8,6 +8,7 @@ This directory contains conversation-level records in date order. Each entry dec
 - [2026-12-04 — Three-tier archive request](12/2026-12-04-archive-system.md) — current archive architecture and repository work.
 - [2026-12-04 — Playa exosuit concept](12/2026-12-04-exosuit-playa.md) — wearable cooling, insulation, HUD, mechanical arms, and test environment.
 - [2026-12-04 — Mech arm control and four-arm configuration](12/2026-12-04-mech-arm-control.md) — brace-operated mechanical arms, independent secondary arms, control modes, and load-path safety.
+- [2026-12-04 — Pollution substitution and environmental exposure](12/2026-12-04-pollution-substitution.md) — vaping, ionic-wind propulsion, satellite re-entry, and generational health questions.
 - [2026-12-03 — Dark matter and sensor experiment](12/2026-12-03-dark-matter.md) — speculative temporal/multidimensional questions and repeated measurement design.
 - [2026-12-03 — Time-traveler claims / heavy metals](12/2026-12-03-time-traveler-claims.md) — historical lead exposure and cognitive-effects discussion.
 - [2026-12-02 — Modular storage array](12/2026-12-02-storage-array.md) — storage, RAM, VRAM, and memory-tier architecture.
