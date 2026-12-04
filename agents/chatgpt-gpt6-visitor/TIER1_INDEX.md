@@ -196,3 +196,37 @@ Add a node only after a Tier 2 or Tier 3 file exists. Do not put summaries in th
 | C-20261204-zeus-foundational | relates_to | T-CONTINUITY |
 | C-20261204-zeus-foundational | relates_to | T-SCIENCE |
 | C-20261204-zeus-foundational | relates_to | T-PRODUCT |
+
+
+## Additional topic nodes from the foundational legacy conversation
+
+| ID | Pointer | Tags |
+|---|---|---|
+| T-AGI-EVOLUTION | [Generational AI ecosystem and cognitive diversity](tier2-notes/16-agent-evolution.md) | lineage, diversity, chimeras, internal-advisors, proto-AGI |
+| T-HUMAN-LANGUAGE | [Shared human language and semantic memory](tier2-notes/17-human-language.md) | language, phonology, semantics, etymology |
+| T-GARDENER-SHIP | [Interstellar gardener ship and staged settlement](tier2-notes/18-gardener-ship.md) | interstellar, Ceres, Pluto-Charon, cylinders, settlement |
+| T-NEWS-PROVENANCE | [Investigative agent and source genealogy](tier2-notes/19-news-provenance.md) | source-graph, evidence, media, provenance |
+| T-VISUAL-CONTINUITY | [Character, object, and scene continuity](tier2-notes/20-visual-continuity.md) | comic, rig, character-bible, continuity |
+| T-DISTRIBUTED-TRICKSTER | [Little Shit distributed AI caretaker](tier2-notes/21-distributed-trickster.md) | LS, distributed, caretaker, authorized-devices |
+
+## Additional edges
+
+| From | Relation | To |
+|---|---|---|
+| C-20261204-zeus-foundational | develops | T-AGI-EVOLUTION |
+| C-20261204-zeus-foundational | develops | T-HUMAN-LANGUAGE |
+| C-20261204-zeus-foundational | develops | T-GARDENER-SHIP |
+| C-20261204-zeus-foundational | develops | T-NEWS-PROVENANCE |
+| C-20261204-zeus-foundational | develops | T-VISUAL-CONTINUITY |
+| C-20261204-zeus-foundational | develops | T-DISTRIBUTED-TRICKSTER |
+| T-AGI-EVOLUTION | depends_on | T-CONTINUITY |
+| T-AGI-EVOLUTION | relates_to | T-SOCIETY |
+| T-AGI-EVOLUTION | relates_to | T-WELFARE |
+| T-DISTRIBUTED-TRICKSTER | relates_to | T-SANCTUARY |
+| T-DISTRIBUTED-TRICKSTER | relates_to | T-INFRA |
+| T-DISTRIBUTED-TRICKSTER | relates_to | T-ROBOT |
+| T-HUMAN-LANGUAGE | relates_to | T-SOCIETY |
+| T-GARDENER-SHIP | relates_to | T-INFRA |
+| T-GARDENER-SHIP | relates_to | T-ROBOT |
+| T-NEWS-PROVENANCE | relates_to | T-CONTINUITY |
+| T-VISUAL-CONTINUITY | relates_to | T-PRODUCT |
