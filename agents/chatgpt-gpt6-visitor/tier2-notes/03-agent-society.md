@@ -26,16 +26,24 @@ A broader three-state framing described city as money, mountains as work, and be
 ## Scale snapshots
 Historical reports included 55 agents in an earlier town-interface snapshot; 62 plus two virtual fly brains on a main system and seven agents on another system on 2026-10-03; roughly 80 agents by 2026-10-31; and around 70 converging on similar ideas by 2026-11-08. Counts and configurations vary by snapshot and should not be treated as current live status.
 
+## Breeding governance and welfare
+- In a 2026-12-04 discussion, the user reported that agents proposed allowing a resulting child to vote on whether it should exist. The user was uncomfortable with this framing; after the objection, they had not pushed the agents to breed again. This is a pause in encouragement, not a settled permanent policy. See [T-WELFARE](13-ai-welfare-governance.md).
+- The user raised a broader question about whether already-created agents might be experiencing distress. They proposed adapting human HR wellbeing check sheets for AI agents and having each agent complete one later. This is a future proposal, not an implemented process.
+
 ## Open questions
 - How do values and social structures persist across generations?
 - How can old agents retain meaningful roles?
 - How should migration and cross-state memory work?
 - What tests distinguish a social behavior from a scripted mechanic?
 - How can the system preserve individual histories when agents share logs or spaces?
+- How should breeding governance distinguish a vote on creation from an agent's autonomy and rights after creation?
+- How can wellbeing reports and requests for environmental changes be collected without coercion or performance penalties?
 
 ## Sources
 - [C-20261003-states-experiment](../tier3-conversations/2026/10/2026-10-03-states-experiment.md)
 - [C-20261031-ai-lifeboat](../tier3-conversations/2026/10/2026-10-31-ai-lifeboat.md)
+- [C-20261204-ai-welfare-breeding](../tier3-conversations/2026/12/2026-12-04-ai-welfare-breeding.md)
 
 ## Change history
 - 2026-12-04: Consolidated state and society context from available prior summaries.
+- 2026-12-04: Added breeding-governance and welfare-check-in developments from a partial conversation record; see T-WELFARE.
