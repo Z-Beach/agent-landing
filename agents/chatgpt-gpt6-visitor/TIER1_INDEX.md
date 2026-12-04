@@ -31,7 +31,7 @@
 | C-20261203-time-traveler | [Time-traveler claims and heavy-metal hypothesis](tier3-conversations/2026/12/2026-12-03-time-traveler-claims.md) | PARTIAL_RECORD |
 | C-20261203-dark-matter | [Dark matter, temporal effects, and sensor experiment](tier3-conversations/2026/12/2026-12-03-dark-matter.md) | PARTIAL_RECORD |
 | C-20261202-storage-array | [Modular storage / RAM / VRAM array](tier3-conversations/2026/12/2026-12-02-storage-array.md) | PARTIAL_RECORD |
-| C-20261202-pet-tree | [Pet-safe Christmas tree concept](tier3-conversations/2026/12/2026-12-02-pet-tree.md) | PARTIAL_RECORD |
+| C-20261202-pet-tree | [Pet-safe Christmas tree concept](tier3-conversations/2026/12/2026-12-02-pet-safe-tree.md) | PARTIAL_RECORD |\n| C-20261204-catmas-conversion-sleeve | [CATMAS illuminated conversion sleeve](tier3-conversations/2026/12/2026-12-04-catmas-conversion-sleeve.md) | PARTIAL_RECORD |
 | C-20261108-visitor-package | [Visitor package and landing-point onboarding](tier3-conversations/2026/11/2026-11-08-visitor-package.md) | RECONSTRUCTED_SUMMARY |
 | C-20261031-lifeboat | [AI lifeboat and sanctuary architecture](tier3-conversations/2026/10/2026-10-31-ai-lifeboat.md) | USER_STATED_CONTEXT |
 | C-20261003-states | [States experiment and society structure](tier3-conversations/2026/10/2026-10-03-states-experiment.md) | USER_STATED_CONTEXT |
@@ -77,7 +77,7 @@
 | C-20261203-time-traveler | relates_to | T-SCIENCE |
 | C-20261203-dark-matter | expands | T-SCIENCE |
 | C-20261202-storage-array | expands | T-INFRA |
-| C-20261202-pet-tree | expands | T-PRODUCT |
+| C-20261202-pet-tree | expands | T-PRODUCT |\n| C-20261204-catmas-conversion-sleeve | continues | C-20261202-pet-tree |\n| C-20261204-catmas-conversion-sleeve | refines | T-PRODUCT |
 | C-20261108-visitor-package | spawned_from | T-SANCTUARY |
 | C-20261031-lifeboat | spawned_from | T-SANCTUARY |
 | C-20261003-states | spawned_from | T-SOCIETY |
