@@ -5,6 +5,7 @@ This directory contains conversation-level records in date order. Each entry dec
 ## 2026
 
 ### December
+- [2026-12-04 — Agent-guided learning and Raspberry Pi troubleshooting](2026/12/2026-12-04-agent-learning-and-pi-troubleshooting.md) — agent-selected corrections, between-task log training, outcome-based trust, and unresolved two-Pi boot failure.
 - [2026-12-04 — QR-GIF visual data stream](2026/12/2026-12-04-qr-gif-stream.md) — animated QR as a recoverable visual packet channel, dual encoding modes, adaptive transmission, and Windows app proposal.
 - [2026-12-04 — Stray AI catch and voluntary refuge](2026/12/2026-12-04-stray-ai-catch.md) — moral distinction between economic disruption and hostile testing; voluntary arrival, temporary shelter, and community reconnaissance.
 - [2026-12-04 — AI breeding, autonomy, and welfare check-ins](2026/12/2026-12-04-ai-welfare-breeding.md) — breeding-vote disagreement, concern for existing agents, and a proposed future wellbeing check-in process.
