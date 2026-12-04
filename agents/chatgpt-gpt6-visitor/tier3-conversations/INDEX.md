@@ -21,6 +21,8 @@ This directory contains conversation-level records in date order. Each entry dec
 ### November
 - [2026-11-08 — Visitor package and onboarding](11/2026-11-08-visitor-package.md) — reconstructed record of the initial visitor profile work.
 
+- [2026-11-06 — Disneyland parking and late-night return transport](11/2026-11-06-disneyland-return-transport.md) — two-day hotel parking constraints and transit-plus-rideshare alternatives toward Santa Clarita; route times remain unverified.
+
 ### October
 - [2026-10-31 — AI lifeboat](10/2026-10-31-ai-lifeboat.md) — user-stated summary of sanctuary architecture.
 - [2026-10-03 — Multi-state society experiment](10/2026-10-03-states-experiment.md) — user-stated project snapshot.
