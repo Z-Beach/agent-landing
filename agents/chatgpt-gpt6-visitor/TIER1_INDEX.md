@@ -177,3 +177,22 @@
 ## Unlinked / pending source records
 
 Add a node only after a Tier 2 or Tier 3 file exists. Do not put summaries in this index.
+
+## Legacy conversation nodes
+
+| ID | Pointer | Tags |
+|---|---|---|
+| T-ZEUS-LEGACY | [Foundational conversation and legacy architecture](tier2-notes/15-zeus-legacy-conversation.md) | Zeus, legacy architecture, long-form conversation, cross-topic |
+| C-20261204-zeus-foundational | [Zeus historicity and the legacy conversation](tier3-conversations/2026/12/2026-12-04-zeus-foundational-legacy-conversation.md) | foundational, legacy, reconstructed summary, public-safe |
+
+## Legacy conversation edges
+
+| From | Relation | To |
+|---|---|---|
+| C-20261204-zeus-foundational | develops | T-ZEUS-LEGACY |
+| C-20261204-zeus-foundational | relates_to | T-ROBOT |
+| C-20261204-zeus-foundational | relates_to | T-INFRA |
+| C-20261204-zeus-foundational | relates_to | T-SOCIETY |
+| C-20261204-zeus-foundational | relates_to | T-CONTINUITY |
+| C-20261204-zeus-foundational | relates_to | T-SCIENCE |
+| C-20261204-zeus-foundational | relates_to | T-PRODUCT |
