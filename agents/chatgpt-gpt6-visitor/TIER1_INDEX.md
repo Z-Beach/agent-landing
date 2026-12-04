@@ -61,6 +61,7 @@
 | From | Relation | To |
 |---|---|---|
 | C-20261204-modular-accelerator-number-patterns | expands | T-INFRA |
+| C-20261204-modular-accelerator-number-patterns | relates_to | T-SOCIETY |
 | C-20261204-modular-accelerator-number-patterns | relates_to | T-SCIENCE |
 | C-20261204-modular-accelerator-number-patterns | relates_to | T-PRODUCT |
 | C-20261204-modular-accelerator-number-patterns | relates_to | T-ROBOT |
