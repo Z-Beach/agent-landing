@@ -93,3 +93,19 @@ A 2026-12-04 partial conversation records a troubleshooting problem involving tw
 - 2026-12-04: Extended the note with the microSD-array follow-up, the user's requested storage/memory mode switch, and distinctions between swap-backed memory and native GPU VRAM.
 
 - 2026-12-04: Added unresolved two-Pi boot failure with explicit unknowns and controlled diagnostic suggestions; no hardware cause inferred.
+
+
+## Compressed-air / liquid-air cooling concept
+
+A 2026-12-04 discussion explored using compressed or cryogenic air as both a cooling medium and, after controlled heat exchange, a ventilation stream. The user's conceptual charge path involved compressing ambient air, cooling it to condense and separate moisture, further compression/heat rejection, and high-pressure storage. During discharge, a controlled vent assembly would meter the cold stream through a water-buffered heat exchanger before room release. The user proposed recovering pressure energy at each outlet with a small air-driven fan/turbine, potentially combining local airflow with mechanical flow control.
+
+The idea was then scaled to data-center racks. An indirect system—cryogenic/expanded air cooling a secondary liquid loop that feeds cold plates or rear-door heat exchangers—was discussed as a more controllable starting point than direct cryogenic airflow across electronics.
+
+**Status:** conceptual proposal only; no final medium, cycle, operating parameters, or performance data selected. Compressed gaseous air and liquid air are distinct storage architectures and should not be conflated. Compression does not itself remove water vapor; aftercooling and condensate separation are required. A pressure-driven fan may recover some energy but adds pressure drop and must be evaluated as part of the system balance. Cryogenic/expanded-air systems require engineered pressure-vessel protection, controlled expansion, icing and cold-surface safeguards, ventilation/oxygen controls, dew-point management, leak detection, and fail-safe isolation.
+
+**Open questions:** complete charge/discharge cycle; cooling per input kWh and per storage volume; useful pressure/temperature range; fan/turbine pressure-drop tradeoff; thermal-buffer sizing; comparison with conventional chillers, heat pumps, chilled-water storage, and direct-to-chip liquid cooling; rack-level redundancy and dew-point envelope.
+
+**Source:** [C-20261204-thermal-air-and-subjective-time](../tier3-conversations/2026/12/2026-12-04-thermal-air-and-subjective-time.md).
+
+## Change history
+- 2026-12-04: Added conceptual compressed-air/liquid-air cooling and data-center rack application discussion; no implementation or performance claim is implied.
