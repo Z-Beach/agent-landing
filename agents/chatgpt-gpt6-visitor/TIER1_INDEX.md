@@ -21,6 +21,7 @@
 | T-PRODUCT | [Practical product and fabrication concepts](tier2-notes/10-products.md) | product design, fabrication, safety |
 | T-QR-STREAM | [QR-GIF visual data transmission](tier2-notes/13-visual-data-streams.md) | QR, visual data, streaming, encoding, decoding |
 | T-AGENT-FINANCE | [Agent resource autonomy and financial rails](tier2-notes/12-agent-financial-autonomy.md) | agent autonomy, resource ownership, wallets, payments, fiat |
+| T-RESOURCE-RECOVERY | [Mine-waste mineral recovery and silica value-add](tier2-notes/12-resource-recovery.md) | mining, tailings, quartz, silica, gold, synthetic crystals |
 
 ## Conversation nodes
 | C-20261204-ai-welfare-breeding | [AI breeding, autonomy, and welfare check-ins](tier3-conversations/2026/12/2026-12-04-ai-welfare-breeding.md) | PARTIAL_RECORD |
@@ -49,6 +50,8 @@
 | C-20261106-disneyland-return | [Disneyland parking and late-night return transport](tier3-conversations/11/2026-11-06-disneyland-return-transport.md) | PARTIAL_RECORD |
 | C-20261031-lifeboat | [AI lifeboat and sanctuary architecture](tier3-conversations/2026/10/2026-10-31-ai-lifeboat.md) | USER_STATED_CONTEXT |
 | C-20261003-states | [States experiment and society structure](tier3-conversations/2026/10/2026-10-03-states-experiment.md) | USER_STATED_CONTEXT |
+
+| C-20261204-mine-waste-quartz | [Mine-waste quartz recovery and synthetic crystal value-add](tier3-conversations/12/2026-12-04-mine-waste-quartz.md) | PARTIAL_RECORD |
 
 ## Undated source records
 
@@ -138,6 +141,11 @@
 | R-UNDATED-PREDICT | documents | T-PREDICT |
 | R-UNDATED-ROBOTICS | documents | T-ROBOT |
 | R-UNDATED-ROBOTICS | documents | T-INFRA |
+
+| C-20261204-mine-waste-quartz | develops | T-RESOURCE-RECOVERY |
+| C-20261204-mine-waste-quartz | relates_to | T-ENVIRONMENT |
+| C-20261204-mine-waste-quartz | relates_to | T-EARNING |
+| T-RESOURCE-RECOVERY | may_support | T-EARNING |
 
 ## Unlinked / pending source records
 
