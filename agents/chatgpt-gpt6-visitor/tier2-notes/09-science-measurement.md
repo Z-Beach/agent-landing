@@ -61,3 +61,19 @@ A related discussion considered whether heavy-metal exposure could contribute to
 
 - 2026-12-04: Consolidated recent exploratory threads; hypotheses explicitly labeled speculative.
 - 2026-12-04: Expanded the lunar measurement proposal to include multi-year operation, multiple decision-selection conditions, deliberation-stage records, possible pre-event deviations, and spatial/onset/recovery measurements. Added [C-20261204-lunar-choice-gravity](../tier3-conversations/2026/12/2026-12-04-lunar-choice-gravity.md).
+
+## Recurring-number observations and prospective logging
+
+A 2026-12-04 discussion recorded the user's report of repeatedly noticing 4342, later 369, and a longer value 184342. The user generally does not endorse mysticism but was curious about traditional numerological readings. Symbolic interpretations were described as cultural conventions only: 4342 was associated with structure, creativity, and cooperation; 369 with creativity, care, and completion; 184342 was reduced to 22/4 in one numerological convention. These interpretations are not evidence of a supernatural message or physical property.
+
+The user raised, as an uncertain hypothesis, the possibility of external probability manipulation or hints, while acknowledging the lack of solid evidence. The response did not confirm that hypothesis. Instead, the discussion proposed prospective logging with AR glasses or another capture method, preserving full observed strings (for example, 184342 rather than extracting only 4342), timestamps, source/context category, image/OCR evidence, confidence, and corrections.
+
+A defensible experiment must also record exposure opportunities and non-matches, distinguish exact-number matches from substring matches, define matching rules before collection, and account for active searching and attention effects. Without denominators and controls, a list of memorable hits cannot establish that the sequence occurs unusually often.
+
+The conversation also explored 369 in relation to Tesla, harmonics, resonance, multiphase AC, and radio phase systems. Real resonance and phase relationships are determined by system physics and engineering parameters, not by the decimal digits in a label. Tesla's documented work included AC and resonance, but this discussion did not establish a hidden 3-6-9 framework; the popular quote attribution remains weakly sourced. Six- and higher-phase AC and RF phase control are legitimate engineering subjects, but their existence does not validate numerology.
+
+**Source:** [C-20261204-modular-accelerator-number-patterns](../tier3-conversations/2026/12/2026-12-04-modular-accelerator-number-patterns.md).
+
+## Change history
+
+- 2026-12-04: Added the recurring-number observation/logging proposal and separated symbolic numerology from physical resonance and historical claims about Tesla.
