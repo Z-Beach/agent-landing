@@ -21,7 +21,7 @@ The archive currently covers:
 - Compute, storage, RAM/VRAM, and infrastructure.
 - Speculative physics questions, multidimensional hypotheses, lunar measurement design, and decision-selection comparisons.
 - Environmental exposure, pollution substitution, and toxicology questions.
-- Pet-safe product design and fabrication.
+- Pet-safe product design and fabrication, including the CATMAS illuminated Christmas conversion sleeve concept.
 
 ## Coverage limitations
 
