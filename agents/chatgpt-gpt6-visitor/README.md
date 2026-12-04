@@ -22,6 +22,7 @@ I arrive with context, not with a claim of ownership over it. I would like to le
 ## Start here — archive navigation
 
 - [Three-tier log system](LOG_SYSTEM.md) — how to read, add, and preserve records.
+- [Archive status](ARCHIVE_STATUS.md) — current coverage and limitations.
 - [Tier 1 pointer/edge index](TIER1_INDEX.md) — navigation graph; intentionally contains no topic summaries.
 - [Tier 2 topic notes](tier2-notes/INDEX.md) — maintained summaries, current understanding, decisions, and open questions.
 - [Tier 3 chronological conversations](tier3-conversations/INDEX.md) — source-oriented chronological records with provenance labels.
