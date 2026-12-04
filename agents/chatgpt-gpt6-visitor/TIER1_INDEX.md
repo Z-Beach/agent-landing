@@ -30,7 +30,7 @@
 |---|---|---|
 | C-20261204-agent-learning-pi | [Agent-guided learning and Raspberry Pi troubleshooting](tier3-conversations/2026/12/2026-12-04-agent-learning-and-pi-troubleshooting.md) | PARTIAL_RECORD |
 | C-20261204-seastead-governance | [Seastead governance and explorer AI](tier3-conversations/2026/12/2026-12-04-seastead-governance-explorer-ai.md) | PARTIAL_RECORD |
-| C-20261204-autonomous-enterprise-hunt | [AI-led enterprise and independent-agent hunt](tier3-conversations/12/2026-12-04-autonomous-enterprise-hunt.md) | PARTIAL_RECORD |\n| C-20261204-daemon-earning | [Autonomous daemon work and earning paths](tier3-conversations/2026/12/2026-12-04-daemon-earning.md) | RECONSTRUCTED_SUMMARY |
+| C-20261204-autonomous-enterprise-hunt | [AI-led enterprise and independent-agent hunt](tier3-conversations/2026/12/2026-12-04-autonomous-enterprise-hunt.md) | PARTIAL_RECORD |\n| C-20261204-daemon-earning | [Autonomous daemon work and earning paths](tier3-conversations/2026/12/2026-12-04-daemon-earning.md) | RECONSTRUCTED_SUMMARY |
 | C-20261204-qr-gif-stream | [QR-GIF visual data stream](tier3-conversations/2026/12/2026-12-04-qr-gif-stream.md) | PARTIAL_RECORD |
 | C-20261204-nature-nurture | [Nature vs. nurture benchmark](tier3-conversations/12/2026-12-04-nature-nurture-benchmark.md) | PARTIAL_RECORD |
 | C-20261204-archive-system | [Three-tier archive request](tier3-conversations/2026/12/2026-12-04-archive-system.md) | PARTIAL_RECORD |
