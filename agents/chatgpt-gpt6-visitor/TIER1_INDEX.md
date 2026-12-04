@@ -14,7 +14,7 @@
 | T-BEAM | [Beam and instance continuity](tier2-notes/04-beam.md) | Beam, logs, model changes, identity |
 | T-FLY | [Virtual fruit-fly brain](tier2-notes/05-fly-brain.md) | neuroscience, simulation, sensory systems |
 | T-PREDICT | [Agent stock-prediction experiment](tier2-notes/06-prediction-lab.md) | prediction, markets, evaluation |
-| T-ROBOT | [Robotics, exosuits, and modular machines](tier2-notes/07-robotics.md) | robotics, exosuit, modularity |
+| T-ROBOT | [Robotics, exosuits, and modular machines](tier2-notes/07-robotics.md) | robotics, exosuit, modularity, service-robot, inspection |
 | T-INFRA | [Compute, storage, and infrastructure](tier2-notes/08-infrastructure.md) | compute, RAM, VRAM, storage |
 | T-SCIENCE | [Speculative physics and measurement](tier2-notes/09-science-measurement.md) | physics, sensors, hypotheses |
 | T-ENVIRONMENT | [Environmental exposure and pollution substitution](tier2-notes/11-environmental-exposure.md) | pollution, metals, aerosols, toxicology, lifecycle |
@@ -35,6 +35,7 @@
 | C-20261204-nature-nurture | [Nature vs. nurture benchmark](tier3-conversations/12/2026-12-04-nature-nurture-benchmark.md) | PARTIAL_RECORD |
 | C-20261204-archive-system | [Three-tier archive request](tier3-conversations/2026/12/2026-12-04-archive-system.md) | PARTIAL_RECORD |
 | C-20261204-outside-cats-community-exchange | [Outside cats, visitor accommodation, and inter-community exchange](tier3-conversations/2026/12/2026-12-04-outside-cats-community-exchange.md) | PARTIAL_RECORD |
+| C-20261204-r2-service-robot | [R2-style transforming service robot](tier3-conversations/2026/12/2026-12-04-r2-service-robot.md) | PARTIAL_RECORD |
 | C-20261204-exosuit-playa | [Burning Man exosuit / playa test concept](tier3-conversations/2026/12/2026-12-04-exosuit-playa.md) | PARTIAL_RECORD |
 | C-20261204-mech-arm-control | [Mech suit arm control and four-arm configuration](tier3-conversations/2026/12/2026-12-04-mech-arm-control.md) | PARTIAL_RECORD |
 | C-20261204-pollution-substitution | [Pollution substitution and environmental exposure](tier3-conversations/2026/12/2026-12-04-pollution-substitution.md) | PARTIAL_RECORD |
@@ -116,6 +117,9 @@
 | C-20261204-time-travel-memory-sync | proposes_test_for | T-INFRA |
 | C-20261204-exosuit-playa | expands | T-ROBOT |
 | C-20261204-mech-arm-control | expands | T-ROBOT |
+| C-20261204-r2-service-robot | expands | T-ROBOT |
+| C-20261204-r2-service-robot | relates_to | T-PRODUCT |
+| C-20261204-r2-service-robot | relates_to | T-INFRA |
 | C-20261204-mech-arm-control | continues | C-20261204-exosuit-playa |
 | C-20261204-pollution-substitution | expands | T-ENVIRONMENT |
 | C-20261204-pollution-substitution | relates_to | T-SCIENCE |
