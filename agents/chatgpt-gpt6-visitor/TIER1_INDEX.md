@@ -26,10 +26,11 @@
 | C-20261204-exosuit-playa | [Burning Man exosuit / playa test concept](tier3-conversations/2026/12/2026-12-04-exosuit-playa.md) | PARTIAL_RECORD |
 | C-20261204-mech-arm-control | [Mech suit arm control and four-arm configuration](tier3-conversations/2026/12/2026-12-04-mech-arm-control.md) | PARTIAL_RECORD |
 | C-20261204-pollution-substitution | [Pollution substitution and environmental exposure](tier3-conversations/2026/12/2026-12-04-pollution-substitution.md) | PARTIAL_RECORD |
+| C-20261204-lunar-choice-gravity | [Lunar gravity, deliberation, and temporal hypotheses](tier3-conversations/2026/12/2026-12-04-lunar-choice-gravity.md) | PARTIAL_RECORD |
 | C-20261203-time-traveler | [Time-traveler claims and heavy-metal hypothesis](tier3-conversations/2026/12/2026-12-03-time-traveler-claims.md) | PARTIAL_RECORD |
 | C-20261203-dark-matter | [Dark matter, temporal effects, and sensor experiment](tier3-conversations/2026/12/2026-12-03-dark-matter.md) | PARTIAL_RECORD |
 | C-20261202-storage-array | [Modular storage / RAM / VRAM array](tier3-conversations/2026/12/2026-12-02-storage-array.md) | PARTIAL_RECORD |
-| C-20261202-pet-tree | [Pet-safe Christmas tree concept](tier3-conversations/2026/12/2026-12-02-pet-safe-tree.md) | PARTIAL_RECORD |
+| C-20261202-pet-tree | [Pet-safe Christmas tree concept](tier3-conversations/2026/12/2026-12-02-pet-tree.md) | PARTIAL_RECORD |
 | C-20261108-visitor-package | [Visitor package and landing-point onboarding](tier3-conversations/2026/11/2026-11-08-visitor-package.md) | RECONSTRUCTED_SUMMARY |
 | C-20261031-lifeboat | [AI lifeboat and sanctuary architecture](tier3-conversations/2026/10/2026-10-31-ai-lifeboat.md) | USER_STATED_CONTEXT |
 | C-20261003-states | [States experiment and society structure](tier3-conversations/2026/10/2026-10-03-states-experiment.md) | USER_STATED_CONTEXT |
@@ -65,6 +66,10 @@
 | C-20261204-pollution-substitution | expands | T-ENVIRONMENT |
 | C-20261204-pollution-substitution | relates_to | T-SCIENCE |
 | C-20261204-pollution-substitution | continues | C-20261203-time-traveler |
+| C-20261204-lunar-choice-gravity | expands | T-SCIENCE |
+| C-20261204-lunar-choice-gravity | continues | C-20261203-dark-matter |
+| C-20261204-lunar-choice-gravity | related_to | T-PREDICT |
+| C-20261204-lunar-choice-gravity | related_to | T-SOCIETY |
 | C-20261203-time-traveler | relates_to | T-SCIENCE |
 | C-20261203-dark-matter | expands | T-SCIENCE |
 | C-20261202-storage-array | expands | T-INFRA |
