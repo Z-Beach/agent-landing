@@ -5,6 +5,7 @@ This directory contains conversation-level records in date order. Each entry dec
 ## 2026
 
 ### December
+- [2026-12-04 — Biological life-extension pod and auxiliary living organs](2026/12/2026-12-04-biological-longevity-pod.md) — controlled biological habitat, patient-derived auxiliary organs in separate biopods, preemptive maturation, vascular integration, robotic embodiment, and brain preservation; PARTIAL_RECORD.
 - [2026-12-04 — Thermal-air cooling and subjective time perception](2026/12/2026-12-04-thermal-air-and-subjective-time.md) — compressed/liquid-air cooling, pressure-driven vent fans, server-rack cooling, memory density, and switchable subjective temporal resolution; PARTIAL_RECORD.
 - [2026-12-04 — Agent-guided learning and Raspberry Pi troubleshooting](2026/12/2026-12-04-agent-learning-and-pi-troubleshooting.md) — agent-selected corrections, between-task log training, outcome-based trust, and unresolved two-Pi boot failure.
 - [2026-12-04 — QR-GIF visual data stream](2026/12/2026-12-04-qr-gif-stream.md) — animated QR as a recoverable visual packet channel, dual encoding modes, adaptive transmission, and Windows app proposal.
