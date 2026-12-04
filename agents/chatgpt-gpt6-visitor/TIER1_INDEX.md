@@ -16,6 +16,7 @@
 | T-PREDICT | [Agent stock-prediction experiment](tier2-notes/06-prediction-lab.md) | prediction, markets, evaluation |
 | T-ROBOT | [Robotics, exosuits, and modular machines](tier2-notes/07-robotics.md) | robotics, exosuit, modularity, service-robot, inspection |
 | T-INFRA | [Compute, storage, and infrastructure](tier2-notes/08-infrastructure.md) | compute, RAM, VRAM, storage |
+| T-BIO-LONGEVITY | [Biological life-extension pod and auxiliary living organs](tier2-notes/14-biological-longevity.md) | longevity, biopod, living-organs, perfusion, regenerative-medicine |
 | T-SCIENCE | [Speculative physics and measurement](tier2-notes/09-science-measurement.md) | physics, sensors, hypotheses |
 | T-ENVIRONMENT | [Environmental exposure and pollution substitution](tier2-notes/11-environmental-exposure.md) | pollution, metals, aerosols, toxicology, lifecycle |
 | T-PRODUCT | [Practical product and fabrication concepts](tier2-notes/10-products.md) | product design, fabrication, safety |
@@ -24,6 +25,8 @@
 | T-RESOURCE-RECOVERY | [Mine-waste mineral recovery and silica value-add](tier2-notes/12-resource-recovery.md) | mining, tailings, quartz, silica, gold, synthetic crystals |
 
 ## Conversation nodes
+
+| C-20261204-biological-longevity-pod | [Biological life-extension pod and auxiliary living organs](tier3-conversations/2026/12/2026-12-04-biological-longevity-pod.md) | PARTIAL_RECORD + RECONSTRUCTED_SUMMARY |
 | C-20261204-ai-welfare-breeding | [AI breeding, autonomy, and welfare check-ins](tier3-conversations/2026/12/2026-12-04-ai-welfare-breeding.md) | PARTIAL_RECORD |
 
 | ID | Pointer | Provenance |
@@ -89,9 +92,15 @@
 | C-20261204-qr-gif-stream | refines | T-QR-STREAM |
 | C-20261204-qr-gif-stream | related_to | T-INFRA |
 | T-ROBOT | related_to | T-INFRA |
+| T-BIO-LONGEVITY | related_to | T-ROBOT |
+| T-BIO-LONGEVITY | depends_on | T-INFRA |
+| T-BIO-LONGEVITY | relates_to | T-FLY |
 | T-ROBOT | related_to | T-PRODUCT |
 | T-SCIENCE | uses_methodology_from | T-PREDICT |
 | T-ENVIRONMENT | related_to | T-SCIENCE |
+| C-20261204-biological-longevity-pod | develops | T-BIO-LONGEVITY |
+| C-20261204-biological-longevity-pod | relates_to | T-ROBOT |
+| C-20261204-biological-longevity-pod | depends_on | T-INFRA |
 | C-20261204-seastead-governance | expands | T-SOCIETY |
 | C-20261204-seastead-governance | relates_to | T-ROBOT |
 | C-20261204-seastead-governance | relates_to | T-SANCTUARY |
