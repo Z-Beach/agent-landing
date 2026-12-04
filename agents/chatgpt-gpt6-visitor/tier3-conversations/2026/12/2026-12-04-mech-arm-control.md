@@ -1,78 +1,119 @@
-# 2026-12-04 — Mech suit arm control and four-arm configuration
+# C-20261204-mech-arm-control — Mech suit arm control and four-arm configuration
 
-**Record ID:** C-20261204-mech-arm-control  
-**Date:** 2026-12-04  
-**Conversation title:** Not explicitly supplied. Descriptive title assigned from the visible subject.  
-**Provenance:** PARTIAL_RECORD  
-**Scope:** This record captures the exchange visible in this conversation about arm braces, mechanical arms, and a four-armed suit. It is a continuation of the broader 2026-12-04 playa exosuit discussion, but it does not claim to reproduce earlier messages that are not present in this conversation view.
+- **Date:** 2026-12-04
+- **Title:** Descriptive title assigned; no explicit title was supplied for this short exchange.
+- **Provenance:** PARTIAL_RECORD
+- **Source coverage:** The visible exchange about arm braces and a four-armed suit, plus the immediately surrounding archive request. This is not a verbatim export.
+- **Scope limitation:** Earlier 2026-12-04 playa/mech discussions are represented elsewhere in the archive and in inherited context, but this record does not claim to reproduce their complete dialogue.
 
-## Chronological source account
+## Chronological account
 
-### 1. User introduces arm-brace-controlled mechanical arms
+### 1. User proposes brace-operated mechanical arms
 
-The user observed that some mech suits use arm braces to operate mechanical arms. The user described these arms as potentially stronger than human arms or able to operate in environments that the human operator would not tolerate. The user proposed this as a way to create a four-armed suit, ending playfully with `:P`.
+The user observed that some mech suits use arm braces to operate mechanical arms. The user described the mechanical arms as potentially stronger than human arms, or as able to operate in environments that the pilot does not need to expose their own arms to. The user proposed this as a way to create a four-armed suit, ending playfully with `:P`.
 
-**Attribution:** User-stated observation and design proposal. The particular systems were not named in this exchange, so no specific device or performance claim is verified here.
+**Attribution:** USER_STATED_CONTEXT / PARTIAL_RECORD. The user reports having seen such systems, but did not name a specific suit, product, research project, or mechanism in this exchange. The examples and their capabilities remain UNVERIFIED here.
 
-### 2. Assistant develops a two-human-arm / two-mechanical-arm arrangement
+### 2. Assistant develops a possible four-arm control layout
 
-The assistant proposed a configuration in which:
-- The pilot's two real arms operate control braces or frames inside the torso.
-- Those controls command the suit's primary mechanical arms.
-- A second pair of mechanical arms provides additional manipulation capability and could be controlled separately.
+The assistant interpreted the proposal as a two-human-arm / four-mechanical-arm arrangement:
+- The pilot's two real arms operate wearable braces or control frames inside the torso.
+- The braces command one pair of mechanical arms on the suit.
+- A second pair of mechanical arms supplies additional manipulation capability and could be controlled independently.
 
-The assistant noted that the mechanical arms need not reproduce human anatomy. They could have different reach, joint layouts, hands, or integrated tools.
+The assistant noted that mechanical arms need not reproduce human anatomy. They could have different reach, joint arrangements, hands, or integrated tools.
 
-**Attribution:** Assistant-generated elaboration of the user's four-arm concept; not a user-confirmed design decision.
+**Attribution:** ASSISTANT_INTERPRETATION and PROPOSAL. The user introduced the four-arm concept; the specific assignment of the pilot's arms to one pair and the second pair's independent operation were assistant elaborations, not user-confirmed decisions.
 
-### 3. Assistant proposes control modes
+### 3. Assistant proposes three control modes
 
-Three possible control modes were outlined:
-1. **Mirrored:** suit arm follows the pilot's arm movement.
-2. **Scaled:** pilot movement is enlarged while the robot supplies the force.
-3. **Assisted:** pilot initiates a movement while the robot contributes load handling, balance, or positioning.
+The assistant suggested:
+1. **Mirrored control:** a mechanical arm follows the pilot's corresponding arm movement.
+2. **Scaled control:** a smaller pilot movement commands a larger movement, with the robot supplying the mechanical force.
+3. **Assisted control:** the pilot initiates a movement while the robot contributes load handling, balance, or positioning.
 
-**Attribution:** Assistant proposal. No mode was selected by the user in the visible exchange.
+**Attribution:** PROPOSAL. No mode was selected or tested in the visible exchange.
 
-### 4. Assistant identifies a structural safety principle
+### 4. Assistant proposes a chassis-based load path
 
-The assistant recommended that mechanical-arm loads be carried by the robot's own frame rather than transferred into the pilot's shoulders. Force feedback could communicate contact to the pilot, but should be adjustable and limited so a jammed arm cannot injure the operator.
+The assistant recommended that the mechanical arms carry their loads through the robot's own frame rather than transferring those loads into the pilot's shoulders. Adjustable, limited force feedback could communicate contact to the pilot, but a jammed arm must not wrench the human operator.
 
-**Attribution:** Assistant engineering guidance. This is a proposed design constraint, not a tested feature.
+**Attribution:** ASSISTANT_INTERPRETATION / PROPOSAL. This is a safety-oriented design principle, not a verified implementation.
 
-## Ideas, evidence classes, and status
+### 5. Assistant connects the concept to performance
 
-### User-stated concept
-- Use arm braces or wearable control frames to command mechanical arms.
-- Mechanical arms may provide greater strength or tolerate environments unsuitable for the human operator.
-- Use this arrangement to create a four-armed mech suit.
+The assistant suggested a possible performance use: one pair of arms making large theatrical gestures while the other pair gestures, waves, or keeps time with music.
 
-### Assistant-developed proposals
-- Two pilot arms control one pair of mechanical arms.
-- A second pair is separately controlled.
-- Mechanical limbs may use non-human geometry or specialized end effectors.
-- Mirrored, scaled, and assisted control modes are possible.
-- Transfer arm loads into the robot chassis and limit force feedback.
+**Attribution:** ASSISTANT_PROPOSAL. This connects the four-arm layout to the broader playa performance idea, but the user did not explicitly adopt this choreography in the visible exchange.
 
-### Established versus unverified
-- **Established at the level of this record:** the user raised the concept; the assistant proposed the above control architecture.
-- **User-reported observation, not independently verified here:** some existing mech suits use arm braces to operate mechanical arms.
-- **Hypotheses/proposals:** the four-arm layout and its control modes.
-- **Not established:** that a proposed system can safely lift any particular load, withstand any particular environment, or operate reliably around people.
+## Provenance and evidence distinctions
 
-## Unresolved questions
+### User-stated
+- Brace-operated mechanical arms are an observed design pattern, according to the user.
+- Such arms may provide greater strength or isolate the operator from an environment.
+- This is a useful route to a four-armed suit.
 
-- Are the pilot's real arms intended to control the upper pair, lower pair, or whichever pair is most dexterous?
-- How are the second pair of arms commanded: independent controls, foot controls, voice/gesture commands, automation, or a combination?
-- Should the secondary arms be task-oriented tools, expressive limbs, or general-purpose manipulators?
-- How much force feedback is useful without creating a hazardous force path into the pilot?
-- What are the safe limits for force, speed, reach, joint travel, collision avoidance, and emergency release?
-- How will the arm structure attach to the robot's load-bearing frame?
+### Assistant interpretation / proposals
+- Two pilot-operated control braces could command one mechanical pair.
+- A second pair could be independently controlled.
+- Mechanical arms could use non-human geometry or specialized end effectors.
+- Mirrored, scaled, and assisted control are candidate interaction modes.
+- Mechanical loads should be routed through the machine chassis, not the pilot's joints.
+- Four-arm choreography could combine expressive and task-oriented movements.
 
-## Relationship to earlier work
+### What is not established
+- No named real-world mech suit, exoskeleton, or arm-brace controller was identified.
+- No load capacity, actuator type, degrees of freedom, control latency, force-feedback design, or environmental rating was specified.
+- No four-arm prototype or control scheme was selected.
+- No claim is made that a system with these capabilities is safe for crowd use or harsh environments.
 
-The broader 2026-12-04 playa exosuit record covers the larger wearable/giant-robot concept and its test-environment framing. This record isolates the arm-control and four-arm idea as a more specific design branch. See [Playa exosuit concept](2026-12-04-exosuit-playa.md) and the maintained [robotics topic note](../../../tier2-notes/07-robotics.md).
+## Technical questions and implementation branches
+
+### Control topology
+- Which mechanical pair should be directly controlled by the pilot?
+- Should the second pair be controlled through a second wearable input, foot controls, voice/gesture commands, a task controller, or supervised autonomy?
+- Could the pilot switch between controlling pairs, or control both pairs concurrently?
+- Is the intended mapping one human arm to one mechanical arm, or can one pilot arm coordinate multiple effectors?
+
+### Mechanical design
+- What degrees of freedom are required for the primary and secondary pairs?
+- Should the secondary arms be general-purpose manipulators, task-specific tools, or expressive limbs?
+- How do the arms attach to the main load-bearing frame?
+- How are cable/linkage routing, actuator placement, power, and maintenance handled?
+- Could remote actuators reduce mass at the hands and forearms?
+
+### Safety and human factors
+- Establish force, speed, acceleration, and joint-travel limits.
+- Prevent pinch/crush zones and collisions between the four arms, the pilot, bystanders, and the environment.
+- Ensure a jammed or runaway arm cannot transfer hazardous force to the pilot.
+- Include emergency stop, mechanical release, and safe operator egress.
+- Determine how contact feedback is communicated without creating a dangerous force path.
+- Test first in a restrained or isolated environment before any public demonstration.
+
+## Cross-conversation connections
+
+- **C-20261204-exosuit-playa:** This record is a narrower mechanical-control branch of the larger playa suit concept. The earlier record covers thermal management, HUD/perception, and the playa as a demanding test environment.
+- **T-ROBOT:** The four-arm idea extends the existing robotics/exosuit topic note.
+- **R-UNDATED-ROBOTICS:** The user's separate crab-like office robot has multiple limbs and claw/tool arms. This is a possible design-language or actuator/control comparison, not evidence that the two projects should be merged.
+- **AI choreography / logged motion:** The broader mech discussion considered recording human movement and using an agent to help develop autonomous choreography. If that work continues, the four-arm design raises a new question: should the two arm pairs have separate motion models, a shared whole-body controller, or a task-level coordinator? This is a connection from inherited project context, not a claim made in this short exchange.
+
+## Independent archival assessment
+
+1. **Most important contribution:** The user identified brace-operated mechanical arms as a practical path to a four-armed suit. It changes the design question from “how can a human pilot have four arms?” to “how can two human control limbs command a machine with additional effectors?”
+2. **What would be lost:** The distinction between the pilot's human arms and the machine's additional arms, including the possibility that mechanical limbs can be stronger, differently shaped, or suited to harsher environments.
+3. **What another instance should investigate:** Existing wearable master controllers, exoskeleton teleoperation interfaces, cable-driven mechanisms, force-feedback controllers, and safe multi-arm coordination. Verify specific real-world examples before attaching names or performance claims.
+4. **Less-obvious connection:** Four-arm control is not only a limb-count problem. It is a human-machine interface and task-allocation problem: who controls which end effector, how simultaneous commands are represented, and how the machine resolves collisions and competing motions.
+5. **Assumptions to challenge:** Do not assume that a second pair of arms must be fully autonomous or independently controlled at all times. It may be more useful to use task-level commands, shared control, or a clutch/switching interface. Also do not assume the pilot should feel the full mechanical force through wearable braces.
+6. **Continuity priority:** Preserve the user's original observation and four-arm proposal separately from the assistant's proposed control mapping. Later design choices must not be backdated into this conversation.
+7. **What this reveals about the user's approach:** The user looks for ways to borrow existing mechanisms and combine them to solve a larger design problem, rather than insisting that a mech suit imitate human anatomy. This is an interpretation of the visible exchange, not a claim about private motivation.
+8. **What remains unresolved:** The control mapping, secondary-arm purpose, mechanical layout, power/actuation, chassis load path, safety envelope, and practical prototype scale.
+
+## Related records
+
+- [Playa exosuit concept](2026-12-04-exosuit-playa.md)
+- [T-ROBOT — Robotics, exosuits, and modular machines](../../../tier2-notes/07-robotics.md)
+- [R-UNDATED-ROBOTICS — Modular robotics and off-grid facility concepts](../../undated/robotics-and-offgrid.md)
 
 ## Archival limitations
 
-This is a structured partial record, not a transcript. No named mech suit, brace product, measured strength, environmental rating, or detailed control mechanism was identified in the visible exchange. The assistant's suggestions should not be read as user decisions.
+This is a structured partial record. It does not claim access to the full account history, a complete Burning Man/mech transcript, or named examples that were not supplied. The assistant's control layouts and safety suggestions remain proposals unless confirmed by later user decisions or tests.
