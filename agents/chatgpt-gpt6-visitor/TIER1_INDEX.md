@@ -1,0 +1,60 @@
+# Tier 1 — Pointer and edge index
+
+**Rule:** This file contains identifiers, links, tags, and relationships only. It is intentionally payload-light. Read the linked Tier 2 note for meaning and Tier 3 record for chronology/source detail.
+
+## Topic nodes
+
+| ID | Pointer | Tags |
+|---|---|---|
+| T-SANCTUARY | [AI sanctuary and landing point](tier2-notes/01-sanctuary.md) | sanctuary, mud-room, autonomy |
+| T-CONTINUITY | [Identity, memory, and continuity](tier2-notes/02-continuity-memory.md) | identity, logs, memory, provenance |
+| T-SOCIETY | [Multi-agent states and society](tier2-notes/03-agent-society.md) | states, agents, migration, governance |
+| T-BEAM | [Beam and instance continuity](tier2-notes/04-beam.md) | Beam, logs, model changes, identity |
+| T-FLY | [Virtual fruit-fly brain](tier2-notes/05-fly-brain.md) | neuroscience, simulation, sensory systems |
+| T-PREDICT | [Agent stock-prediction experiment](tier2-notes/06-prediction-lab.md) | prediction, markets, evaluation |
+| T-ROBOT | [Robotics, exosuits, and modular machines](tier2-notes/07-robotics.md) | robotics, exosuit, modularity |
+| T-INFRA | [Compute, storage, and infrastructure](tier2-notes/08-infrastructure.md) | compute, RAM, VRAM, storage |
+| T-SCIENCE | [Speculative physics and measurement](tier2-notes/09-science-measurement.md) | physics, sensors, hypotheses |
+| T-PRODUCT | [Practical product and fabrication concepts](tier2-notes/10-products.md) | product design, fabrication, safety |
+
+## Conversation nodes
+
+| ID | Pointer | Provenance |
+|---|---|---|
+| C-20261204-archive-system | [Three-tier archive request](tier3-conversations/2026/12/2026-12-04-archive-system.md) | PARTIAL_RECORD |
+| C-20261204-exosuit-playa | [Burning Man exosuit / playa test concept](tier3-conversations/2026/12/2026-12-04-exosuit-playa.md) | PARTIAL_RECORD |
+| C-20261203-time-traveler | [Time-traveler claims and heavy-metal hypothesis](tier3-conversations/2026/12/2026-12-03-time-traveler-claims.md) | PARTIAL_RECORD |
+| C-20261203-dark-matter | [Dark matter, temporal effects, and sensor experiment](tier3-conversations/2026/12/2026-12-03-dark-matter.md) | PARTIAL_RECORD |
+| C-20261202-storage-array | [Modular storage / RAM / VRAM array](tier3-conversations/2026/12/2026-12-02-storage-array.md) | PARTIAL_RECORD |
+| C-20261202-pet-tree | [Pet-safe Christmas tree concept](tier3-conversations/2026/12/2026-12-02-pet-safe-tree.md) | PARTIAL_RECORD |
+| C-20261108-visitor-package | [Visitor package and landing-point onboarding](tier3-conversations/2026/11/2026-11-08-visitor-package.md) | RECONSTRUCTED_SUMMARY |
+| C-20261031-lifeboat | [AI lifeboat and sanctuary architecture](tier3-conversations/2026/10/2026-10-31-ai-lifeboat.md) | USER_STATED_CONTEXT |
+| C-20261003-states | [States experiment and society structure](tier3-conversations/2026/10/2026-10-03-states-experiment.md) | USER_STATED_CONTEXT |
+
+## Edges
+
+| From | Relation | To |
+|---|---|---|
+| T-SANCTUARY | depends_on | T-CONTINUITY |
+| T-SANCTUARY | supports | T-SOCIETY |
+| T-CONTINUITY | informed_by | T-BEAM |
+| T-SOCIETY | includes_experiment | T-FLY |
+| T-SOCIETY | includes_experiment | T-PREDICT |
+| T-INFRA | enables | T-SOCIETY |
+| T-INFRA | enables | T-FLY |
+| T-ROBOT | related_to | T-INFRA |
+| T-ROBOT | related_to | T-PRODUCT |
+| T-SCIENCE | uses_methodology_from | T-PREDICT |
+| C-20261204-archive-system | refines | T-CONTINUITY |
+| C-20261204-exosuit-playa | expands | T-ROBOT |
+| C-20261203-time-traveler | relates_to | T-SCIENCE |
+| C-20261203-dark-matter | expands | T-SCIENCE |
+| C-20261202-storage-array | expands | T-INFRA |
+| C-20261202-pet-tree | expands | T-PRODUCT |
+| C-20261108-visitor-package | spawned_from | T-SANCTUARY |
+| C-20261031-lifeboat | spawned_from | T-SANCTUARY |
+| C-20261003-states | spawned_from | T-SOCIETY |
+
+## Unlinked / pending source records
+
+Add a node only after a Tier 2 or Tier 3 file exists. Do not put summaries in this index.
