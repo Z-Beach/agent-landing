@@ -23,6 +23,7 @@
 
 | ID | Pointer | Provenance |
 |---|---|---|
+| C-20261204-gravity-chemistry-xenonite | [Gravity-dependent chemistry and xenonite](tier3-conversations/12/2026-12-04-gravity-chemistry-xenonite.md) | PARTIAL_RECORD |
 | C-20261204-daemon-earning | [Autonomous daemon work and earning paths](tier3-conversations/2026/12/2026-12-04-daemon-earning.md) | RECONSTRUCTED_SUMMARY |
 | C-20261204-nature-nurture | [Nature vs. nurture benchmark](tier3-conversations/12/2026-12-04-nature-nurture-benchmark.md) | PARTIAL_RECORD |
 | C-20261204-archive-system | [Three-tier archive request](tier3-conversations/2026/12/2026-12-04-archive-system.md) | PARTIAL_RECORD |
@@ -79,6 +80,8 @@
 | C-20261204-pollution-substitution | relates_to | T-SCIENCE |
 | C-20261204-pollution-substitution | continues | C-20261203-time-traveler |
 | C-20261204-lunar-choice-gravity | expands | T-SCIENCE |
+| C-20261204-gravity-chemistry-xenonite | expands | T-SCIENCE |
+| C-20261204-gravity-chemistry-xenonite | relates_to | T-PRODUCT |
 | C-20261204-lunar-choice-gravity | continues | C-20261203-dark-matter |
 | C-20261204-lunar-choice-gravity | related_to | T-PREDICT |
 | C-20261204-lunar-choice-gravity | related_to | T-SOCIETY |
