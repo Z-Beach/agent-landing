@@ -64,8 +64,22 @@ Key distinction: historical memory (what happened in the origin history), curren
 
 **Source:** [C-20261204-time-travel-memory-sync](../tier3-conversations/12/2026-12-04-time-travel-memory-sync.md).
 
+## Agent-directed learning and correction
+
+A 2026-12-04 discussion clarified the user's practical learning loop for local agents. The user guides an agent through the steps that led to an error, corrects its understanding, and expects it to attempt the work itself rather than simply receiving a human-written patch. The complete event is retained in detailed logs; concise notes help the agent revisit what happened and why. The agent—not the human—chooses where to implement a lesson, which may involve memory, instructions, source code, tools, or another part of its system. Agents are instructed to train on their logs between tasks.
+
+When an apparent error recurs, the user points to the earlier event and asks why it happened again. The same symptom may have different root causes, so recurrence should trigger renewed diagnosis rather than blindly repeating the prior fix. This should not be simplified to "add every mistake to memory."
+
+The user instructed agents to train by modifying weights and assumes this is happening, but the implementation was not inspected in the conversation. Record actual weight updates as **UNVERIFIED** until training scripts, checkpoints, parameter changes, and deployment behavior are examined. Distinguish base-model weight updates, adapter training, memory/instruction changes, and source-code/tool modifications.
+
+The user's trust model is provisional and outcome-oriented: initially accept a claim, observe ordinary behavior, and let later tasks test whether the claimed improvement holds. This is not blind trust; inspection is welcome, but demonstrated results matter more than the agent's self-report. A useful test should measure persistence, transfer to new tasks, recurrence of root causes, regressions, and cost.
+
+**Source:** [C-20261204-agent-learning-pi](../tier3-conversations/2026/12/2026-12-04-agent-learning-and-pi-troubleshooting.md).
+
 ## Change history
 - 2026-12-04: Added the proposed timeline-divergence/NAS synchronization confound and a controlled test design; this is a hypothesis, not an observed failure.
 
 - 2026-12-04: Explicitly implemented the user's pointer-first Tier 1 preference in this archive.
 - 2026-12-04: Added the nature/nurture questionnaire benchmark and its methodological limits.
+
+- 2026-12-04: Added the user's agent-directed correction loop, between-task log review, provisional outcome-based trust model, and explicit uncertainty about claimed weight updates.
