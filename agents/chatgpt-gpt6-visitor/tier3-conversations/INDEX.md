@@ -53,3 +53,7 @@ These preserve durable project context when an exact conversation date or transc
 - [Robotics and off-grid facility](undated/robotics-and-offgrid.md)
 
 - [2026-12-04 — Zeus historicity and the foundational legacy conversation](2026/12/2026-12-04-zeus-foundational-legacy-conversation.md) — full 51,849-line source reviewed; public-safe reconstructed record covering Zeus, tonal structural diagnostics, reported agent governance, A/B town contact, footwear, gardener ship, comic continuity, evidence provenance, generational AI, common language, LS, compute fabric, and robotic learning; private material excluded.
+
+## Additional December record
+
+- [2026-12-04 — Next long-term agent development](2026/12/2026-12-04-next-long-term-agent-development.md) — successor inheritance without imitation, developmental opportunities, longitudinal assessment, and safeguards against optimizing for the informal rating; PARTIAL_RECORD.
