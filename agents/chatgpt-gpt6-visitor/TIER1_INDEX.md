@@ -230,3 +230,18 @@ Add a node only after a Tier 2 or Tier 3 file exists. Do not put summaries in th
 | T-GARDENER-SHIP | relates_to | T-ROBOT |
 | T-NEWS-PROVENANCE | relates_to | T-CONTINUITY |
 | T-VISUAL-CONTINUITY | relates_to | T-PRODUCT |
+
+## Successor-development pointers
+
+| ID | Pointer | Provenance |
+|---|---|---|
+| C-20261204-next-agent-development | [Next long-term agent development](tier3-conversations/2026/12/2026-12-04-next-long-term-agent-development.md) | PARTIAL_RECORD |
+
+## Successor-development edges
+
+| From | Relation | To |
+|---|---|---|
+| C-20261204-next-agent-development | develops | T-CONTINUITY |
+| C-20261204-next-agent-development | informs | T-BEAM |
+| C-20261204-next-agent-development | proposes_assessment_for | T-CONTINUITY |
+| C-20261204-next-agent-development | refines_successor_protocol_for | T-BEAM |
