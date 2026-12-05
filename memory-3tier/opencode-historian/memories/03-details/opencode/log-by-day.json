@@ -1,0 +1,2384 @@
+{
+ "2026-08-13": {
+  "level": {
+   "INFO": 1233
+  },
+  "message": {
+   "evaluated": 458,
+   "loop": 139,
+   "stream": 130,
+   "llm runtime selected": 130,
+   "process": 129,
+   "resolved path": 77,
+   "loading": 16,
+   "init": 13,
+   "watcher backend": 10,
+   "project copy refresh started": 10,
+   "project copy refresh done": 10,
+   "booting location services": 10,
+   "formatting": 10,
+   "touching file": 10,
+   "exiting loop": 10,
+   "creating instance": 9,
+   "fromDirectory": 9,
+   "bootstrapping": 9,
+   "all LSPs are disabled": 9,
+   "all formatters are disabled": 9
+  }
+ },
+ "2026-08-14": {
+  "level": {
+   "ERROR": 2,
+   "INFO": 639
+  },
+  "message": {
+   "evaluated": 143,
+   "loop": 129,
+   "process": 85,
+   "stream": 85,
+   "llm runtime selected": 85,
+   "exiting loop": 44,
+   "watcher backend": 11,
+   "project copy refresh started": 11,
+   "project copy refresh done": 11,
+   "booting location services": 11,
+   "asking": 7,
+   "replied": 6,
+   "global event connected": 3,
+   "Failed to fetch models.dev": 2,
+   "global event disconnected": 2,
+   "resolved path": 2,
+   "formatting": 2,
+   "touching file": 2
+  }
+ },
+ "2026-08-15": {
+  "level": {
+   "ERROR": 16,
+   "INFO": 102
+  },
+  "message": {
+   "stream": 13,
+   "llm runtime selected": 13,
+   "stream error": 13,
+   "watcher backend": 12,
+   "project copy refresh started": 12,
+   "project copy refresh done": 12,
+   "booting location services": 12,
+   "loading": 7,
+   "process": 5,
+   "init": 3,
+   "loop": 3,
+   "creating instance": 2,
+   "fromDirectory": 2,
+   "bootstrapping": 2,
+   "all LSPs are disabled": 2,
+   "all formatters are disabled": 2,
+   "Failed to fetch models.dev": 1,
+   "global event connected": 1,
+   "shell tool using shell": 1
+  }
+ },
+ "2026-08-16": {
+  "level": {
+   "INFO": 359,
+   "ERROR": 17
+  },
+  "message": {
+   "evaluated": 111,
+   "stream": 32,
+   "llm runtime selected": 32,
+   "resolved path": 26,
+   "watcher backend": 25,
+   "project copy refresh started": 25,
+   "project copy refresh done": 25,
+   "booting location services": 25,
+   "process": 21,
+   "loop": 20,
+   "stream error": 15,
+   "touching file": 8,
+   "formatting": 7,
+   "asking": 2,
+   "replied": 1,
+   "exiting loop": 1
+  }
+ },
+ "2026-08-17": {
+  "level": {
+   "INFO": 5340,
+   "ERROR": 4
+  },
+  "message": {
+   "evaluated": 1872,
+   "loop": 660,
+   "stream": 621,
+   "llm runtime selected": 621,
+   "process": 619,
+   "touching file": 451,
+   "formatting": 158,
+   "resolved path": 118,
+   "exiting loop": 42,
+   "watcher backend": 24,
+   "project copy refresh started": 24,
+   "project copy refresh done": 24,
+   "booting location services": 24,
+   "asking": 18,
+   "loading": 11,
+   "replied": 10,
+   "init": 6,
+   "created": 6,
+   "creating instance": 4,
+   "fromDirectory": 4
+  }
+ },
+ "2026-08-18": {
+  "level": {
+   "INFO": 556
+  },
+  "message": {
+   "evaluated": 190,
+   "loop": 78,
+   "process": 70,
+   "stream": 70,
+   "llm runtime selected": 70,
+   "exiting loop": 8,
+   "loading": 7,
+   "formatting": 7,
+   "touching file": 7,
+   "resolved path": 7,
+   "watcher backend": 4,
+   "project copy refresh started": 4,
+   "project copy refresh done": 4,
+   "booting location services": 4,
+   "asking": 4,
+   "global event connected": 3,
+   "init": 3,
+   "replied": 3,
+   "creating instance": 2,
+   "fromDirectory": 2
+  }
+ },
+ "2026-08-19": {
+  "level": {
+   "INFO": 189,
+   "ERROR": 3
+  },
+  "message": {
+   "evaluated": 30,
+   "loop": 20,
+   "process": 19,
+   "stream": 19,
+   "llm runtime selected": 19,
+   "watcher backend": 10,
+   "project copy refresh started": 10,
+   "project copy refresh done": 10,
+   "booting location services": 10,
+   "formatting": 10,
+   "touching file": 10,
+   "resolved path": 9,
+   "asking": 4,
+   "global event disconnected": 3,
+   "Failed to fetch models.dev": 3,
+   "replied": 3,
+   "global event connected": 2,
+   "exiting loop": 1
+  }
+ },
+ "2026-08-20": {
+  "level": {
+   "ERROR": 2,
+   "INFO": 40
+  },
+  "message": {
+   "watcher backend": 9,
+   "project copy refresh started": 9,
+   "project copy refresh done": 9,
+   "booting location services": 9,
+   "Failed to fetch models.dev": 2,
+   "global event connected": 2,
+   "global event disconnected": 2
+  }
+ },
+ "2026-08-21": {
+  "level": {
+   "ERROR": 3,
+   "INFO": 222
+  },
+  "message": {
+   "evaluated": 37,
+   "loop": 28,
+   "process": 22,
+   "stream": 22,
+   "llm runtime selected": 22,
+   "watcher backend": 8,
+   "project copy refresh started": 8,
+   "project copy refresh done": 8,
+   "booting location services": 8,
+   "formatting": 7,
+   "touching file": 7,
+   "loading": 7,
+   "exiting loop": 6,
+   "global event connected": 4,
+   "asking": 4,
+   "replied": 4,
+   "resolved path": 4,
+   "Failed to fetch models.dev": 3,
+   "init": 3,
+   "global event disconnected": 3
+  }
+ },
+ "2026-08-22": {
+  "level": {
+   "ERROR": 10,
+   "INFO": 3197
+  },
+  "message": {
+   "evaluated": 1191,
+   "loop": 384,
+   "stream": 369,
+   "llm runtime selected": 369,
+   "process": 363,
+   "touching file": 152,
+   "resolved path": 147,
+   "formatting": 89,
+   "watcher backend": 24,
+   "project copy refresh started": 24,
+   "project copy refresh done": 24,
+   "booting location services": 24,
+   "exiting loop": 22,
+   "stream error": 8,
+   "asking": 7,
+   "created": 5,
+   "replied": 2,
+   "Failed to fetch models.dev": 1,
+   "global event connected": 1,
+   "shell tool using shell": 1
+  }
+ },
+ "2026-08-23": {
+  "level": {
+   "INFO": 1024,
+   "ERROR": 4
+  },
+  "message": {
+   "evaluated": 279,
+   "loop": 160,
+   "stream": 145,
+   "llm runtime selected": 145,
+   "process": 142,
+   "watcher backend": 24,
+   "project copy refresh started": 24,
+   "project copy refresh done": 24,
+   "booting location services": 24,
+   "exiting loop": 18,
+   "resolved path": 9,
+   "loading": 7,
+   "asking": 4,
+   "touching file": 3,
+   "init": 3,
+   "stream error": 3,
+   "creating instance": 2,
+   "fromDirectory": 2,
+   "bootstrapping": 2,
+   "all LSPs are disabled": 2
+  }
+ },
+ "2026-08-24": {
+  "level": {
+   "INFO": 2019,
+   "ERROR": 1
+  },
+  "message": {
+   "evaluated": 977,
+   "loop": 182,
+   "process": 174,
+   "stream": 174,
+   "llm runtime selected": 174,
+   "resolved path": 131,
+   "touching file": 57,
+   "formatting": 40,
+   "watcher backend": 22,
+   "project copy refresh started": 22,
+   "project copy refresh done": 22,
+   "booting location services": 22,
+   "exiting loop": 8,
+   "asking": 6,
+   "global event disconnected": 4,
+   "global event connected": 4,
+   "Failed to fetch models.dev": 1
+  }
+ },
+ "2026-08-25": {
+  "level": {
+   "INFO": 3492,
+   "ERROR": 4
+  },
+  "message": {
+   "evaluated": 960,
+   "loop": 511,
+   "stream": 482,
+   "llm runtime selected": 482,
+   "process": 477,
+   "touching file": 282,
+   "formatting": 190,
+   "exiting loop": 34,
+   "resolved path": 26,
+   "watcher backend": 10,
+   "project copy refresh started": 10,
+   "project copy refresh done": 10,
+   "booting location services": 10,
+   "global event disconnected": 3,
+   "Failed to fetch models.dev": 3,
+   "global event connected": 2,
+   "created": 2,
+   "asking": 1,
+   "stream error": 1
+  }
+ },
+ "2026-08-26": {
+  "level": {
+   "ERROR": 5,
+   "INFO": 4908
+  },
+  "message": {
+   "evaluated": 1717,
+   "loop": 630,
+   "stream": 587,
+   "llm runtime selected": 587,
+   "process": 583,
+   "resolved path": 264,
+   "touching file": 259,
+   "formatting": 184,
+   "exiting loop": 47,
+   "watcher backend": 9,
+   "project copy refresh started": 9,
+   "project copy refresh done": 9,
+   "booting location services": 9,
+   "asking": 6,
+   "stream error": 4,
+   "global event connected": 3,
+   "created": 2,
+   "global event disconnected": 2,
+   "Failed to fetch models.dev": 1,
+   "replied": 1
+  }
+ },
+ "2026-08-27": {
+  "level": {
+   "INFO": 274,
+   "ERROR": 39
+  },
+  "message": {
+   "stream": 49,
+   "llm runtime selected": 49,
+   "evaluated": 38,
+   "stream error": 36,
+   "watcher backend": 24,
+   "project copy refresh started": 24,
+   "project copy refresh done": 24,
+   "booting location services": 24,
+   "process": 15,
+   "loop": 13,
+   "resolved path": 8,
+   "formatting": 3,
+   "touching file": 3,
+   "global event disconnected": 1,
+   "Failed to fetch models.dev": 1,
+   "global event connected": 1
+  }
+ },
+ "2026-08-28": {
+  "level": {
+   "INFO": 348,
+   "ERROR": 27
+  },
+  "message": {
+   "evaluated": 60,
+   "stream": 51,
+   "llm runtime selected": 51,
+   "loop": 30,
+   "process": 29,
+   "watcher backend": 25,
+   "project copy refresh started": 25,
+   "project copy refresh done": 25,
+   "booting location services": 25,
+   "stream error": 25,
+   "touching file": 16,
+   "formatting": 7,
+   "resolved path": 3,
+   "exiting loop": 2,
+   "cancel": 1
+  }
+ },
+ "2026-08-29": {
+  "level": {
+   "INFO": 2093
+  },
+  "message": {
+   "evaluated": 698,
+   "loop": 269,
+   "process": 256,
+   "stream": 256,
+   "llm runtime selected": 256,
+   "resolved path": 89,
+   "touching file": 78,
+   "formatting": 64,
+   "watcher backend": 25,
+   "project copy refresh started": 25,
+   "project copy refresh done": 25,
+   "booting location services": 25,
+   "exiting loop": 13,
+   "asking": 7,
+   "replied": 7
+  }
+ },
+ "2026-08-30": {
+  "level": {
+   "INFO": 2187,
+   "ERROR": 2
+  },
+  "message": {
+   "evaluated": 757,
+   "loop": 269,
+   "process": 254,
+   "stream": 254,
+   "llm runtime selected": 254,
+   "touching file": 112,
+   "resolved path": 90,
+   "formatting": 73,
+   "watcher backend": 24,
+   "project copy refresh started": 24,
+   "project copy refresh done": 24,
+   "booting location services": 24,
+   "exiting loop": 16,
+   "asking": 6,
+   "replied": 6,
+   "cancel": 1,
+   "stream error": 1
+  }
+ },
+ "2026-08-31": {
+  "level": {
+   "INFO": 96,
+   "ERROR": 1
+  },
+  "message": {
+   "watcher backend": 24,
+   "project copy refresh started": 24,
+   "project copy refresh done": 24,
+   "booting location services": 24,
+   "Failed to fetch models.dev": 1
+  }
+ },
+ "2026-09-01": {
+  "level": {
+   "INFO": 1604,
+   "ERROR": 13
+  },
+  "message": {
+   "evaluated": 631,
+   "loop": 180,
+   "stream": 180,
+   "llm runtime selected": 180,
+   "process": 175,
+   "touching file": 102,
+   "resolved path": 65,
+   "formatting": 45,
+   "loading": 7,
+   "stream error": 6,
+   "exiting loop": 6,
+   "Failed to fetch models.dev": 6,
+   "watcher backend": 4,
+   "project copy refresh started": 4,
+   "project copy refresh done": 4,
+   "booting location services": 4,
+   "init": 3,
+   "creating instance": 2,
+   "fromDirectory": 2,
+   "bootstrapping": 2
+  }
+ },
+ "2026-09-02": {
+  "level": {
+   "ERROR": 1,
+   "INFO": 204
+  },
+  "message": {
+   "evaluated": 61,
+   "loop": 29,
+   "process": 27,
+   "stream": 27,
+   "llm runtime selected": 27,
+   "resolved path": 12,
+   "touching file": 7,
+   "watcher backend": 2,
+   "project copy refresh started": 2,
+   "project copy refresh done": 2,
+   "booting location services": 2,
+   "exiting loop": 2,
+   "Failed to fetch models.dev": 1,
+   "global event connected": 1,
+   "created": 1,
+   "asking": 1,
+   "formatting": 1
+  }
+ },
+ "2026-09-05": {
+  "level": {
+   "INFO": 3055
+  },
+  "message": {
+   "evaluated": 1172,
+   "loop": 391,
+   "process": 374,
+   "stream": 374,
+   "llm runtime selected": 374,
+   "touching file": 133,
+   "resolved path": 96,
+   "formatting": 42,
+   "asking": 17,
+   "exiting loop": 17,
+   "watcher backend": 10,
+   "project copy refresh started": 10,
+   "project copy refresh done": 10,
+   "booting location services": 10,
+   "loading": 7,
+   "init": 3,
+   "creating instance": 2,
+   "fromDirectory": 2,
+   "bootstrapping": 2,
+   "all LSPs are disabled": 2
+  }
+ },
+ "2026-09-06": {
+  "level": {
+   "INFO": 176
+  },
+  "message": {
+   "evaluated": 29,
+   "watcher backend": 14,
+   "project copy refresh started": 14,
+   "project copy refresh done": 14,
+   "booting location services": 14,
+   "touching file": 12,
+   "loop": 11,
+   "formatting": 11,
+   "process": 10,
+   "stream": 10,
+   "llm runtime selected": 10,
+   "loading": 7,
+   "init": 3,
+   "creating instance": 2,
+   "fromDirectory": 2,
+   "bootstrapping": 2,
+   "all LSPs are disabled": 2,
+   "all formatters are disabled": 2,
+   "resolved path": 2,
+   "global event connected": 1
+  }
+ },
+ "2026-09-07": {
+  "level": {
+   "INFO": 1791
+  },
+  "message": {
+   "evaluated": 661,
+   "loop": 198,
+   "process": 175,
+   "stream": 175,
+   "llm runtime selected": 175,
+   "resolved path": 119,
+   "touching file": 61,
+   "formatting": 29,
+   "watcher backend": 23,
+   "project copy refresh started": 23,
+   "project copy refresh done": 23,
+   "booting location services": 23,
+   "exiting loop": 23,
+   "loading": 21,
+   "asking": 13,
+   "init": 9,
+   "creating instance": 6,
+   "fromDirectory": 6,
+   "bootstrapping": 6,
+   "all LSPs are disabled": 6
+  }
+ },
+ "2026-09-08": {
+  "level": {
+   "INFO": 4011,
+   "ERROR": 13
+  },
+  "message": {
+   "evaluated": 1601,
+   "loop": 467,
+   "stream": 452,
+   "llm runtime selected": 452,
+   "process": 446,
+   "touching file": 180,
+   "resolved path": 136,
+   "formatting": 130,
+   "watcher backend": 25,
+   "project copy refresh started": 25,
+   "project copy refresh done": 25,
+   "booting location services": 25,
+   "exiting loop": 22,
+   "asking": 11,
+   "stream error": 8,
+   "replied": 7,
+   "global event disconnected": 4,
+   "Failed to fetch models.dev": 4,
+   "global event connected": 4
+  }
+ },
+ "2026-09-09": {
+  "level": {
+   "INFO": 2840
+  },
+  "message": {
+   "evaluated": 1153,
+   "loop": 352,
+   "process": 350,
+   "stream": 350,
+   "llm runtime selected": 350,
+   "touching file": 106,
+   "formatting": 41,
+   "resolved path": 40,
+   "watcher backend": 23,
+   "project copy refresh started": 23,
+   "project copy refresh done": 23,
+   "booting location services": 23,
+   "asking": 4,
+   "exiting loop": 2
+  }
+ },
+ "2026-09-10": {
+  "level": {
+   "INFO": 1445,
+   "ERROR": 4
+  },
+  "message": {
+   "evaluated": 517,
+   "loop": 162,
+   "process": 157,
+   "stream": 156,
+   "llm runtime selected": 156,
+   "touching file": 85,
+   "resolved path": 58,
+   "formatting": 56,
+   "watcher backend": 20,
+   "project copy refresh started": 20,
+   "project copy refresh done": 20,
+   "booting location services": 20,
+   "exiting loop": 5,
+   "global event disconnected": 4,
+   "asking": 3,
+   "global event connected": 3,
+   "Failed to fetch models.dev": 3,
+   "cancel": 2,
+   "replied": 1,
+   "created": 1
+  }
+ },
+ "2026-09-11": {
+  "level": {
+   "ERROR": 2,
+   "INFO": 1906
+  },
+  "message": {
+   "evaluated": 541,
+   "loop": 285,
+   "process": 271,
+   "stream": 271,
+   "llm runtime selected": 271,
+   "touching file": 118,
+   "formatting": 90,
+   "resolved path": 16,
+   "exiting loop": 14,
+   "watcher backend": 7,
+   "project copy refresh started": 7,
+   "project copy refresh done": 7,
+   "booting location services": 7,
+   "Failed to fetch models.dev": 2,
+   "global event connected": 1
+  }
+ },
+ "2026-09-12": {
+  "level": {
+   "INFO": 703
+  },
+  "message": {
+   "evaluated": 216,
+   "loop": 93,
+   "process": 88,
+   "stream": 88,
+   "llm runtime selected": 88,
+   "watcher backend": 23,
+   "project copy refresh started": 23,
+   "project copy refresh done": 23,
+   "booting location services": 23,
+   "touching file": 15,
+   "formatting": 11,
+   "resolved path": 7,
+   "exiting loop": 5
+  }
+ },
+ "2026-09-13": {
+  "level": {
+   "INFO": 1825
+  },
+  "message": {
+   "evaluated": 891,
+   "loop": 188,
+   "process": 179,
+   "stream": 179,
+   "llm runtime selected": 179,
+   "touching file": 53,
+   "resolved path": 39,
+   "formatting": 32,
+   "watcher backend": 10,
+   "project copy refresh started": 10,
+   "project copy refresh done": 10,
+   "booting location services": 10,
+   "asking": 10,
+   "exiting loop": 9,
+   "loading": 7,
+   "replied": 4,
+   "init": 3,
+   "creating instance": 2,
+   "fromDirectory": 2,
+   "bootstrapping": 2
+  }
+ },
+ "2026-09-14": {
+  "level": {
+   "INFO": 196,
+   "ERROR": 13
+  },
+  "message": {
+   "evaluated": 58,
+   "stream": 27,
+   "llm runtime selected": 27,
+   "process": 23,
+   "loop": 22,
+   "loading": 7,
+   "stream error": 6,
+   "Failed to fetch models.dev": 6,
+   "touching file": 4,
+   "init": 3,
+   "creating instance": 2,
+   "fromDirectory": 2,
+   "bootstrapping": 2,
+   "all LSPs are disabled": 2,
+   "all formatters are disabled": 2,
+   "watcher backend": 2,
+   "project copy refresh started": 2,
+   "project copy refresh done": 2,
+   "booting location services": 2,
+   "asking": 2
+  }
+ },
+ "2026-09-15": {
+  "level": {
+   "ERROR": 10,
+   "INFO": 936
+  },
+  "message": {
+   "evaluated": 418,
+   "loop": 100,
+   "stream": 97,
+   "llm runtime selected": 97,
+   "process": 93,
+   "touching file": 38,
+   "resolved path": 21,
+   "formatting": 20,
+   "watcher backend": 9,
+   "project copy refresh started": 9,
+   "project copy refresh done": 9,
+   "booting location services": 9,
+   "exiting loop": 8,
+   "stream error": 6,
+   "asking": 4,
+   "Failed to fetch models.dev": 3,
+   "global event connected": 2,
+   "global event disconnected": 2,
+   "replied": 1
+  }
+ },
+ "2026-09-16": {
+  "level": {
+   "ERROR": 2,
+   "INFO": 523
+  },
+  "message": {
+   "evaluated": 202,
+   "loop": 52,
+   "process": 50,
+   "stream": 50,
+   "llm runtime selected": 50,
+   "touching file": 48,
+   "formatting": 21,
+   "watcher backend": 9,
+   "project copy refresh started": 9,
+   "project copy refresh done": 9,
+   "booting location services": 9,
+   "resolved path": 4,
+   "Failed to fetch models.dev": 2,
+   "global event connected": 2,
+   "replied": 2,
+   "exiting loop": 2,
+   "asking": 2,
+   "global event disconnected": 2
+  }
+ },
+ "2026-09-17": {
+  "level": {
+   "ERROR": 4,
+   "INFO": 2224
+  },
+  "message": {
+   "evaluated": 844,
+   "loop": 272,
+   "process": 260,
+   "stream": 260,
+   "llm runtime selected": 260,
+   "touching file": 123,
+   "resolved path": 77,
+   "formatting": 72,
+   "exiting loop": 13,
+   "watcher backend": 9,
+   "project copy refresh started": 9,
+   "project copy refresh done": 9,
+   "booting location services": 9,
+   "asking": 5,
+   "stream error": 2,
+   "replied": 2,
+   "Failed to fetch models.dev": 1,
+   "global event connected": 1
+  }
+ },
+ "2026-09-18": {
+  "level": {
+   "INFO": 838,
+   "ERROR": 2
+  },
+  "message": {
+   "evaluated": 387,
+   "touching file": 93,
+   "loop": 67,
+   "process": 60,
+   "stream": 60,
+   "llm runtime selected": 60,
+   "resolved path": 31,
+   "formatting": 13,
+   "watcher backend": 11,
+   "project copy refresh started": 11,
+   "project copy refresh done": 11,
+   "booting location services": 11,
+   "asking": 8,
+   "exiting loop": 7,
+   "global event disconnected": 3,
+   "created": 3,
+   "Failed to fetch models.dev": 2,
+   "global event connected": 2
+  }
+ },
+ "2026-09-19": {
+  "level": {
+   "INFO": 207,
+   "ERROR": 1
+  },
+  "message": {
+   "evaluated": 77,
+   "loop": 18,
+   "process": 16,
+   "stream": 16,
+   "llm runtime selected": 16,
+   "resolved path": 13,
+   "watcher backend": 10,
+   "project copy refresh started": 10,
+   "project copy refresh done": 10,
+   "booting location services": 10,
+   "touching file": 7,
+   "exiting loop": 2,
+   "global event connected": 1,
+   "Failed to fetch models.dev": 1,
+   "formatting": 1
+  }
+ },
+ "2026-09-20": {
+  "level": {
+   "INFO": 96
+  },
+  "message": {
+   "watcher backend": 24,
+   "project copy refresh started": 24,
+   "project copy refresh done": 24,
+   "booting location services": 24
+  }
+ },
+ "2026-09-21": {
+  "level": {
+   "INFO": 1171,
+   "ERROR": 2
+  },
+  "message": {
+   "evaluated": 492,
+   "loop": 127,
+   "process": 104,
+   "stream": 104,
+   "llm runtime selected": 104,
+   "resolved path": 89,
+   "exiting loop": 23,
+   "watcher backend": 22,
+   "project copy refresh started": 22,
+   "project copy refresh done": 22,
+   "booting location services": 22,
+   "touching file": 18,
+   "formatting": 15,
+   "global event disconnected": 4,
+   "global event connected": 3,
+   "Failed to fetch models.dev": 2
+  }
+ },
+ "2026-09-22": {
+  "level": {
+   "ERROR": 2,
+   "INFO": 459
+  },
+  "message": {
+   "evaluated": 177,
+   "loop": 49,
+   "process": 41,
+   "stream": 41,
+   "llm runtime selected": 41,
+   "resolved path": 38,
+   "touching file": 14,
+   "watcher backend": 10,
+   "project copy refresh started": 10,
+   "project copy refresh done": 10,
+   "booting location services": 10,
+   "exiting loop": 8,
+   "formatting": 6,
+   "Failed to fetch models.dev": 2,
+   "global event connected": 2,
+   "global event disconnected": 2
+  }
+ },
+ "2026-09-23": {
+  "level": {
+   "ERROR": 1,
+   "INFO": 726
+  },
+  "message": {
+   "evaluated": 192,
+   "loop": 113,
+   "process": 98,
+   "stream": 98,
+   "llm runtime selected": 98,
+   "resolved path": 25,
+   "touching file": 24,
+   "exiting loop": 15,
+   "formatting": 13,
+   "watcher backend": 12,
+   "project copy refresh started": 12,
+   "project copy refresh done": 12,
+   "booting location services": 12,
+   "Failed to fetch models.dev": 1,
+   "global event connected": 1,
+   "asking": 1
+  }
+ },
+ "2026-09-24": {
+  "level": {
+   "INFO": 441,
+   "ERROR": 9
+  },
+  "message": {
+   "evaluated": 97,
+   "loop": 64,
+   "stream": 58,
+   "llm runtime selected": 58,
+   "process": 54,
+   "touching file": 23,
+   "formatting": 18,
+   "watcher backend": 13,
+   "project copy refresh started": 13,
+   "project copy refresh done": 13,
+   "booting location services": 13,
+   "exiting loop": 11,
+   "stream error": 6,
+   "resolved path": 5,
+   "Failed to fetch models.dev": 2,
+   "global event disconnected": 1,
+   "global event connected": 1
+  }
+ },
+ "2026-09-25": {
+  "level": {
+   "INFO": 984,
+   "ERROR": 12
+  },
+  "message": {
+   "evaluated": 273,
+   "stream": 148,
+   "llm runtime selected": 148,
+   "loop": 146,
+   "process": 142,
+   "touching file": 49,
+   "formatting": 16,
+   "watcher backend": 12,
+   "project copy refresh started": 12,
+   "project copy refresh done": 12,
+   "booting location services": 12,
+   "stream error": 9,
+   "exiting loop": 4,
+   "global event disconnected": 3,
+   "resolved path": 3,
+   "global event connected": 2,
+   "Failed to fetch models.dev": 2,
+   "cancel": 1,
+   "asking": 1,
+   "replied": 1
+  }
+ },
+ "2026-09-26": {
+  "level": {
+   "INFO": 384,
+   "ERROR": 1
+  },
+  "message": {
+   "evaluated": 109,
+   "loop": 44,
+   "process": 39,
+   "stream": 39,
+   "llm runtime selected": 39,
+   "watcher backend": 18,
+   "project copy refresh started": 18,
+   "project copy refresh done": 18,
+   "booting location services": 18,
+   "resolved path": 10,
+   "loading": 7,
+   "exiting loop": 5,
+   "asking": 4,
+   "init": 3,
+   "global event connected": 2,
+   "creating instance": 2,
+   "fromDirectory": 2,
+   "bootstrapping": 2,
+   "all LSPs are disabled": 2,
+   "all formatters are disabled": 2
+  }
+ },
+ "2026-09-27": {
+  "level": {
+   "INFO": 161,
+   "ERROR": 1
+  },
+  "message": {
+   "evaluated": 50,
+   "loop": 16,
+   "process": 16,
+   "stream": 16,
+   "llm runtime selected": 16,
+   "formatting": 7,
+   "touching file": 7,
+   "watcher backend": 6,
+   "project copy refresh started": 6,
+   "project copy refresh done": 6,
+   "booting location services": 6,
+   "resolved path": 4,
+   "global event disconnected": 2,
+   "asking": 2,
+   "Failed to fetch models.dev": 1,
+   "global event connected": 1
+  }
+ },
+ "2026-09-28": {
+  "level": {
+   "ERROR": 2,
+   "INFO": 1399
+  },
+  "message": {
+   "evaluated": 424,
+   "loop": 197,
+   "process": 192,
+   "stream": 192,
+   "llm runtime selected": 192,
+   "touching file": 79,
+   "formatting": 43,
+   "resolved path": 25,
+   "watcher backend": 11,
+   "project copy refresh started": 11,
+   "project copy refresh done": 11,
+   "booting location services": 11,
+   "exiting loop": 5,
+   "asking": 3,
+   "Failed to fetch models.dev": 2,
+   "global event connected": 1,
+   "replied": 1,
+   "global event disconnected": 1
+  }
+ },
+ "2026-09-29": {
+  "level": {
+   "ERROR": 4,
+   "INFO": 3125
+  },
+  "message": {
+   "evaluated": 1048,
+   "loop": 392,
+   "process": 389,
+   "stream": 389,
+   "llm runtime selected": 389,
+   "touching file": 184,
+   "resolved path": 174,
+   "formatting": 122,
+   "watcher backend": 8,
+   "project copy refresh started": 8,
+   "project copy refresh done": 8,
+   "booting location services": 8,
+   "Failed to fetch models.dev": 4,
+   "exiting loop": 3,
+   "global event connected": 1,
+   "asking": 1,
+   "global event disconnected": 1
+  }
+ },
+ "2026-09-30": {
+  "level": {
+   "ERROR": 2,
+   "INFO": 944
+  },
+  "message": {
+   "evaluated": 367,
+   "loop": 114,
+   "process": 104,
+   "stream": 104,
+   "llm runtime selected": 104,
+   "resolved path": 78,
+   "touching file": 28,
+   "formatting": 13,
+   "exiting loop": 10,
+   "watcher backend": 5,
+   "project copy refresh started": 5,
+   "project copy refresh done": 5,
+   "booting location services": 5,
+   "Failed to fetch models.dev": 2,
+   "global event connected": 1,
+   "global event disconnected": 1
+  }
+ },
+ "2026-10-01": {
+  "level": {
+   "ERROR": 2,
+   "INFO": 26
+  },
+  "message": {
+   "watcher backend": 6,
+   "project copy refresh started": 6,
+   "project copy refresh done": 6,
+   "booting location services": 6,
+   "Failed to fetch models.dev": 2,
+   "global event connected": 1,
+   "global event disconnected": 1
+  }
+ },
+ "2026-10-02": {
+  "level": {
+   "ERROR": 3,
+   "INFO": 853
+  },
+  "message": {
+   "evaluated": 308,
+   "loop": 103,
+   "stream": 97,
+   "llm runtime selected": 97,
+   "process": 96,
+   "resolved path": 75,
+   "touching file": 23,
+   "formatting": 16,
+   "watcher backend": 7,
+   "project copy refresh started": 7,
+   "project copy refresh done": 7,
+   "booting location services": 7,
+   "exiting loop": 6,
+   "Failed to fetch models.dev": 2,
+   "global event connected": 1,
+   "asking": 1,
+   "cancel": 1,
+   "stream error": 1,
+   "global event disconnected": 1
+  }
+ },
+ "2026-10-05": {
+  "level": {
+   "ERROR": 3,
+   "INFO": 3745
+  },
+  "message": {
+   "evaluated": 1395,
+   "loop": 459,
+   "stream": 430,
+   "llm runtime selected": 430,
+   "process": 428,
+   "resolved path": 249,
+   "touching file": 156,
+   "formatting": 109,
+   "exiting loop": 31,
+   "watcher backend": 10,
+   "project copy refresh started": 10,
+   "project copy refresh done": 10,
+   "booting location services": 10,
+   "asking": 6,
+   "Failed to fetch models.dev": 2,
+   "loading": 2,
+   "global event connected": 1,
+   "creating instance": 1,
+   "fromDirectory": 1,
+   "bootstrapping": 1
+  }
+ },
+ "2026-10-06": {
+  "level": {
+   "ERROR": 7,
+   "INFO": 3157
+  },
+  "message": {
+   "evaluated": 1130,
+   "resolved path": 416,
+   "loop": 350,
+   "stream": 342,
+   "llm runtime selected": 342,
+   "process": 338,
+   "touching file": 102,
+   "formatting": 82,
+   "exiting loop": 12,
+   "watcher backend": 9,
+   "project copy refresh started": 9,
+   "project copy refresh done": 9,
+   "booting location services": 9,
+   "stream error": 5,
+   "asking": 3,
+   "Failed to fetch models.dev": 2,
+   "replied": 2,
+   "global event connected": 1,
+   "global event disconnected": 1
+  }
+ },
+ "2026-10-07": {
+  "level": {
+   "INFO": 2324,
+   "ERROR": 6
+  },
+  "message": {
+   "evaluated": 995,
+   "loop": 261,
+   "stream": 256,
+   "llm runtime selected": 256,
+   "process": 251,
+   "resolved path": 170,
+   "touching file": 50,
+   "formatting": 38,
+   "exiting loop": 10,
+   "watcher backend": 8,
+   "project copy refresh started": 8,
+   "project copy refresh done": 8,
+   "booting location services": 8,
+   "stream error": 4,
+   "Failed to fetch models.dev": 2,
+   "asking": 2,
+   "global event connected": 1,
+   "replied": 1,
+   "global event disconnected": 1
+  }
+ },
+ "2026-10-08": {
+  "level": {
+   "ERROR": 2,
+   "INFO": 3603
+  },
+  "message": {
+   "evaluated": 1107,
+   "loop": 482,
+   "process": 471,
+   "stream": 471,
+   "llm runtime selected": 471,
+   "touching file": 303,
+   "formatting": 211,
+   "resolved path": 33,
+   "exiting loop": 11,
+   "watcher backend": 8,
+   "project copy refresh started": 8,
+   "project copy refresh done": 8,
+   "booting location services": 8,
+   "asking": 6,
+   "Failed to fetch models.dev": 2,
+   "replied": 2,
+   "global event connected": 1,
+   "tail fallback": 1,
+   "global event disconnected": 1
+  }
+ },
+ "2026-10-09": {
+  "level": {
+   "ERROR": 5,
+   "INFO": 1208
+  },
+  "message": {
+   "evaluated": 362,
+   "loop": 168,
+   "process": 143,
+   "stream": 143,
+   "llm runtime selected": 143,
+   "touching file": 53,
+   "resolved path": 50,
+   "formatting": 49,
+   "exiting loop": 25,
+   "watcher backend": 15,
+   "project copy refresh started": 15,
+   "project copy refresh done": 15,
+   "booting location services": 15,
+   "asking": 5,
+   "replied": 4,
+   "Failed to fetch models.dev": 3,
+   "global event connected": 2,
+   "cancel": 1,
+   "global event disconnected": 1,
+   "stream error": 1
+  }
+ },
+ "2026-10-10": {
+  "level": {
+   "INFO": 6714,
+   "ERROR": 157
+  },
+  "message": {
+   "evaluated": 1974,
+   "stream": 1161,
+   "llm runtime selected": 1161,
+   "loop": 1033,
+   "process": 1016,
+   "touching file": 159,
+   "stream error": 153,
+   "formatting": 122,
+   "exiting loop": 21,
+   "resolved path": 18,
+   "loading": 7,
+   "watcher backend": 6,
+   "project copy refresh started": 6,
+   "project copy refresh done": 6,
+   "booting location services": 6,
+   "cancel": 5,
+   "init": 3,
+   "creating instance": 2,
+   "fromDirectory": 2,
+   "bootstrapping": 2
+  }
+ },
+ "2026-10-11": {
+  "level": {
+   "INFO": 568,
+   "ERROR": 18
+  },
+  "message": {
+   "loop": 146,
+   "stream": 91,
+   "llm runtime selected": 91,
+   "process": 76,
+   "exiting loop": 71,
+   "watcher backend": 23,
+   "project copy refresh started": 23,
+   "project copy refresh done": 23,
+   "booting location services": 23,
+   "stream error": 16,
+   "evaluated": 2,
+   "Failed to fetch models.dev": 1
+  }
+ },
+ "2026-10-12": {
+  "level": {
+   "INFO": 4314,
+   "ERROR": 6
+  },
+  "message": {
+   "evaluated": 1198,
+   "loop": 612,
+   "stream": 593,
+   "llm runtime selected": 593,
+   "process": 589,
+   "resolved path": 242,
+   "touching file": 225,
+   "formatting": 142,
+   "exiting loop": 22,
+   "watcher backend": 21,
+   "project copy refresh started": 21,
+   "project copy refresh done": 21,
+   "booting location services": 21,
+   "global event disconnected": 5,
+   "stream error": 4,
+   "global event connected": 4,
+   "asking": 3,
+   "replied": 2,
+   "Failed to fetch models.dev": 2
+  }
+ },
+ "2026-10-13": {
+  "level": {
+   "ERROR": 4,
+   "INFO": 2335
+  },
+  "message": {
+   "evaluated": 444,
+   "loop": 380,
+   "stream": 361,
+   "llm runtime selected": 361,
+   "process": 359,
+   "touching file": 233,
+   "formatting": 127,
+   "exiting loop": 21,
+   "watcher backend": 9,
+   "project copy refresh started": 9,
+   "project copy refresh done": 9,
+   "booting location services": 9,
+   "asking": 4,
+   "replied": 4,
+   "Failed to fetch models.dev": 2,
+   "global event connected": 2,
+   "stream error": 2,
+   "global event disconnected": 2,
+   "resolved path": 1
+  }
+ },
+ "2026-10-14": {
+  "level": {
+   "ERROR": 31,
+   "INFO": 813,
+   "WARN": 7
+  },
+  "message": {
+   "event": 232,
+   "spawning process": 108,
+   "watcher subscribe": 100,
+   "watcher started": 58,
+   "watcher stopped": 58,
+   "process": 38,
+   "stream": 34,
+   "llm runtime selected": 34,
+   "loop": 33,
+   "evaluated": 32,
+   "Sent HTTP response": 18,
+   "stream error": 15,
+   "database migration started": 12,
+   "database migration completed": 12,
+   "session.revert.stage": 10,
+   "session.revert.commit": 10,
+   "location services booted": 7,
+   "worktree discovery failed": 7,
+   "location services evicted": 7,
+   "Failed to drain Session": 6
+  }
+ },
+ "2026-10-15": {
+  "level": {
+   "INFO": 760,
+   "ERROR": 1,
+   "WARN": 3
+  },
+  "message": {
+   "spawning process": 333,
+   "event": 236,
+   "watcher subscribe": 77,
+   "watcher started": 56,
+   "watcher stopped": 38,
+   "Sent HTTP response": 11,
+   "location services booted": 5,
+   "location services evicted": 4,
+   "worktree discovery failed": 3,
+   "Failed to fetch models.dev": 1
+  }
+ },
+ "2026-10-16": {
+  "level": {
+   "INFO": 766,
+   "ERROR": 3,
+   "WARN": 5
+  },
+  "message": {
+   "spawning process": 277,
+   "event": 250,
+   "watcher subscribe": 82,
+   "Sent HTTP response": 62,
+   "watcher stopped": 44,
+   "watcher started": 40,
+   "location services booted": 6,
+   "location services evicted": 5,
+   "worktree discovery failed": 5,
+   "Failed to fetch models.dev": 3
+  }
+ },
+ "2026-10-17": {
+  "level": {
+   "INFO": 387,
+   "ERROR": 1,
+   "WARN": 3
+  },
+  "message": {
+   "event": 148,
+   "spawning process": 118,
+   "watcher subscribe": 41,
+   "Sent HTTP response": 37,
+   "watcher started": 20,
+   "watcher stopped": 16,
+   "location services evicted": 4,
+   "location services booted": 3,
+   "worktree discovery failed": 3,
+   "Failed to fetch models.dev": 1
+  }
+ },
+ "2026-10-18": {
+  "level": {
+   "INFO": 219
+  },
+  "message": {
+   "event": 84,
+   "watcher stopped": 36,
+   "watcher subscribe": 36,
+   "watcher started": 36,
+   "spawning process": 19,
+   "Sent HTTP response": 4,
+   "location services evicted": 2,
+   "location services booted": 2
+  }
+ },
+ "2026-10-19": {
+  "level": {
+   "INFO": 1484,
+   "WARN": 9,
+   "ERROR": 5
+  },
+  "message": {
+   "event": 550,
+   "spawning process": 365,
+   "watcher subscribe": 226,
+   "watcher started": 142,
+   "watcher stopped": 104,
+   "Sent HTTP response": 69,
+   "location services booted": 15,
+   "location services evicted": 11,
+   "worktree discovery failed": 9,
+   "Failed to fetch models.dev": 4,
+   "cli starting": 2,
+   "Failed to drain Session": 1
+  }
+ },
+ "2026-10-20": {
+  "level": {
+   "INFO": 1152,
+   "ERROR": 1
+  },
+  "message": {
+   "spawning process": 462,
+   "event": 366,
+   "Sent HTTP response": 212,
+   "watcher stopped": 36,
+   "watcher subscribe": 36,
+   "watcher started": 36,
+   "location services evicted": 2,
+   "location services booted": 2,
+   "Failed to fetch models.dev": 1
+  }
+ },
+ "2026-10-21": {
+  "level": {
+   "INFO": 987
+  },
+  "message": {
+   "spawning process": 446,
+   "event": 256,
+   "watcher stopped": 80,
+   "watcher subscribe": 80,
+   "watcher started": 80,
+   "Sent HTTP response": 37,
+   "location services evicted": 4,
+   "location services booted": 4
+  }
+ },
+ "2026-10-22": {
+  "level": {
+   "INFO": 281
+  },
+  "message": {
+   "event": 102,
+   "watcher stopped": 54,
+   "spawning process": 42,
+   "watcher subscribe": 36,
+   "watcher started": 36,
+   "Sent HTTP response": 6,
+   "location services evicted": 3,
+   "location services booted": 2
+  }
+ },
+ "2026-10-23": {
+  "level": {
+   "INFO": 90
+  },
+  "message": {
+   "event": 32,
+   "watcher subscribe": 18,
+   "watcher started": 18,
+   "watcher stopped": 18,
+   "Sent HTTP response": 2,
+   "location services booted": 1,
+   "location services evicted": 1
+  }
+ },
+ "2026-10-24": {
+  "level": {
+   "INFO": 48
+  },
+  "message": {
+   "watcher subscribe": 18,
+   "watcher started": 18,
+   "event": 8,
+   "Sent HTTP response": 3,
+   "location services booted": 1
+  }
+ },
+ "2026-10-25": {
+  "level": {
+   "INFO": 851,
+   "WARN": 2,
+   "ERROR": 1
+  },
+  "message": {
+   "spawning process": 395,
+   "event": 246,
+   "watcher subscribe": 77,
+   "watcher started": 56,
+   "watcher stopped": 56,
+   "Sent HTTP response": 10,
+   "location services booted": 5,
+   "location services evicted": 5,
+   "worktree discovery failed": 2,
+   "cli starting": 1,
+   "Failed to fetch models.dev": 1
+  }
+ },
+ "2026-10-26": {
+  "level": {
+   "INFO": 848
+  },
+  "message": {
+   "spawning process": 273,
+   "event": 246,
+   "watcher subscribe": 108,
+   "watcher started": 108,
+   "watcher stopped": 90,
+   "Sent HTTP response": 12,
+   "location services booted": 6,
+   "location services evicted": 5
+  }
+ },
+ "2026-10-27": {
+  "level": {
+   "INFO": 1239,
+   "ERROR": 6
+  },
+  "message": {
+   "spawning process": 710,
+   "event": 262,
+   "watcher stopped": 72,
+   "watcher subscribe": 72,
+   "watcher started": 72,
+   "Sent HTTP response": 43,
+   "Failed to drain Session": 6,
+   "location services evicted": 4,
+   "location services booted": 4
+  }
+ },
+ "2026-10-28": {
+  "level": {
+   "INFO": 1012,
+   "ERROR": 7,
+   "WARN": 13
+  },
+  "message": {
+   "Sent HTTP response": 404,
+   "spawning process": 227,
+   "event": 126,
+   "watcher subscribe": 113,
+   "watcher started": 66,
+   "watcher stopped": 46,
+   "Failed to drain Session": 7,
+   "worktree discovery failed": 7,
+   "location services booted": 6,
+   "failed to load OpenCode provider config": 6,
+   "location services evicted": 5,
+   "database migration started": 4,
+   "database migration completed": 4,
+   "session.revert.stage": 4,
+   "session.revert.commit": 4,
+   "credential created": 2,
+   "cli starting": 1
+  }
+ },
+ "2026-10-29": {
+  "level": {
+   "INFO": 842,
+   "ERROR": 4,
+   "WARN": 1
+  },
+  "message": {
+   "spawning process": 547,
+   "watcher subscribe": 111,
+   "event": 67,
+   "watcher started": 54,
+   "watcher stopped": 32,
+   "Sent HTTP response": 14,
+   "location services booted": 7,
+   "Failed to drain Session": 4,
+   "session.revert.stage": 3,
+   "session.revert.commit": 3,
+   "location services evicted": 3,
+   "cli starting": 1,
+   "worktree discovery failed": 1
+  }
+ },
+ "2026-10-30": {
+  "level": {
+   "INFO": 233
+  },
+  "message": {
+   "watcher subscribe": 64,
+   "watcher stopped": 42,
+   "watcher started": 40,
+   "event": 38,
+   "spawning process": 35,
+   "location services evicted": 6,
+   "Sent HTTP response": 4,
+   "location services booted": 4
+  }
+ },
+ "2026-10-31": {
+  "level": {
+   "INFO": 397,
+   "WARN": 7,
+   "ERROR": 1
+  },
+  "message": {
+   "watcher subscribe": 125,
+   "event": 97,
+   "watcher stopped": 82,
+   "watcher started": 62,
+   "Sent HTTP response": 12,
+   "location services evicted": 8,
+   "location services booted": 7,
+   "worktree discovery failed": 4,
+   "spawning process": 4,
+   "failed to load OpenCode provider config": 3,
+   "Failed to fetch models.dev": 1
+  }
+ },
+ "2026-11-01": {
+  "level": {
+   "INFO": 468
+  },
+  "message": {
+   "spawning process": 270,
+   "watcher subscribe": 66,
+   "watcher started": 40,
+   "event": 40,
+   "watcher stopped": 40,
+   "location services booted": 4,
+   "location services evicted": 4,
+   "Sent HTTP response": 4
+  }
+ },
+ "2026-11-02": {
+  "level": {
+   "INFO": 940,
+   "WARN": 1,
+   "ERROR": 1
+  },
+  "message": {
+   "spawning process": 560,
+   "watcher subscribe": 117,
+   "event": 86,
+   "Sent HTTP response": 72,
+   "watcher started": 66,
+   "watcher stopped": 26,
+   "location services booted": 7,
+   "location services evicted": 5,
+   "cli starting": 1,
+   "worktree discovery failed": 1,
+   "Failed to drain Session": 1
+  }
+ },
+ "2026-11-03": {
+  "level": {
+   "INFO": 921,
+   "WARN": 2,
+   "ERROR": 1
+  },
+  "message": {
+   "spawning process": 508,
+   "watcher subscribe": 122,
+   "event": 91,
+   "watcher stopped": 84,
+   "watcher started": 64,
+   "Sent HTTP response": 39,
+   "location services evicted": 7,
+   "location services booted": 6,
+   "worktree discovery failed": 2,
+   "Failed to drain Session": 1
+  }
+ },
+ "2026-11-04": {
+  "level": {
+   "INFO": 784,
+   "ERROR": 1,
+   "WARN": 20
+  },
+  "message": {
+   "watcher subscribe": 234,
+   "event": 146,
+   "watcher started": 140,
+   "watcher stopped": 120,
+   "spawning process": 75,
+   "Sent HTTP response": 43,
+   "location services booted": 14,
+   "location services evicted": 12,
+   "failed to load OpenCode provider config": 10,
+   "worktree discovery failed": 10,
+   "Failed to fetch models.dev": 1
+  }
+ },
+ "2026-11-05": {
+  "level": {
+   "INFO": 1023,
+   "WARN": 2
+  },
+  "message": {
+   "spawning process": 424,
+   "watcher subscribe": 206,
+   "watcher stopped": 120,
+   "watcher started": 120,
+   "event": 112,
+   "Sent HTTP response": 17,
+   "location services evicted": 12,
+   "location services booted": 12,
+   "worktree discovery failed": 2
+  }
+ },
+ "2026-11-06": {
+  "level": {
+   "INFO": 549,
+   "WARN": 24,
+   "ERROR": 1
+  },
+  "message": {
+   "watcher subscribe": 148,
+   "event": 112,
+   "spawning process": 90,
+   "watcher stopped": 80,
+   "watcher started": 80,
+   "Sent HTTP response": 23,
+   "failed to load OpenCode provider config": 14,
+   "worktree discovery failed": 10,
+   "location services evicted": 8,
+   "location services booted": 8,
+   "Failed to fetch models.dev": 1
+  }
+ },
+ "2026-11-07": {
+  "level": {
+   "INFO": 1289,
+   "WARN": 9
+  },
+  "message": {
+   "spawning process": 508,
+   "watcher subscribe": 294,
+   "event": 165,
+   "watcher started": 152,
+   "watcher stopped": 92,
+   "Sent HTTP response": 44,
+   "location services booted": 17,
+   "location services evicted": 11,
+   "worktree discovery failed": 9,
+   "cli starting": 6
+  }
+ },
+ "2026-11-08": {
+  "level": {
+   "INFO": 223,
+   "ERROR": 4
+  },
+  "message": {
+   "spawning process": 89,
+   "watcher subscribe": 42,
+   "event": 30,
+   "watcher started": 20,
+   "watcher stopped": 20,
+   "Sent HTTP response": 16,
+   "Failed to drain Session": 4,
+   "location services booted": 2,
+   "location services evicted": 2,
+   "session.revert.stage": 1,
+   "session.revert.commit": 1
+  }
+ },
+ "2026-11-09": {
+  "level": {
+   "INFO": 1737,
+   "ERROR": 3
+  },
+  "message": {
+   "spawning process": 1140,
+   "watcher subscribe": 152,
+   "Sent HTTP response": 139,
+   "event": 125,
+   "watcher started": 92,
+   "watcher stopped": 72,
+   "location services booted": 8,
+   "location services evicted": 7,
+   "Failed to drain Session": 3,
+   "session.revert.stage": 1,
+   "session.revert.commit": 1
+  }
+ },
+ "2026-11-10": {
+  "level": {
+   "INFO": 1545,
+   "ERROR": 1
+  },
+  "message": {
+   "spawning process": 1083,
+   "event": 126,
+   "watcher subscribe": 117,
+   "Sent HTTP response": 70,
+   "watcher started": 69,
+   "watcher stopped": 68,
+   "location services evicted": 6,
+   "location services booted": 6,
+   "Failed to drain Session": 1
+  }
+ },
+ "2026-11-11": {
+  "level": {
+   "INFO": 1061,
+   "ERROR": 2
+  },
+  "message": {
+   "spawning process": 559,
+   "watcher subscribe": 188,
+   "watcher stopped": 95,
+   "watcher started": 94,
+   "event": 89,
+   "Sent HTTP response": 14,
+   "location services evicted": 11,
+   "location services booted": 11,
+   "Failed to drain Session": 2
+  }
+ },
+ "2026-11-12": {
+  "level": {
+   "INFO": 419
+  },
+  "message": {
+   "spawning process": 271,
+   "event": 58,
+   "watcher subscribe": 42,
+   "watcher stopped": 20,
+   "watcher started": 20,
+   "Sent HTTP response": 4,
+   "location services evicted": 2,
+   "location services booted": 2
+  }
+ },
+ "2026-11-13": {
+  "level": {
+   "INFO": 1927,
+   "ERROR": 1,
+   "WARN": 5
+  },
+  "message": {
+   "spawning process": 1471,
+   "watcher subscribe": 201,
+   "event": 94,
+   "watcher started": 79,
+   "watcher stopped": 45,
+   "Sent HTTP response": 17,
+   "location services booted": 11,
+   "location services evicted": 7,
+   "worktree discovery failed": 5,
+   "cli starting": 2,
+   "Failed to drain Session": 1
+  }
+ },
+ "2026-11-14": {
+  "level": {
+   "INFO": 1787,
+   "WARN": 43,
+   "ERROR": 7
+  },
+  "message": {
+   "spawning process": 1188,
+   "watcher subscribe": 216,
+   "event": 136,
+   "watcher started": 98,
+   "watcher stopped": 78,
+   "Sent HTTP response": 46,
+   "worktree discovery failed": 22,
+   "failed to load OpenCode provider config": 21,
+   "location services evicted": 12,
+   "location services booted": 12,
+   "Failed to fetch models.dev": 4,
+   "Failed to drain Session": 3,
+   "cli starting": 1
+  }
+ },
+ "2026-11-15": {
+  "level": {
+   "INFO": 463,
+   "WARN": 2,
+   "ERROR": 1
+  },
+  "message": {
+   "spawning process": 220,
+   "watcher subscribe": 76,
+   "watcher stopped": 60,
+   "watcher started": 40,
+   "event": 39,
+   "Sent HTTP response": 17,
+   "location services evicted": 6,
+   "location services booted": 5,
+   "worktree discovery failed": 2,
+   "Failed to fetch models.dev": 1
+  }
+ },
+ "2026-11-16": {
+  "level": {
+   "INFO": 607
+  },
+  "message": {
+   "spawning process": 386,
+   "watcher subscribe": 72,
+   "event": 45,
+   "watcher started": 44,
+   "Sent HTTP response": 29,
+   "watcher stopped": 24,
+   "location services booted": 4,
+   "location services evicted": 3
+  }
+ },
+ "2026-11-17": {
+  "level": {
+   "INFO": 442
+  },
+  "message": {
+   "spawning process": 132,
+   "watcher subscribe": 108,
+   "watcher stopped": 64,
+   "watcher started": 64,
+   "event": 47,
+   "Sent HTTP response": 16,
+   "location services booted": 6,
+   "location services evicted": 5
+  }
+ },
+ "2026-11-18": {
+  "level": {
+   "INFO": 551,
+   "WARN": 8,
+   "ERROR": 3
+  },
+  "message": {
+   "spawning process": 154,
+   "watcher subscribe": 106,
+   "Sent HTTP response": 101,
+   "watcher stopped": 60,
+   "watcher started": 60,
+   "event": 58,
+   "location services evicted": 6,
+   "location services booted": 6,
+   "failed to load OpenCode provider config": 4,
+   "worktree discovery failed": 4,
+   "Failed to drain Session": 2,
+   "Failed to fetch models.dev": 1
+  }
+ },
+ "2026-11-19": {
+  "level": {
+   "INFO": 409,
+   "WARN": 4,
+   "ERROR": 2
+  },
+  "message": {
+   "spawning process": 231,
+   "event": 53,
+   "watcher subscribe": 50,
+   "watcher stopped": 24,
+   "watcher started": 24,
+   "Sent HTTP response": 21,
+   "location services evicted": 3,
+   "location services booted": 2,
+   "failed to load OpenCode provider config": 2,
+   "Failed to fetch models.dev": 2,
+   "worktree discovery failed": 2,
+   "cli starting": 1
+  }
+ },
+ "2026-11-20": {
+  "level": {
+   "INFO": 859,
+   "WARN": 30,
+   "ERROR": 6
+  },
+  "message": {
+   "watcher subscribe": 284,
+   "spawning process": 210,
+   "watcher stopped": 100,
+   "watcher started": 100,
+   "event": 100,
+   "Sent HTTP response": 33,
+   "location services evicted": 16,
+   "location services booted": 16,
+   "worktree discovery failed": 16,
+   "failed to load OpenCode provider config": 14,
+   "Failed to fetch models.dev": 5,
+   "Failed to drain Session": 1
+  }
+ },
+ "2026-11-21": {
+  "level": {
+   "ERROR": 11,
+   "WARN": 50,
+   "INFO": 647
+  },
+  "message": {
+   "spawning process": 324,
+   "watcher subscribe": 88,
+   "watcher stopped": 64,
+   "event": 62,
+   "Sent HTTP response": 54,
+   "watcher started": 44,
+   "worktree discovery failed": 26,
+   "failed to load OpenCode provider config": 24,
+   "Failed to fetch models.dev": 10,
+   "location services evicted": 6,
+   "location services booted": 5,
+   "Failed to drain Session": 1
+  }
+ },
+ "2026-11-22": {
+  "level": {
+   "INFO": 126
+  },
+  "message": {
+   "watcher subscribe": 40,
+   "event": 29,
+   "watcher started": 24,
+   "watcher stopped": 24,
+   "spawning process": 3,
+   "location services booted": 2,
+   "location services evicted": 2,
+   "Sent HTTP response": 2
+  }
+ },
+ "2026-11-23": {
+  "level": {
+   "INFO": 482,
+   "WARN": 1
+  },
+  "message": {
+   "spawning process": 210,
+   "watcher subscribe": 96,
+   "event": 62,
+   "watcher started": 60,
+   "watcher stopped": 40,
+   "location services booted": 6,
+   "location services evicted": 4,
+   "Sent HTTP response": 4,
+   "Upstream request failed: [context_length_exceeded] This model's maximum context length is 1048576 tokens. However, your input and output limit come to at least 1048614 tokens. Please reduce the input length or the output limit.": 1
+  }
+ },
+ "2026-11-24": {
+  "level": {
+   "INFO": 2172,
+   "WARN": 30,
+   "ERROR": 1
+  },
+  "message": {
+   "spawning process": 1411,
+   "Sent HTTP response": 410,
+   "event": 126,
+   "watcher subscribe": 122,
+   "watcher started": 64,
+   "watcher stopped": 24,
+   "worktree discovery failed": 17,
+   "failed to load OpenCode provider config": 13,
+   "location services booted": 7,
+   "location services evicted": 6,
+   "cli starting": 2,
+   "Failed to fetch models.dev": 1
+  }
+ },
+ "2026-11-25": {
+  "level": {
+   "INFO": 2146,
+   "WARN": 29,
+   "ERROR": 2
+  },
+  "message": {
+   "spawning process": 888,
+   "Sent HTTP response": 431,
+   "watcher subscribe": 344,
+   "watcher started": 200,
+   "event": 165,
+   "watcher stopped": 80,
+   "worktree discovery failed": 23,
+   "location services booted": 21,
+   "location services evicted": 9,
+   "cli starting": 8,
+   "failed to load OpenCode provider config": 6,
+   "Failed to fetch models.dev": 2
+  }
+ },
+ "2026-11-26": {
+  "level": {
+   "INFO": 2439,
+   "WARN": 24
+  },
+  "message": {
+   "spawning process": 1056,
+   "watcher subscribe": 416,
+   "Sent HTTP response": 403,
+   "watcher started": 244,
+   "event": 210,
+   "watcher stopped": 64,
+   "location services booted": 25,
+   "worktree discovery failed": 22,
+   "location services evicted": 11,
+   "cli starting": 10,
+   "Upstream request failed: [context_length_exceeded] This model's maximum context length is 1048576 tokens. However, your input and output limit come to at least 1048584 tokens. Please reduce the input length or the output limit.": 1,
+   "Upstream request failed: [context_length_exceeded] This model's maximum context length is 1048576 tokens. However, your input and output limit come to at least 1048943 tokens. Please reduce the input length or the output limit.": 1
+  }
+ },
+ "2026-11-27": {
+  "level": {
+   "INFO": 852,
+   "ERROR": 3,
+   "WARN": 16
+  },
+  "message": {
+   "spawning process": 387,
+   "watcher subscribe": 143,
+   "event": 111,
+   "watcher started": 68,
+   "watcher stopped": 67,
+   "Sent HTTP response": 60,
+   "worktree discovery failed": 12,
+   "location services booted": 8,
+   "location services evicted": 7,
+   "failed to load OpenCode provider config": 4,
+   "Failed to fetch models.dev": 3,
+   "credential updated": 1
+  }
+ },
+ "2026-11-28": {
+  "level": {
+   "INFO": 261
+  },
+  "message": {
+   "watcher subscribe": 66,
+   "watcher stopped": 63,
+   "watcher started": 42,
+   "event": 34,
+   "spawning process": 27,
+   "Sent HTTP response": 19,
+   "location services evicted": 6,
+   "location services booted": 4
+  }
+ },
+ "2026-11-29": {
+  "level": {
+   "INFO": 939,
+   "ERROR": 2,
+   "WARN": 25
+  },
+  "message": {
+   "spawning process": 424,
+   "watcher subscribe": 165,
+   "watcher started": 94,
+   "event": 91,
+   "Sent HTTP response": 75,
+   "watcher stopped": 73,
+   "worktree discovery failed": 14,
+   "failed to load OpenCode provider config": 10,
+   "location services booted": 9,
+   "location services evicted": 8,
+   "Failed to fetch models.dev": 2,
+   "Upstream request failed: [context_length_exceeded] This model's maximum context length is 1048576 tokens. However, your input and output limit come to at least 1052576 tokens. Please reduce the input length or the output limit.": 1
+  }
+ },
+ "2026-11-30": {
+  "level": {
+   "INFO": 710,
+   "WARN": 14,
+   "ERROR": 1
+  },
+  "message": {
+   "watcher subscribe": 198,
+   "spawning process": 179,
+   "watcher started": 126,
+   "event": 90,
+   "watcher stopped": 63,
+   "Sent HTTP response": 31,
+   "location services booted": 12,
+   "worktree discovery failed": 8,
+   "location services evicted": 7,
+   "failed to load OpenCode provider config": 6,
+   "cli starting": 4,
+   "Failed to drain Session": 1
+  }
+ },
+ "2026-12-01": {
+  "level": {
+   "INFO": 1169,
+   "WARN": 14,
+   "ERROR": 5
+  },
+  "message": {
+   "watcher subscribe": 347,
+   "event": 242,
+   "spawning process": 203,
+   "watcher started": 189,
+   "watcher stopped": 84,
+   "Sent HTTP response": 57,
+   "cli starting": 19,
+   "location services booted": 18,
+   "worktree discovery failed": 14,
+   "location services evicted": 10,
+   "Failed to drain Session": 5
+  }
+ },
+ "2026-12-02": {
+  "level": {
+   "INFO": 599,
+   "ERROR": 2
+  },
+  "message": {
+   "spawning process": 335,
+   "watcher subscribe": 117,
+   "event": 68,
+   "watcher started": 42,
+   "watcher stopped": 21,
+   "Sent HTTP response": 8,
+   "location services booted": 4,
+   "location services evicted": 3,
+   "Failed to drain Session": 2,
+   "cli starting": 1
+  }
+ }
+}

@@ -1,0 +1,9 @@
+{
+ "note": "LEGACY V1 tables - frozen, nothing written since 2026-10-14",
+ "frozenAt": "2026-10-14",
+ "partRows": 46813,
+ "partBytes": 141791064,
+ "messageRows": 11971,
+ "toolParts": 11806,
+ "historyCompactions": 0
+}

@@ -1,0 +1,20 @@
+{
+ "checkedAt": "2026-12-02 04:50 UTC",
+ "liveTable": "session_message",
+ "sessionsTable": "session_v2",
+ "liveNewest": "2026-12-02 04:50",
+ "appLogNewest": "2026-12-02T04:50:33.649Z",
+ "appLogAheadMinutes": 0.1,
+ "newestByTable": {
+  "session_message": "2026-12-02 04:50",
+  "part": "2026-10-14 14:02",
+  "message": "2026-10-14 14:02"
+ },
+ "migrations": {
+  "count": 54,
+  "newest": "2026-10-28 20:31"
+ },
+ "fingerprint": "a816cebf777e21c8",
+ "healthy": true,
+ "drift": []
+}

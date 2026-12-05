@@ -1,0 +1,885 @@
+{
+ "byType": {
+  "user": 2770,
+  "assistant": 36915,
+  "system": 103,
+  "compaction": 205,
+  "synthetic": 242,
+  "model-switched": 39,
+  "idle": 1941
+ },
+ "bytesByType": {
+  "user": 2009107,
+  "assistant": 265478964,
+  "system": 78028,
+  "compaction": 8806222,
+  "synthetic": 215938,
+  "model-switched": 6608,
+  "idle": 121158
+ },
+ "perSession": {
+  "ses_fefd348ceffe46tLB3na7ARLiA": {
+   "messages": 13,
+   "bytes": 600820,
+   "types": {
+    "user": 1,
+    "assistant": 11,
+    "system": 1
+   }
+  },
+  "ses_fef681d91ffeCMbSTOpAns2kMP": {
+   "messages": 8,
+   "bytes": 355693,
+   "types": {
+    "user": 1,
+    "assistant": 6,
+    "system": 1
+   }
+  },
+  "ses_fef254cbeffer4u2afmb2qo99X": {
+   "messages": 10,
+   "bytes": 764485,
+   "types": {
+    "user": 1,
+    "assistant": 8,
+    "system": 1
+   }
+  },
+  "ses_fef1ebcbbffejscVZfk7ol3sx1": {
+   "messages": 16,
+   "bytes": 131199,
+   "types": {
+    "user": 1,
+    "assistant": 14,
+    "system": 1
+   }
+  },
+  "ses_fef1e91d3ffeQUGUeew2L25TSJ": {
+   "messages": 16,
+   "bytes": 222654,
+   "types": {
+    "user": 1,
+    "assistant": 14,
+    "system": 1
+   }
+  },
+  "ses_fef1bf500ffeMuI72B01apiJdq": {
+   "messages": 14,
+   "bytes": 203174,
+   "types": {
+    "user": 1,
+    "assistant": 12,
+    "system": 1
+   }
+  },
+  "ses_fd602aefeffe2kqKcIScPI54vn": {
+   "messages": 5,
+   "bytes": 13382,
+   "types": {
+    "user": 1,
+    "assistant": 3,
+    "system": 1
+   }
+  },
+  "ses_fd60157a4ffeUhbDgEhoQtpYF8": {
+   "messages": 5,
+   "bytes": 17834,
+   "types": {
+    "user": 1,
+    "assistant": 3,
+    "system": 1
+   }
+  },
+  "ses_fd5ff2f2bffedsYhBBa0YGkOKJ": {
+   "messages": 5,
+   "bytes": 23915,
+   "types": {
+    "user": 1,
+    "assistant": 3,
+    "system": 1
+   }
+  },
+  "ses_fd5fcc341ffeQ7JZBnHu44Uckr": {
+   "messages": 5,
+   "bytes": 12022,
+   "types": {
+    "user": 1,
+    "assistant": 3,
+    "system": 1
+   }
+  },
+  "ses_fd54bce1dffeAY5klLpJFHjWXl": {
+   "messages": 6,
+   "bytes": 346820,
+   "types": {
+    "user": 1,
+    "assistant": 5
+   }
+  },
+  "ses_fc6d04c6fffeakqZOrLrZkhhSr": {
+   "messages": 16,
+   "bytes": 353662,
+   "types": {
+    "user": 1,
+    "assistant": 14,
+    "system": 1
+   }
+  },
+  "ses_fc68d3e59ffeUQ261q7m9nJ2dm": {
+   "messages": 7,
+   "bytes": 105016,
+   "types": {
+    "user": 1,
+    "assistant": 5,
+    "system": 1
+   }
+  },
+  "ses_fc0a19142ffewf4JxI368GUAan": {
+   "messages": 7,
+   "bytes": 407767,
+   "types": {
+    "user": 1,
+    "assistant": 5,
+    "system": 1
+   }
+  },
+  "ses_fc0234102ffe7nh3uRUK0CSSkd": {
+   "messages": 5,
+   "bytes": 57775,
+   "types": {
+    "user": 1,
+    "assistant": 3,
+    "system": 1
+   }
+  },
+  "ses_fa3141f1cffedDkMGbVjn49Nf1": {
+   "messages": 27,
+   "bytes": 840742,
+   "types": {
+    "user": 1,
+    "assistant": 24,
+    "compaction": 1,
+    "synthetic": 1
+   }
+  },
+  "ses_f9d949480ffenRS82PKWeiisez": {
+   "messages": 18,
+   "bytes": 174492,
+   "types": {
+    "user": 1,
+    "assistant": 16,
+    "system": 1
+   }
+  },
+  "ses_f8dd058a2ffehg0J07CvcJoKDR": {
+   "messages": 12,
+   "bytes": 226046,
+   "types": {
+    "user": 1,
+    "assistant": 10,
+    "system": 1
+   }
+  },
+  "ses_f85e35158ffeQ6Utrn5f4qhGXl": {
+   "messages": 12,
+   "bytes": 92894,
+   "types": {
+    "user": 4,
+    "assistant": 7,
+    "system": 1
+   }
+  },
+  "ses_f85e33cc8ffelK92BRHNT0BsYB": {
+   "messages": 10,
+   "bytes": 58543,
+   "types": {
+    "user": 4,
+    "assistant": 5,
+    "system": 1
+   }
+  },
+  "ses_f85e2f234ffeDii1WXQmfiAT30": {
+   "messages": 12,
+   "bytes": 91200,
+   "types": {
+    "user": 4,
+    "assistant": 7,
+    "system": 1
+   }
+  },
+  "ses_f76f02694ffekMCnbxNKvaUgnC": {
+   "messages": 18,
+   "bytes": 231055,
+   "types": {
+    "user": 1,
+    "assistant": 16,
+    "system": 1
+   }
+  },
+  "ses_f4b04384fffeK3VBcqmuzgBQNH": {
+   "messages": 9,
+   "bytes": 1185683,
+   "types": {
+    "user": 1,
+    "assistant": 7,
+    "system": 1
+   }
+  },
+  "ses_f4b02dda2ffeN2xiyOrboLb5J6": {
+   "messages": 9,
+   "bytes": 467367,
+   "types": {
+    "user": 1,
+    "assistant": 7,
+    "system": 1
+   }
+  },
+  "ses_f4ab39c4affeJkEsmM7NBtxuOw": {
+   "messages": 8,
+   "bytes": 488944,
+   "types": {
+    "user": 1,
+    "assistant": 6,
+    "system": 1
+   }
+  },
+  "ses_ef36f17ceffeTYWgMhtPndGbFj": {
+   "messages": 1489,
+   "bytes": 9827850,
+   "types": {
+    "user": 73,
+    "assistant": 1340,
+    "compaction": 5,
+    "synthetic": 7,
+    "system": 12,
+    "idle": 51,
+    "model-switched": 1
+   }
+  },
+  "ses_003b39e05ffeNtA04zkTy2Ai9g": {
+   "messages": 17841,
+   "bytes": 169108234,
+   "types": {
+    "user": 1196,
+    "assistant": 15897,
+    "compaction": 142,
+    "synthetic": 136,
+    "model-switched": 19,
+    "idle": 430,
+    "system": 21
+   }
+  },
+  "ses_ec0058c56ffeQFKqS81OB1ORBt": {
+   "messages": 18,
+   "bytes": 247211,
+   "types": {
+    "user": 1,
+    "assistant": 16,
+    "idle": 1
+   }
+  },
+  "ses_ec0058c5dfferlHLv2KzumWcfF": {
+   "messages": 21,
+   "bytes": 256635,
+   "types": {
+    "user": 1,
+    "assistant": 19,
+    "idle": 1
+   }
+  },
+  "ses_ec0058c58ffeTrb8KsTkblE0mH": {
+   "messages": 27,
+   "bytes": 333965,
+   "types": {
+    "user": 1,
+    "assistant": 25,
+    "idle": 1
+   }
+  },
+  "ses_ebffa5922ffexBal5DgrKRh7b9": {
+   "messages": 20,
+   "bytes": 253613,
+   "types": {
+    "user": 2,
+    "assistant": 16,
+    "idle": 2
+   }
+  },
+  "ses_ebffa591fffeCb86sfmj7CCIhB": {
+   "messages": 32,
+   "bytes": 384416,
+   "types": {
+    "user": 2,
+    "assistant": 28,
+    "idle": 2
+   }
+  },
+  "ses_ebffa591dffecJfID1HhVKcfr9": {
+   "messages": 32,
+   "bytes": 553906,
+   "types": {
+    "user": 2,
+    "assistant": 28,
+    "idle": 2
+   }
+  },
+  "ses_ebffa5911ffebXuGGXx5K0mruN": {
+   "messages": 26,
+   "bytes": 253257,
+   "types": {
+    "user": 2,
+    "assistant": 22,
+    "idle": 2
+   }
+  },
+  "ses_ebfe67a24ffeEUtjh8U56lvUid": {
+   "messages": 32,
+   "bytes": 355059,
+   "types": {
+    "user": 1,
+    "assistant": 30,
+    "idle": 1
+   }
+  },
+  "ses_eae506327ffe2aG3Snk0Y7KMoq": {
+   "messages": 20,
+   "bytes": 227745,
+   "types": {
+    "user": 1,
+    "assistant": 18,
+    "idle": 1
+   }
+  },
+  "ses_eaa02bd28ffeoi7Puz9prMAPTY": {
+   "messages": 30,
+   "bytes": 716835,
+   "types": {
+    "user": 1,
+    "assistant": 27,
+    "compaction": 1,
+    "idle": 1
+   }
+  },
+  "ses_e6a704642ffegKxGGZLxBlhjyT": {
+   "messages": 15,
+   "bytes": 86238,
+   "types": {
+    "user": 1,
+    "assistant": 13,
+    "idle": 1
+   }
+  },
+  "ses_e6a704640ffeLO9m6SjBSjdV6i": {
+   "messages": 4,
+   "bytes": 25727,
+   "types": {
+    "user": 1,
+    "assistant": 2,
+    "idle": 1
+   }
+  },
+  "ses_e6a70463efferjt89AIGm0A5hP": {
+   "messages": 44,
+   "bytes": 240542,
+   "types": {
+    "user": 1,
+    "assistant": 42,
+    "idle": 1
+   }
+  },
+  "ses_e6882fae1ffebSlC0qUbosTP6O": {
+   "messages": 3,
+   "bytes": 21869,
+   "types": {
+    "user": 1,
+    "assistant": 1,
+    "idle": 1
+   }
+  },
+  "ses_e687fccf1ffe3MNi2biz9pw9zM": {
+   "messages": 3,
+   "bytes": 14476,
+   "types": {
+    "user": 1,
+    "assistant": 1,
+    "idle": 1
+   }
+  },
+  "ses_e687fccf0ffe10NAJfUhSK7pSc": {
+   "messages": 3,
+   "bytes": 15670,
+   "types": {
+    "user": 1,
+    "assistant": 1,
+    "idle": 1
+   }
+  },
+  "ses_e687fccefffeZ71IbOtrqk50pu": {
+   "messages": 3,
+   "bytes": 18423,
+   "types": {
+    "user": 1,
+    "assistant": 1,
+    "idle": 1
+   }
+  },
+  "ses_e68754b62ffepac4dHYwFuNAMC": {
+   "messages": 33,
+   "bytes": 258153,
+   "types": {
+    "user": 1,
+    "assistant": 31,
+    "idle": 1
+   }
+  },
+  "ses_e68754b61ffecNHbaomHjxrohU": {
+   "messages": 52,
+   "bytes": 257607,
+   "types": {
+    "user": 1,
+    "assistant": 50,
+    "idle": 1
+   }
+  },
+  "ses_e68754b5fffeoxMLGPLVthddaf": {
+   "messages": 61,
+   "bytes": 293382,
+   "types": {
+    "user": 1,
+    "assistant": 59,
+    "idle": 1
+   }
+  },
+  "ses_e68633070ffewl8XykoqubCjZT": {
+   "messages": 3,
+   "bytes": 19493,
+   "types": {
+    "user": 1,
+    "assistant": 1,
+    "idle": 1
+   }
+  },
+  "ses_e6863306dffe0H7V6DY4YCPPs3": {
+   "messages": 3,
+   "bytes": 17404,
+   "types": {
+    "user": 1,
+    "assistant": 1,
+    "idle": 1
+   }
+  },
+  "ses_e684e71b4ffeL56VLGhEN8Geyb": {
+   "messages": 33,
+   "bytes": 214531,
+   "types": {
+    "user": 1,
+    "assistant": 31,
+    "idle": 1
+   }
+  },
+  "ses_e684e71b2ffeiPSyYUdP9es21v": {
+   "messages": 25,
+   "bytes": 186759,
+   "types": {
+    "user": 1,
+    "assistant": 23,
+    "idle": 1
+   }
+  },
+  "ses_e684e71b4ffdhReUvVHWHpb8Vb": {
+   "messages": 33,
+   "bytes": 256223,
+   "types": {
+    "user": 1,
+    "assistant": 31,
+    "idle": 1
+   }
+  },
+  "ses_e683f7a88ffeSg1FzjpOkdt91u": {
+   "messages": 28,
+   "bytes": 264401,
+   "types": {
+    "user": 1,
+    "assistant": 26,
+    "idle": 1
+   }
+  },
+  "ses_e683f7a86ffeJ4AbSpo8WVraNx": {
+   "messages": 39,
+   "bytes": 369435,
+   "types": {
+    "user": 1,
+    "assistant": 37,
+    "idle": 1
+   }
+  },
+  "ses_e683f7a84ffe3lVlmj7rdHgB3B": {
+   "messages": 76,
+   "bytes": 445715,
+   "types": {
+    "user": 1,
+    "assistant": 74,
+    "idle": 1
+   }
+  },
+  "ses_e68366feaffemDNP8EyQV8xWM5": {
+   "messages": 3,
+   "bytes": 4862,
+   "types": {
+    "user": 1,
+    "assistant": 1,
+    "idle": 1
+   }
+  },
+  "ses_e683643e9ffesmNWJMQqWnzF6k": {
+   "messages": 11,
+   "bytes": 125727,
+   "types": {
+    "user": 1,
+    "assistant": 9,
+    "idle": 1
+   }
+  },
+  "ses_e68354bdeffetc4uFUn3xDs2V5": {
+   "messages": 4,
+   "bytes": 28704,
+   "types": {
+    "user": 1,
+    "assistant": 2,
+    "idle": 1
+   }
+  },
+  "ses_e5dadd7daffekdRaKsSQnKmhaa": {
+   "messages": 908,
+   "bytes": 2890346,
+   "types": {
+    "user": 96,
+    "assistant": 713,
+    "idle": 96,
+    "system": 3
+   }
+  },
+  "ses_e53555acdffdEA1MufLjrw8am3": {
+   "messages": 20047,
+   "bytes": 71275405,
+   "types": {
+    "user": 1304,
+    "assistant": 17241,
+    "idle": 1298,
+    "system": 44,
+    "synthetic": 92,
+    "model-switched": 19,
+    "compaction": 49
+   }
+  },
+  "ses_df03d5c31ffegcVSTGuykSVUP1": {
+   "messages": 44,
+   "bytes": 320031,
+   "types": {
+    "user": 1,
+    "assistant": 42,
+    "idle": 1
+   }
+  },
+  "ses_df03d3752ffei1excWbcMDXGuG": {
+   "messages": 34,
+   "bytes": 173312,
+   "types": {
+    "user": 1,
+    "assistant": 32,
+    "idle": 1
+   }
+  },
+  "ses_df03d127cffeMd5vyS6zTiEPLB": {
+   "messages": 24,
+   "bytes": 298148,
+   "types": {
+    "user": 1,
+    "assistant": 22,
+    "idle": 1
+   }
+  },
+  "ses_df03ceb8cffeYMCaGkwNseAVDi": {
+   "messages": 34,
+   "bytes": 464651,
+   "types": {
+    "user": 1,
+    "assistant": 32,
+    "idle": 1
+   }
+  },
+  "ses_df023757cffeJTyW2yryMFyzwt": {
+   "messages": 25,
+   "bytes": 342877,
+   "types": {
+    "user": 1,
+    "assistant": 23,
+    "idle": 1
+   }
+  },
+  "ses_df021e473ffeXuQZH3EMFKm37G": {
+   "messages": 33,
+   "bytes": 435247,
+   "types": {
+    "user": 1,
+    "assistant": 31,
+    "idle": 1
+   }
+  },
+  "ses_df021e472ffemBPmaPz6jFjHNr": {
+   "messages": 118,
+   "bytes": 757539,
+   "types": {
+    "user": 1,
+    "assistant": 115,
+    "compaction": 1,
+    "idle": 1
+   }
+  },
+  "ses_df021e474ffeOFsByW1ixTfl0t": {
+   "messages": 61,
+   "bytes": 591932,
+   "types": {
+    "user": 1,
+    "assistant": 58,
+    "compaction": 1,
+    "idle": 1
+   }
+  },
+  "ses_df01f752affe7wpxHXtmWSo68P": {
+   "messages": 114,
+   "bytes": 1522806,
+   "types": {
+    "user": 1,
+    "assistant": 110,
+    "compaction": 2,
+    "idle": 1
+   }
+  },
+  "ses_defad9c14ffe4uqqyB9u7RVxL0": {
+   "messages": 48,
+   "bytes": 260132,
+   "types": {
+    "user": 1,
+    "assistant": 46,
+    "idle": 1
+   }
+  },
+  "ses_defad9c10ffecB64NA37Lv4KVC": {
+   "messages": 31,
+   "bytes": 209603,
+   "types": {
+    "user": 1,
+    "assistant": 29,
+    "idle": 1
+   }
+  },
+  "ses_defad9c12ffeSlpOKobe86UZXh": {
+   "messages": 52,
+   "bytes": 238370,
+   "types": {
+    "user": 1,
+    "assistant": 50,
+    "idle": 1
+   }
+  },
+  "ses_defad9c16ffe6zZBFwBvn3eyLx": {
+   "messages": 66,
+   "bytes": 298807,
+   "types": {
+    "user": 1,
+    "assistant": 64,
+    "idle": 1
+   }
+  },
+  "ses_defad6296ffea8T7KfFab5AGGM": {
+   "messages": 47,
+   "bytes": 271125,
+   "types": {
+    "user": 1,
+    "assistant": 45,
+    "idle": 1
+   }
+  },
+  "ses_defad6298ffeYde5wTJhAqaw2r": {
+   "messages": 48,
+   "bytes": 347603,
+   "types": {
+    "user": 1,
+    "assistant": 46,
+    "idle": 1
+   }
+  },
+  "ses_deb7ca998ffeEpk4K6a5KFtE0J": {
+   "messages": 26,
+   "bytes": 593744,
+   "types": {
+    "user": 1,
+    "assistant": 21,
+    "synthetic": 2,
+    "compaction": 1,
+    "idle": 1
+   }
+  },
+  "ses_deb7ca997ffezfNmBFYtSGBuKQ": {
+   "messages": 19,
+   "bytes": 999546,
+   "types": {
+    "user": 1,
+    "assistant": 14,
+    "synthetic": 2,
+    "compaction": 1,
+    "idle": 1
+   }
+  },
+  "ses_deb5faeffffebUMhgemFFyeQH1": {
+   "messages": 21,
+   "bytes": 982724,
+   "types": {
+    "user": 1,
+    "assistant": 17,
+    "synthetic": 2,
+    "compaction": 1
+   }
+  },
+  "ses_dccc3545fffeppCafv3wB5C9DC": {
+   "messages": 3,
+   "bytes": 1509,
+   "types": {
+    "user": 1,
+    "assistant": 1,
+    "idle": 1
+   }
+  },
+  "ses_dccc23d72ffeVUNiMDiQtbI8Fs": {
+   "messages": 2,
+   "bytes": 224,
+   "types": {
+    "user": 1,
+    "idle": 1
+   }
+  },
+  "ses_dccc1c099ffeItdUQlWNA1Buth": {
+   "messages": 3,
+   "bytes": 1072,
+   "types": {
+    "user": 1,
+    "assistant": 1,
+    "idle": 1
+   }
+  },
+  "ses_dccc1286effergKPtsBFZ1oA5Y": {
+   "messages": 3,
+   "bytes": 1067,
+   "types": {
+    "user": 1,
+    "assistant": 1,
+    "idle": 1
+   }
+  },
+  "ses_dccc0d530ffeF5eOk2hU1Z0NmS": {
+   "messages": 3,
+   "bytes": 488,
+   "types": {
+    "user": 1,
+    "assistant": 1,
+    "idle": 1
+   }
+  },
+  "ses_dccc0d09bffec6HIf6W33c2fdv": {
+   "messages": 3,
+   "bytes": 667,
+   "types": {
+    "user": 1,
+    "assistant": 1,
+    "idle": 1
+   }
+  },
+  "ses_dccc05bf4ffek2n3naxC3dVj3I": {
+   "messages": 3,
+   "bytes": 494,
+   "types": {
+    "user": 1,
+    "assistant": 1,
+    "idle": 1
+   }
+  },
+  "ses_dcbe31ed6ffemVkmesvsUM4Gd0": {
+   "messages": 2,
+   "bytes": 227,
+   "types": {
+    "user": 1,
+    "idle": 1
+   }
+  },
+  "ses_dcb61a1b7ffe8HP3qTH53c8aCK": {
+   "messages": 3,
+   "bytes": 27908,
+   "types": {
+    "user": 1,
+    "assistant": 1,
+    "idle": 1
+   }
+  },
+  "ses_dcb4da911ffei3VZ4DWZOg6i0Z": {
+   "messages": 3,
+   "bytes": 39848,
+   "types": {
+    "user": 1,
+    "assistant": 1,
+    "idle": 1
+   }
+  },
+  "ses_dcb48958effetVewt9wDmQfzW0": {
+   "messages": 7,
+   "bytes": 64817,
+   "types": {
+    "user": 1,
+    "assistant": 5,
+    "idle": 1
+   }
+  },
+  "ses_dcb476ce2ffeSnkbWrQt5rxYml": {
+   "messages": 21,
+   "bytes": 59647,
+   "types": {
+    "user": 1,
+    "assistant": 19,
+    "idle": 1
+   }
+  },
+  "ses_dcb3f618affeynRXkHIU0v0b6Y": {
+   "messages": 8,
+   "bytes": 33932,
+   "types": {
+    "user": 1,
+    "assistant": 6,
+    "idle": 1
+   }
+  },
+  "ses_dcb3f618effeVPCs8C5aUu0DJe": {
+   "messages": 11,
+   "bytes": 52926,
+   "types": {
+    "user": 1,
+    "assistant": 9,
+    "idle": 1
+   }
+  }
+ },
+ "contentTypes": {
+  "reasoning": 28746,
+  "text": 9404,
+  "tool": 37983
+ },
+ "tools": {
+  "?": 37983
+ },
+ "totalMessages": 42215,
+ "totalBytes": 276716025,
+ "tokensInput": 204027059,
+ "tokensOutput": 15131220,
+ "tokensReasoning": 5956341,
+ "tokensCacheRead": 9508773477,
+ "cost": 16.3908
+}

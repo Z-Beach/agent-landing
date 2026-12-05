@@ -1,0 +1,83 @@
+{
+ "byType": {
+  "tool": {
+   "count": 11806,
+   "bytes": 119517227
+  },
+  "step-start": {
+   "count": 10957,
+   "bytes": 230097
+  },
+  "step-finish": {
+   "count": 10927,
+   "bytes": 1651155
+  },
+  "reasoning": {
+   "count": 7027,
+   "bytes": 15187439
+  },
+  "text": {
+   "count": 5985,
+   "bytes": 5130226
+  },
+  "compaction": {
+   "count": 110,
+   "bytes": 10790
+  },
+  "file": {
+   "count": 1,
+   "bytes": 64130
+  }
+ },
+ "bySession": {
+  "ses_003b39e05ffeNtA04zkTy2Ai9g": 43710,
+  "ses_ef36f17ceffeTYWgMhtPndGbFj": 1588,
+  "ses_fa3141f1cffedDkMGbVjn49Nf1": 213,
+  "ses_f76f02694ffekMCnbxNKvaUgnC": 132,
+  "ses_fc6d04c6fffeakqZOrLrZkhhSr": 95,
+  "ses_f8dd058a2ffehg0J07CvcJoKDR": 85,
+  "ses_fefd348ceffe46tLB3na7ARLiA": 82,
+  "ses_f9d949480ffenRS82PKWeiisez": 81,
+  "ses_fef254cbeffer4u2afmb2qo99X": 78,
+  "ses_fef1e91d3ffeQUGUeew2L25TSJ": 73,
+  "ses_f4b04384fffeK3VBcqmuzgBQNH": 70,
+  "ses_fef1bf500ffeMuI72B01apiJdq": 69,
+  "ses_fef1ebcbbffejscVZfk7ol3sx1": 67,
+  "ses_fef681d91ffeCMbSTOpAns2kMP": 67,
+  "ses_f4b02dda2ffeN2xiyOrboLb5J6": 63,
+  "ses_f4ab39c4affeJkEsmM7NBtxuOw": 53,
+  "ses_fc0a19142ffewf4JxI368GUAan": 43,
+  "ses_f85e2f234ffeDii1WXQmfiAT30": 38,
+  "ses_fc68d3e59ffeUQ261q7m9nJ2dm": 38,
+  "ses_f85e35158ffeQ6Utrn5f4qhGXl": 37,
+  "ses_fd54bce1dffeAY5klLpJFHjWXl": 32,
+  "ses_f85e33cc8ffelK92BRHNT0BsYB": 28,
+  "ses_fc0234102ffe7nh3uRUK0CSSkd": 21,
+  "ses_fd5fcc341ffeQ7JZBnHu44Uckr": 13,
+  "ses_fd5ff2f2bffedsYhBBa0YGkOKJ": 13,
+  "ses_fd60157a4ffeUhbDgEhoQtpYF8": 13,
+  "ses_fd602aefeffe2kqKcIScPI54vn": 11
+ },
+ "byTool": {
+  "bash": 5787,
+  "read": 1893,
+  "edit": 1856,
+  "write": 744,
+  "grep": 492,
+  "todowrite": 255,
+  "glob": 252,
+  "webfetch": 189,
+  "websearch": 137,
+  "question": 88,
+  "apply_patch": 61,
+  "task": 34,
+  "invalid": 18
+ },
+ "totalParts": 46813,
+ "byRole": {
+  "assistant": 10951,
+  "user": 1020
+ },
+ "totalMessages": 11971,
+ "compactionParts": 110
+}

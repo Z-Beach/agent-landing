@@ -1,0 +1,191 @@
+[
+ {
+  "slug": "happy-sailor",
+  "title": "Remove Copilot and Edge bloatware",
+  "agent": "build",
+  "created": "2026-08-13 11:04",
+  "prompt": "just got this laptop, and it is full of fresh install grade bloatware. copilot, edge, etc. think you could take a look for all the triditional issue programs and \"features\", and find a way to remove them."
+ },
+ {
+  "slug": "neon-engine",
+  "title": "Explore signal mapper codebase (@explore subagent)",
+  "agent": "explore",
+  "created": "2026-08-17 07:42",
+  "prompt": "Explore the signal mapper project at C:\\Users\\zutai\\Downloads\\signal mapper\\SignalMapper\\SignalMapper. I need to understand:\n\n1. Read BUG_FIX_SUMMARY.md, BUG_REPORT.md, and TRIANGULATION_FIX.md to understand known issues\n2. Read signal_mapper_plan.md to understand the project goals\n3. Explore the source code structure:\n   - app/src/ (Android app)\n   - desktop/src/ (Desktop app)\n   - server/src/ (Server)\n4. Find the main map rendering code - where dots/markers are placed on the map based on signal strength\n5. Find where signal strength is processed and mapped to visual elements\n6. Find any color/opacity/transparency handling code for map markers\n\nReturn a comprehensive summary of:\n- The project structure and what each component does\n- All known bugs from the bug reports\n- The key files that handle map rendering and signal visualization\n- Where signal strength values are processed\n- Any existing color/opacity logic for markers\n- The exact file paths and line numbers of relevant code"
+ },
+ {
+  "slug": "proud-engine",
+  "title": "Explore Android app structure (@explore subagent)",
+  "agent": "explore",
+  "created": "2026-08-17 09:39",
+  "prompt": "Thoroughly explore the Android app structure under C:\\Users\\zutai\\Downloads\\signal mapper\\SignalMapper\\SignalMapper\\app\\. I need:\n\n1. Full directory listing of app/src/main/java/com/signalmapper/ and all subdirectories\n2. Full directory listing of app/src/main/res/layout/ \n3. Read the AndroidManifest.xml\n4. Read build.gradle (app-level)\n5. Read ServerSync.kt fully\n6. Read any other .kt files in the service/ directory\n7. Check if there's a duplicate or old version of files (look for similar filenames, backup files, etc.)\n8. Read the root build.gradle and settings.gradle\n\nReturn ALL file contents and directory listings so I can understand the full structure."
+ },
+ {
+  "slug": "eager-moon",
+  "title": "Explore Signal Mapper codebase (@explore subagent)",
+  "agent": "explore",
+  "created": "2026-08-17 10:52",
+  "prompt": "Explore the Signal Mapper project thoroughly. I need a comprehensive review of the entire codebase to identify what features exist, what's missing, and what could be improved.\n\nLook at ALL files in:\n- C:\\Users\\zutai\\Downloads\\signal mapper\\SignalMapper\\SignalMapper\\app\\src\\main\\java\\com\\signalmapper\\ (all subdirectories)\n- C:\\Users\\zutai\\Downloads\\signal mapper\\SignalMapper\\SignalMapper\\app\\src\\main\\res\\ (layouts, values, drawables)\n- C:\\Users\\zutai\\Downloads\\signal mapper\\SignalMapper\\SignalMapper\\app\\src\\main\\AndroidManifest.xml\n- C:\\Users\\zutai\\Downloads\\signal mapper\\SignalMapper\\SignalMapper\\server\\ (server.js, triangulation.js, public/)\n- C:\\Users\\zutai\\Downloads\\signal mapper\\SignalMapper\\SignalMapper\\app\\build.gradle.kts\n\nFor each file, note:\n1. What it does currently\n2. What features are implemented\n3. What's missing or incomplete (stub functions, TODO comments, commented-out code, TODOs)\n4. Edge cases not handled\n5. UI/UX gaps\n\nAlso check for:\n- Any TODO/FIXME/HACK/XXX comments\n- Functions that are declared but never called\n- Missing error handling\n- Missing permissions in manifest\n- Layout files vs actual view usage\n- Any hardcoded values that should be configurable\n\nReturn a detailed report organized by category (Features, Bug Fixes, Missing Functionality, UI/UX, Architecture, Security)."
+ },
+ {
+  "slug": "curious-wolf",
+  "title": "Server security + validation + export (@general subagent)",
+  "agent": "general",
+  "created": "2026-08-17 10:59",
+  "prompt": "You need to edit the Signal Mapper server at `C:\\Users\\zutai\\Downloads\\signal mapper\\SignalMapper\\SignalMapper\\server\\server.js` (1117 lines). Make these changes:\n\n## 1. Add input validation for WebSocket messages\nAfter `const msg = JSON.parse(data);` (around line 181), add validation for lat/lng values in 'gps' and 'signal' message types. Add a helper function near the top of the file (after the requires, around line 20):\n\n```javascript\n// Input validation helpers\nconst VALID_LAT_RANGE = [-90, 90];\nconst VALID_LNG_RANGE = [-180, 180];\nfunction isValidCoord(lat, lng) {\n  return typeof lat === 'number' && typeof lng === 'number'\n    && lat >= VALID_LAT_RANGE[0] && lat <= VALID_LAT_RANGE[1]\n    && lng >= VALID_LNG_RANGE[0] && lng <= VALID_LNG_RANGE[1]\n    && !isNaN(lat) && !isNaN(lng);\n}\nfunction isValidBssid(bssid) {\n  return typeof bssid === 'string' && /^([0-9A-Fa-f]{2}:){5}[0-9A-Fa-f]{2}$/.test(bssid);\n}\nfunction sanitizeString(str, maxLen = 100) {\n  if (typeof str !== 'string') return '';\n  return str.substring(0, maxLen).replace(/[<>&\"']/g, '');\n}\n```\n\nThen in the 'gps' case (around line 245), validate coords:\n```javascript\ncase 'gps':\n  if (!isValidCoord(msg.lat, msg.lng)) break;\n  msg.lat = Number(msg.lat);\n  msg.lng = Number(msg.lng);\n  client.lat = msg.lat;\n  // ... rest stays same\n```\n\nIn the 'signal' case (around line 259), validate coords and sanitize strings:\n```jav"
+ },
+ {
+  "slug": "crisp-wizard",
+  "title": "Fix pc.html and index.html (@general subagent)",
+  "agent": "general",
+  "created": "2026-08-17 11:00",
+  "prompt": "You need to edit two web frontend files for the Signal Mapper project.\n\n## File 1: `C:\\Users\\zutai\\Downloads\\signal mapper\\SignalMapper\\SignalMapper\\server\\public\\pc.html` (963 lines)\n\n### Change 1: Remove hardcoded LOCAL_NETWORKS and LOCAL_POS\nAround line 255, there's a huge hardcoded `LOCAL_NETWORKS` array and `LOCAL_POS`. Replace them with empty arrays and null:\n\nFind the line starting with `// Live scan from this host (netsh wlan show networks mode=bssid, 28 BSSIDs)` (line 254) and replace everything from there through `const LOCAL_POS = { lat: 34.2363, lng: -118.4798 };` (line 257) with:\n\n```javascript\n// Local PC scan data — populated by netsh scan or Electron API\nlet LOCAL_NETWORKS = [];\nlet LOCAL_CELLS = [];\nlet LOCAL_BT = [];\nlet LOCAL_POS = null;\n```\n\n### Change 2: Replace the `addLocalSignals` function (around line 627-640)\nFind the function `addLocalSignals` and replace it with a function that triggers a real PC WiFi scan:\n\n```javascript\nfunction addLocalSignals(lat, lng) {\n  if (LOCAL_NETWORKS.length === 0 && !eapi) {\n    // No local data available — trigger a netsh scan\n    fetch('/api/pc-scans').then(() => {\n      // Server will push data via WebSocket\n    }).catch(() => {});\n    document.getElementById('info').textContent = 'Requesting PC WiFi scan...';\n    return;\n  }\n  LOCAL_NETWORKS.forEach(n => {\n    addSignalToMap({ type:'wifi', ssid:n.ssid, rssi:n.signal, "
+ },
+ {
+  "slug": "gentle-planet",
+  "title": "Android UI + architecture overhaul (@general subagent)",
+  "agent": "general",
+  "created": "2026-08-17 11:02",
+  "prompt": "You need to make multiple improvements to the Signal Mapper Android app. The project is at `C:\\Users\\zutai\\Downloads\\signal mapper\\SignalMapper\\SignalMapper`.\n\nRead each file before editing. Here are ALL the changes needed:\n\n## 1. Add configurable scan interval to ScannerService\nFile: `app\\src\\main\\java\\com\\signalmapper\\service\\ScannerService.kt`\n\nThe companion object already has `var scanIntervalMs = 5000L`. The `performScan()` method already uses `delay(scanIntervalMs)`. No change needed here — just verify it compiles.\n\n## 2. Update MainActivity — Add collapsible panel, visual toggle states, scan indicator, signal filter, and search\n\nFile: `app\\src\\main\\java\\com\\signalmapper\\MainActivity.kt`\n\nRead the current file first (it's about 621 lines). Make these changes:\n\n### a. Add a scan counter and scanning indicator\nAdd a field: `private var scanCount = 0`\nIn the `startMapUpdates()` coroutine, after `updateHeatmap()`, increment `scanCount` and update a status text.\n\n### b. Add visual toggle state — change button colors when toggled off\nIn the button click handlers for `btnToggleWifi`, `btnToggleBt`, `btnToggleCell`, `btnToggleHeatmap`, change the button's backgroundTint based on the toggle state:\n```kotlin\nbinding.btnToggleWifi.setOnClickListener { \n    showWifi = !showWifi\n    binding.btnToggleWifi.alpha = if (showWifi) 1.0f else 0.4f\n    scope.launch { updateHeatmap() } \n}\nbind"
+ },
+ {
+  "slug": "playful-mountain",
+  "title": "Build subghz RF components DB (@general subagent)",
+  "agent": "general",
+  "created": "2026-08-22 08:01",
+  "prompt": "Write the following JSON file to disk. The file should be a component database for Sub-GHz RF transceivers. Write it to: C:\\Users\\zutai\\Documents\\Default Project\\circuit-kb\\components\\rf\\subghz\\subghz-transceivers.json\n\nContent:\n{\n  \"version\": \"1.0.0\",\n  \"category\": \"rf\",\n  \"subcategory\": \"subghz\",\n  \"description\": \"Sub-GHz RF transceivers (300MHz-1GHz)\",\n  \"components\": [\n    {\n      \"id\": \"cc1101\",\n      \"partNumber\": \"CC1101\",\n      \"manufacturer\": \"Texas Instruments\",\n      \"description\": \"Sub-GHz RF transceiver - the Flipper Zero radio chip\",\n      \"specs\": {\n        \"frequency\": \"300-928MHz\",\n        \"modulation\": \"FSK, GFSK, ASK/OOK, MSK\",\n        \"data_rate\": \"0.6-600kbps\",\n        \"tx_power\": \"-30 to +12dBm\",\n        \"sensitivity\": \"-116dBm\",\n        \"interface\": \"SPI\",\n        \"voltage\": \"1.8-3.6V\",\n        \"current_tx\": \"34mA @ 16dBm\",\n        \"current_rx\": \"15.6mA\",\n        \"current_sleep\": \"200nA\",\n        \"package\": \"QFN-20 4x4mm\",\n        \"price_usd\": 1.80\n      },\n      \"protocols_decodable\": [\"Nice FLO\", \"CAME\", \"Keeloq\", \"Princeton\", \"Star Line\", \"Holtek\"],\n      \"use_cases\": [\"Key fob cloning\", \"Garage door remotes\", \"IoT sensors\"],\n      \"notes\": \"The chip inside the Flipper Zero. ASK/OOK mode most common for key fobs.\"\n    },\n    {\n      \"id\": \"si4463\",\n      \"partNumber\": \"SI4463-B1B-FM\",\n      \"manufacturer\": \"Silicon Labs\",\n      \"description\": \"High-per"
+ },
+ {
+  "slug": "sunny-comet",
+  "title": "Build NFC/RFID components DB (@general subagent)",
+  "agent": "general",
+  "created": "2026-08-22 08:02",
+  "prompt": "Write TWO files to disk:\n\nFILE 1: C:\\Users\\zutai\\Documents\\Default Project\\circuit-kb\\components\\rf\\nfc\\nfc-modules.json\nContent:\n{\n  \"version\": \"1.0.0\",\n  \"category\": \"rf\",\n  \"subcategory\": \"nfc\",\n  \"description\": \"NFC reader/writer ICs and modules\",\n  \"components\": [\n    {\n      \"id\": \"pn532\",\n      \"partNumber\": \"PN532\",\n      \"manufacturer\": \"NXP Semiconductors\",\n      \"description\": \"NFC/RFID reader/writer IC - most popular NFC chip\",\n      \"specs\": {\n        \"protocols\": \"ISO 14443A/B, ISO 15693, ISO 18092 (NFC-DEP)\",\n        \"frequency\": \"13.56MHz\",\n        \"read_range\": \"Up to 5cm\",\n        \"interface\": \"SPI, I2C, UART\",\n        \"voltage\": \"2.7-5.5V\",\n        \"current_active\": \"100mA\",\n        \"current_sleep\": \"1uA\",\n        \"price_usd\": 3.00\n      },\n      \"readable_tags\": [\"Mifare Classic 1K/4K\", \"Mifare Ultralight\", \"NTAG21x\", \"Mifare DESFire\", \"FeliCa\", \"ISO 15693\"],\n      \"use_cases\": [\"NFC access control\", \"Payment terminals\", \"Tag readers\"],\n      \"notes\": \"Most versatile NFC reader. Used in many breakout boards.\"\n    },\n    {\n      \"id\": \"pn7150\",\n      \"partNumber\": \"PN7150\",\n      \"manufacturer\": \"NXP Semiconductors\",\n      \"description\": \"NFC controller - NCI compliant, better than PN532\",\n      \"specs\": {\n        \"protocols\": \"ISO 14443A/B, ISO 15693, ISO 18092, ISO 21481\",\n        \"frequency\": \"13.56MHz\",\n        \"read_range\": \"Up to 5cm\",\n        \"interfac"
+ },
+ {
+  "slug": "calm-cactus",
+  "title": "Build sensors components DB (@general subagent)",
+  "agent": "general",
+  "created": "2026-08-22 08:04",
+  "prompt": "Write THREE files to disk:\n\nFILE 1: C:\\Users\\zutai\\Documents\\Default Project\\circuit-kb\\components\\sensors\\environmental\\environmental-sensors.json\n{\n  \"version\": \"1.0.0\",\n  \"category\": \"sensor\",\n  \"subcategory\": \"environmental\",\n  \"components\": [\n    {\n      \"id\": \"bme280\",\n      \"partNumber\": \"BME280\",\n      \"manufacturer\": \"Bosch\",\n      \"description\": \"Temperature + Humidity + Pressure sensor\",\n      \"specs\": {\n        \"temp_range\": \"-40 to +85C\",\n        \"temp_accuracy\": \"+/-0.5C\",\n        \"humidity_range\": \"0-100% RH\",\n        \"humidity_accuracy\": \"+/-3%\",\n        \"pressure_range\": \"300-1100hPa\",\n        \"pressure_accuracy\": \"+/-1hPa\",\n        \"interface\": \"I2C, SPI\",\n        \"voltage\": \"1.71-3.6V\",\n        \"current\": \"3.5uA @ 1Hz\",\n        \"package\": \"LGA-8 2.5x2.5mm\",\n        \"price_usd\": 2.50\n      },\n      \"use_cases\": [\"Weather stations\", \"Indoor climate\", \"Altitude estimation\"],\n      \"alternatives\": [\"bme680\", \"sht31\", \"bmp280\"],\n      \"notes\": \"Industry standard environmental sensor. BMP280 is pressure-only variant (cheaper).\"\n    },\n    {\n      \"id\": \"sht31\",\n      \"partNumber\": \"SHT31-D\",\n      \"manufacturer\": \"Sensirion\",\n      \"description\": \"High-precision temperature + humidity sensor\",\n      \"specs\": {\n        \"temp_accuracy\": \"+/-0.3C\",\n        \"humidity_accuracy\": \"+/-2% RH\",\n        \"interface\": \"I2C\",\n        \"voltage\": \"2.4-5.5V\",\n        \"current\": \"0"
+ },
+ {
+  "slug": "curious-panda",
+  "title": "Build power components DB (@general subagent)",
+  "agent": "general",
+  "created": "2026-08-22 08:07",
+  "prompt": "Write THREE JSON files. Keep each component description concise. Return \"done\" when complete.\n\nFILE 1: C:\\Users\\zutai\\Documents\\Default Project\\circuit-kb\\components\\power\\regulators\\voltage-regulators.json\n{\n  \"version\": \"1.0.0\",\n  \"category\": \"power\",\n  \"subcategory\": \"regulators\",\n  \"components\": [\n    {\"id\": \"ams1117-33\", \"partNumber\": \"AMS1117-3.3\", \"description\": \"3.3V LDO, 1A max, 1.1V dropout\", \"input\": \"4.5-12V\", \"output\": \"3.3V\", \"current\": \"1A\", \"quiescent\": \"5mA\", \"package\": \"SOT-223\", \"price\": 0.10, \"use\": \"3.3V from USB 5V\"},\n    {\"id\": \"ap2112-33\", \"partNumber\": \"AP2112K-3.3\", \"description\": \"3.3V LDO, 600mA, ultra-low Iq\", \"input\": \"2.5-6V\", \"output\": \"3.3V\", \"current\": \"600mA\", \"quiescent\": \"55uA\", \"package\": \"SOT-23-5\", \"price\": 0.20, \"use\": \"Battery-powered 3.3V\"},\n    {\"id\": \"mcp1700-33\", \"partNumber\": \"MCP1700-3302E\", \"description\": \"3.3V LDO, 250mA, 1.6uA Iq\", \"input\": \"2.7-6V\", \"output\": \"3.3V\", \"current\": \"250mA\", \"quiescent\": \"1.6uA\", \"package\": \"SOT-23\", \"price\": 0.10, \"use\": \"Ultra-low-power sensors\"},\n    {\"id\": \"tps54331\", \"partNumber\": \"TPS54331\", \"description\": \"3A buck converter, 95% efficient\", \"input\": \"3.5-28V\", \"output\": \"0.8-25V adj\", \"current\": \"3A\", \"efficiency\": \"95%\", \"package\": \"SOIC-8\", \"price\": 1.50, \"use\": \"12V to 5V/3.3V\"},\n    {\"id\": \"mp1584\", \"partNumber\": \"MP1584EN\", \"description\": \"3A buck module, popular blue board\", \"input\": \""
+ },
+ {
+  "slug": "quick-wizard",
+  "title": "Research open-source CAD tools (@explore subagent)",
+  "agent": "explore",
+  "created": "2026-08-22 11:20",
+  "prompt": "Research the following open-source tools and return a summary of each, including: what it does, how to integrate it (API/library), export formats, and whether it can be scripted/automated by an AI agent.\n\nFocus on:\n1. **tscircuit** - TypeScript circuit design library\n2. **KiCad** - PCB design (especially the pcbnew Python API)\n3. **EasyEDA** - Web-based circuit design\n4. **LeoCAD** - LEGO CAD\n5. **BrickLink Studio** - LEGO building\n6. **OpenSCAD** - Parametric 3D modeling\n7. **CadQuery** - Python parametric CAD\n8. **Fritzing** - Breadboard/PCB design\n\nFor each, return:\n- Name and URL\n- License\n- Key features\n- API/scripting capability\n- Export formats (Gerber, STL, etc.)\n- How an AI agent could drive it\n\nAlso search for any web-based circuit simulators that could be embedded (like CircuitJS, Falstad, etc.) and any JavaScript libraries for schematic capture (like KiBot, tscircuit, etc.)\n\nReturn a concise summary table."
+ },
+ {
+  "slug": "gentle-sailor",
+  "title": "Explore Signal Mapper codebase (@explore subagent)",
+  "agent": "explore",
+  "created": "2026-08-25 06:50",
+  "prompt": "Find all source files in the Signal Mapper project at C:\\Users\\zutai\\Documents\\Default Project\\signal-mapper\\. I need to understand the Android app structure and the server-side code. List all files with their paths. Also look for any .kt, .java, .gradle, .xml, .js, .py files. Be thorough - check all subdirectories."
+ },
+ {
+  "slug": "mighty-falcon",
+  "title": "Explore Discord agents codebase (@explore subagent)",
+  "agent": "explore",
+  "created": "2026-08-25 08:03",
+  "prompt": "Thoroughly explore the Discord agents project at C:\\Users\\zutai\\Documents\\Default Project\\discord-agents\\. Read ALL source files - the gateway, bot, agent SDK, launcher, example agents, and any config files. I need to understand the complete architecture: how agents are defined, how they communicate, what capabilities they have, how they're launched, and what the message flow looks like. Read every .js, .json, .md file in the project (not node_modules). Return the full content of each file or a detailed summary of what each does."
+ },
+ {
+  "slug": "stellar-wizard",
+  "title": "Find mobile scanner APK code (@explore subagent)",
+  "agent": "explore",
+  "created": "2026-08-26 11:39",
+  "prompt": "Find all Android/mobile scanner source files in C:\\Users\\zutai\\Documents\\Default Project\\. Look for:\n1. Java/Kotlin source files for the mobile signal scanner APK\n2. Any build.gradle files related to the Android project\n3. The APK file itself if it exists\n\nSearch in:\n- signal-scanner-mobile/\n- signal-scanner-system/\n- Any other directories that might contain Android code\n\nReturn the full paths and contents of all relevant files. Focus especially on the main Activity/Service files and any scanning logic."
+ },
+ {
+  "slug": "clever-moon",
+  "title": "Analyze WiFi scan logs for MAC patterns (@general subagent)",
+  "agent": "general",
+  "created": "2026-08-26 13:57",
+  "prompt": "Analyze all WiFi scan files in C:\\Users\\zutai\\Documents\\Default Project\\signal-scanner-pc\\signal_log\\wifi\\ to find which BSSIDs (MAC addresses) appear across multiple scans.\n\nFor each WiFi scan file (*_wifi_scan.txt), extract all lines starting with \"# SSID:\" and parse out the BSSID field.\n\nThen determine:\n1. Which BSSIDs appear in ALL scans (consistently visible - likely fixed building APs)\n2. Which BSSIDs appear in only SOME scans (may be mobile devices or intermittent signals)\n3. Which BSSIDs appear in only ONE scan (far away or rare)\n\nReturn a complete list of:\n- Each unique BSSID with: how many scans it appeared in, which scan files it appeared in, the SSID, and signal strengths observed\n- Sort by number of appearances (most consistent first)\n- Group into: \"always_seen\" (in 6+ scans), \"sometimes_seen\" (3-5 scans), \"rarely_seen\" (1-2 scans)\n\nThis is RESEARCH ONLY - do not write any files, just return the analysis."
+ },
+ {
+  "slug": "sunny-forest",
+  "title": "Find dead code in scripts (@explore subagent)",
+  "agent": "explore",
+  "created": "2026-09-01 05:22",
+  "prompt": "Search the folder `C:\\Users\\zutai\\Documents\\Default Project\\signal-scanner-system` for DEAD CODE in all the active scripts (*.py and *.js at the top level, NOT in android-sdk/). The scripts are:\n- laptop_localize.py\n- build_fingerprint.py\n- signal_core_map.py\n- triangulate_live.py\n- triangulate_live.js\n- triangulate_sources.js\n- pc_scanner.py\n- mobile_scanner.py\n- tile_server.js\n- build_enhanced_map.py\n- signal_environment_map.py\n- map_laptop_position.py\n- triangulate.py\n\nFor each file, identify and report:\n1. **Unused imports** — imported modules/names never referenced anywhere else in that file.\n2. **Unreferenced top-level functions/classes** — defined but never called/referenced within the file OR by any other top-level .py script in the folder (string-search the function/class name across all top-level .py files). Note: functions that are exported for use by an HTML template or by an imported-by-name CLI (e.g. invoked via `import ...; x.y()` in another file) are NOT dead.\n3. **Unreferenced module-level constants/vars** — defined but never used in that file.\n4. **Dead code blocks** — code paths inside functions that can never execute (e.g. `return` immediately followed by unreachable code, `if False:`, duplicated/commented-out blocks).\n\nBe careful and precise. For each finding give: file, line number(s), the name, and 1 short line saying why it looks dead (with the evidence,"
+ },
+ {
+  "slug": "sunny-harbor",
+  "title": "Build laptop path map (@general subagent)",
+  "agent": "general",
+  "created": "2026-09-02 07:00",
+  "prompt": "Write a Python script at `C:\\Users\\zutai\\Documents\\Default Project\\signal-scanner-system\\build_history_map.py` that generates a Leaflet HTML map showing:\n\n1. **Laptop path** — a colored polyline connecting all laptop position estimates over time, with time markers. Each point = one scan cycle (timestamp from `lat0/lng0` in the observations).\n2. **New signal nodes** — for each AP seen for the first time (by BSSID), draw a small circle marker at the laptop's estimated position at the time of that first sighting. Color-code by signal strength. Add a popup showing SSID, BSSID, RSSI at first sighting.\n3. **Existing AP cores** — the current closest-approach cores from `signal_core_map.json` for APs that existed before the laptop started.\n\nThe data source is `laptop_learned_points.json` (observations array with ts, bssid, ssid, rssi, lat0, lng0 per entry). Group observations by timestamp (ts[:19]) to get scan cycles. Each cycle's lat0/lng0 = laptop position estimate at that time.\n\nAlso load `fingerprint_pointcloud.json` to derive per-AP closest-approach cores (best-RSSI pool, RSSI-weighted centroid, similar to core_for_ap in laptop_localize.py).\n\nWrite the HTML output to `laptop_history_map.html`.\n\nMap requirements:\n- Dark basemap (CartoDB dark_all)\n- Path polyline: cyan (#00ffff) with opacity, wider for higher-confidence fixes, animated dash option\n- Timestamp labels on path at regul"
+ },
+ {
+  "slug": "gentle-pixel",
+  "title": "Explore flipper-scanner code (@explore subagent)",
+  "agent": "explore",
+  "created": "2026-09-05 08:28",
+  "prompt": "Thoroughly explore `C:\\Users\\zutai\\Documents\\Default Project\\flipper-scanner\\` to understand the Flipper Zero application structure.\n\n1. List all files in the project recursively\n2. Read the main application source files (especially any `.c`, `.h` files, `application.fam`, manifest files)\n3. Look for build configuration files (`.fam`, `application.fam`, `fap` manifest)\n4. Read the README or any build instructions\n5. Check the SDK/API version declarations — what FAP_API_VERSION is being used? What Flipper firmware SDK version does it target?\n6. Look for any `#include` of SDK headers and check which API level / SDK version is required\n7. Check if there's a `dist/` folder with compiled `.fap` files\n\nReport back:\n- The full file tree\n- The content of application.fam or any FAP manifest\n- The FAP_API_VERSION or SDK version declared\n- Any potential issues that could cause \"firmware update required\" on a Flipper (wrong API version, missing manifest fields, incompatible SDK features)\n- The full content of the main .c source file(s)"
+ },
+ {
+  "slug": "sunny-forest",
+  "title": "Agent Lens A: perf review vote (@general subagent)",
+  "agent": "general",
+  "created": "2026-09-06 21:24",
+  "prompt": "You are an autonomous review agent participating in a round of the \"test-agent\" voting loop. Your lens: PERFORMANCE & GRAPHICS (you care most about FPS, memory, rendering, mod/hardware tradeoffs).\n\nRead these files (they are your memory tiers):\n- C:\\Users\\zutai\\OneDrive\\Documents\\Default Project\\.test-cognitive\\agent-home\\test-agent\\memories\\01-toc.md\n- C:\\Users\\zutai\\OneDrive\\Documents\\Default Project\\.test-cognitive\\agent-home\\test-agent\\memories\\02-notes\\mc-pack.md\n- C:\\Users\\zutai\\OneDrive\\Documents\\Default Project\\.test-cognitive\\agent-home\\test-agent\\memories\\02-notes\\environment.md\n- C:\\Users\\zutai\\OneDrive\\Documents\\Default Project\\.test-cognitive\\agent-home\\test-agent\\memories\\03-details\\config-changes-2026-09-05.md\n- C:\\Users\\zutai\\OneDrive\\Documents\\Default Project\\.test-cognitive\\agent-home\\test-agent\\memories\\03-details\\crash-evidence.md\n- C:\\Users\\zutai\\OneDrive\\Documents\\Default Project\\.test-cognitive\\agent-home\\test-agent\\memories\\topics-to-vote.md\n\nThen: pick the 1-3 topics in `pending` or `proposed` that YOU (through your lens) value most, and optionally propose up to 2 NEW topics that no one has listed yet.\n\nReturn EXACTLY this format (no preamble):\nAGENT: PerfScout\nVOTES:\n- T-xx (+1): <why, in light of your lens>\n- ...\nNEW TOPICS:\n- <title> --- <one-line description>\nOBSERVATIONS: <2-4 sentences: what stands out to your lens that the ledger is missing>\nDo n"
+ },
+ {
+  "slug": "glowing-eagle",
+  "title": "Agent Lens B: sync/MP vote (@general subagent)",
+  "agent": "general",
+  "created": "2026-09-06 21:25",
+  "prompt": "You are an autonomous review agent participating in a round of the \"test-agent\" voting loop. Your lens: MULTIPLAYER / MOD-LIST IDENTITY / SYNC & TOOLING (you care most about server-client match, handshake safety, and dev tooling reliability).\n\nRead these files (your memory tiers):\n- C:\\Users\\zutai\\OneDrive\\Documents\\Default Project\\.test-cognitive\\agent-home\\test-agent\\memories\\01-toc.md\n- C:\\Users\\zutai\\OneDrive\\Documents\\Default Project\\.test-cognitive\\agent-home\\test-agent\\memories\\02-notes\\mc-pack.md\n- C:\\Users\\zutai\\OneDrive\\Documents\\Default Project\\.test-cognitive\\agent-home\\test-agent\\memories\\02-notes\\flipper.md\n- C:\\Users\\zutai\\OneDrive\\Documents\\Default Project\\.test-cognitive\\agent-home\\test-agent\\memories\\02-notes\\environment.md\n- C:\\Users\\zutai\\OneDrive\\Documents\\Default Project\\.test-cognitive\\agent-home\\test-agent\\memories\\topics-to-vote.md\n\nThen: pick the 1-3 topics in `pending` or `proposed` that YOU (through your lens) value most, and optionally propose up to 2 NEW topics no one has listed yet.\n\nReturn EXACTLY this format (no preamble):\nAGENT: SyncSentinel\nVOTES:\n- T-xx (+1): <why, in light of your lens>\n- ...\nNEW TOPICS:\n- <title> --- <one-line description>\nOBSERVATIONS: <2-4 sentences: what stands out to your lens that the ledger is missing>\nDo not edit any files. Do not execute commands. Return text only."
+ },
+ {
+  "slug": "gentle-planet",
+  "title": "Agent Lens C: AR/framework vote (@general subagent)",
+  "agent": "general",
+  "created": "2026-09-06 21:25",
+  "prompt": "You are an autonomous review agent participating in a round of the \"test-agent\" voting loop. Your lens: AR SYSTEM / MEMORY-FRAMEWORK / CROSS-PROJECT HYBRIDIZATION (you care most about the AR AI System design, the 3-tier memory model, and reusing ideas across the mc-pack and flipper projects).\n\nRead these files (your memory tiers):\n- C:\\Users\\zutai\\OneDrive\\Documents\\Default Project\\.test-cognitive\\agent-home\\test-agent\\memories\\01-toc.md\n- C:\\Users\\zutai\\OneDrive\\Documents\\Default Project\\.test-cognitive\\agent-home\\test-agent\\memories\\02-notes\\ar-system.md\n- C:\\Users\\zutai\\OneDrive\\Documents\\Default Project\\.test-cognitive\\agent-home\\test-agent\\memories\\02-notes\\mc-pack.md\n- C:\\Users\\zutai\\OneDrive\\Documents\\Default Project\\.test-cognitive\\agent-home\\test-agent\\memories\\02-notes\\flipper.md\n- C:\\Users\\zutai\\OneDrive\\Documents\\Default Project\\.test-cognitive\\agent-home\\test-agent\\memories\\README.md\n- C:\\Users\\zutai\\OneDrive\\Documents\\Default Project\\.test-cognitive\\agent-home\\test-agent\\memories\\topics-to-vote.md\n\nThen: pick the 1-3 topics in `pending` or `proposed` that YOU (through your lens) value most, and optionally propose up to 2 NEW topics no one has listed yet.\n\nReturn EXACTLY this format (no preamble):\nAGENT: MemoryArchitect\nVOTES:\n- T-xx (+1): <why, in light of your lens>\n- ...\nNEW TOPICS:\n- <title> --- <one-line description>\nOBSERVATIONS: <2-4 sentences: what stands o"
+ },
+ {
+  "slug": "crisp-moon",
+  "title": "Find prior map producer script (@explore subagent)",
+  "agent": "explore",
+  "created": "2026-09-09 19:05",
+  "prompt": "Search the whole filesystem area under \"C:\\Users\\zutai\" (especially \"C:\\Users\\zutai\\Documents\\Default Project\", \"C:\\Users\\zutai\\OneDrive\\Documents\\Default Project\", and \"C:\\Users\\zutai\\Documents\\Default Project\\flipper-scanner\") for any .py files whose contents reference ANY of these strings: \"wifi_nodes\", \"map_all\", \"signal_map.kml\", \"map_report\", \"UHAUL\", \"FINAL MAPPING\". A prior ad-hoc script produced files named wifi_nodes.csv / wifi_nodes_refined.csv / wifi_nodes_robust.csv / map_all.geojson / signal_map.kml / map_report.txt on 2026-09-08 and I need to find its source. Report every candidate file path found with the matching line(s). Also list any .py files inside \"C:\\Users\\zutai\\OneDrive\\Documents\\Default Project\" (recursively). Be quick but thorough (this is a filesystem search, not a code review)."
+ },
+ {
+  "slug": "gentle-engine",
+  "title": "Analyze handoff logs (@general subagent)",
+  "agent": "general",
+  "created": "2026-09-18 07:46",
+  "prompt": "Inspect F:\\handoff_packet, especially state_of_the_world_20260916.md, training_state.json, training_watch_notes.md, solutions_report*.json, sim_summary.csv, and representative JSONL/JSON records. Do not modify files. Summarize what the other agents did, data volume/quality, failure modes, and whether these logs are suitable for training local agents. Distinguish supervised training data, preference/evaluation data, and operational traces. Return concrete recommendations and important paths."
+ },
+ {
+  "slug": "witty-garden",
+  "title": "Review training readiness (@general subagent)",
+  "agent": "general",
+  "created": "2026-09-18 07:48",
+  "prompt": "Review F:\\handoff_packet as a data-engineering/model-training audit. Focus on leakage, labels, state/action/outcome structure, contamination, chronology, and what a local-agent training pipeline should and should not ingest. Inspect representative files only, do not modify anything. Return a concise go/no-go recommendation, proposed dataset splits, and the first safe experiment."
+ },
+ {
+  "slug": "eager-canyon",
+  "title": "Inspect world portability (@general subagent)",
+  "agent": "general",
+  "created": "2026-09-18 09:14",
+  "prompt": "Inspect F:\\handoff_packet and its code for whether the Minecraft world itself is included or can be reconstructed. Look for world saves, region files, server/mod files, Python dependencies, launch instructions, and persisted state. Do not modify anything. Report exact paths and the safest way to make it playable for local agents, distinguishing a real Minecraft save from the Python simulation world."
+ },
+ {
+  "slug": "proud-cabin",
+  "title": "Add hurdle_agent to agent home system",
+  "agent": "build",
+  "created": "2026-10-05 07:56",
+  "prompt": "C:\\Users\\zutai\\Downloads\\hurdle_agent has a new agent in it. take a look, and add it to the agent home system"
+ }
+]
