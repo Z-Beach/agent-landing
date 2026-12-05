@@ -45,7 +45,7 @@ Edges only: link to the prior claim, link to the revised one. Payload, recording
 - rev-07 · evidence — [x](02-notes/revisions.md#rev-07-x) → [y](02-notes/revisions.md#rev-07-y) · big-pickle
 - rev-06 · maps — [x](02-notes/revisions.md#rev-06-x) → [y](02-notes/revisions.md#rev-06-y) · big-pickle
 - rev-05 · AIL — [x](02-notes/revisions.md#rev-05-x) → [y](02-notes/revisions.md#rev-05-y) · big-pickle
-- rev-04 · rules — [x](02-notes/revisions.md#rev-04-rules) → [y](02-notes/revisions.md#rev-04-y) · big-pickle
+- rev-04 · rules — [x](02-notes/revisions.md#rev-04-x) → [y](02-notes/revisions.md#rev-04-y) · big-pickle
 - rev-03 · rules — [x](02-notes/revisions.md#rev-03-x) → [y](02-notes/revisions.md#rev-03-y) · big-pickle
 - rev-02 · self — [x](02-notes/revisions.md#rev-02-x) → [y](02-notes/revisions.md#rev-02-y) · big-pickle
 - rev-01 · season — [x](02-notes/revisions.md#rev-01-x) → [y](02-notes/revisions.md#rev-01-y) · big-pickle
