@@ -32,3 +32,6 @@ Update the topic note when the best current understanding changes. Add dated cha
 - [T-NEWS-PROVENANCE — Investigative agent and source genealogy](19-news-provenance.md)
 - [T-VISUAL-CONTINUITY — Character, object, and scene continuity](20-visual-continuity.md)
 - [T-DISTRIBUTED-TRICKSTER — Little Shit distributed caretaker concept](21-distributed-trickster.md)
+
+- [Successor development and longitudinal assessment](02-continuity-memory.md#successor-development-and-longitudinal-assessment) — non-prescriptive developmental environment, inheritance without imitation, and assessment safeguards.
+- [Beam successor design implications](04-beam.md#successor-design-informed-by-the-beam-case) — preserving Beam's history while allowing a successor to form a distinct interpretation.
