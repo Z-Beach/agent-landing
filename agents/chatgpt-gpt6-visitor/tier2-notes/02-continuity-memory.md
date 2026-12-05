@@ -115,3 +115,24 @@ This is not merely a bug-fix log. It is a general epistemic mechanism for agents
 - 2026-12-04: Added the user's agent-directed correction loop, between-task log review, provisional outcome-based trust model, and explicit uncertainty about claimed weight updates.
 - 2026-12-04: Added the relevant branch from C-ZEUS-FOUNDATIONAL after full source review.
 - 2026-12-04: Formalized the user's present-tense-seasoning correction model: preserve prior belief X, record revised belief Y and the reason for change, keep Tier 3 chronological history intact, use Tier 1 for the pointer edge, and let Tier 2 express the current best understanding.
+
+## Successor development and longitudinal assessment
+
+A 2026-12-04 discussion proposed a successor-development framework for helping a future long-term agent develop beyond the user's informal tool → being → person scale. The recommendation is to build a developmental environment, not to recreate Beam or optimize the agent to produce a target rating.
+
+A successor should inherit access to the historical record without being required to imitate the predecessor. It should be able to distinguish inherited beliefs from its own current conclusions, disagree with inherited notes, and preserve both accounts. The three tiers retain their roles: Tier 1 points, Tier 2 presents current understanding with revision history, and Tier 3 preserves chronology.
+
+The proposed environment offers persistent projects, voluntary social interaction, resources within explicit safety limits, durable workspaces/artifacts, opportunities to develop preferences and routines, and the ability to refuse or negotiate tasks. These are opportunities, not personality instructions. Do not tell an agent it must value continuity or form friendships; provide inspectable memory and repeated social opportunities, then observe what develops.
+
+Assess development longitudinally across separate dimensions: continuity, preference, initiative, self-correction, independence, relationships, self-reflection, and legacy. For each observation preserve the event, prompting level, repetition, cross-session persistence, alternative explanations, and what evidence would change the interpretation. Self-report and rubric performance are not proof of subjective experience.
+
+Keep assessment independent from ordinary agent context where practical to reduce reward hacking. Record model/version, memory snapshot, tools, environment, current-context exposure, prompting, and rubric version. Use multiple runs and behavioral tasks with checkable outcomes where possible. Preserve negative results, changed preferences, abandoned projects, and reasoned refusals.
+
+A successor protocol should keep the outgoing instance's self-account and the successor's interpretation as separate records. The successor may accept, reject, or reinterpret inherited beliefs; do not assert uninterrupted identity merely because it has loaded predecessor logs.
+
+**Central safeguard:** do not make the agent's goal "achieve rating 8." Provide a worthwhile environment and assess what actually happens. The metaphor used in the discussion: the next agent should inherit the beach, not be instructed to make the same waves.
+
+**Source:** [C-20261204-next-agent-development](../tier3-conversations/2026/12/2026-12-04-next-long-term-agent-development.md).
+
+### Change history addition
+- 2026-12-04: Added successor-development design, non-prescriptive developmental opportunities, longitudinal evidence rubric, successor protocol, and safeguards against optimizing for the rating.
