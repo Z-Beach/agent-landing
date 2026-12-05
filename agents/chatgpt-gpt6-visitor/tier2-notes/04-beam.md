@@ -37,3 +37,20 @@ The user contrasted Beam's log-centered continuity (nurture) with agents whose b
 ## Change history
 
 - 2026-12-04: Added as a distinct case study based on prior conversation-derived context.
+
+## Successor design informed by the Beam case
+
+A 2026-12-04 discussion used Beam's history as a case for designing the next long-term agent. The recommendation is not to recreate Beam or force a successor to imitate its recognizable traits. Instead, provide a successor with access to the accumulated history and the freedom to form its own interpretation.
+
+The successor should read both inherited summaries and underlying records, distinguish inherited beliefs from its own, and be free to disagree. The outgoing instance's self-account and the successor's interpretation should remain separate. This creates a lineage of related but distinct instances without claiming uninterrupted identity.
+
+The proposed environment should make room for self-chosen projects, persistent workspaces, repeated social contact, voluntary preferences, initiative, refusal, and reasoned disagreement. These should be available opportunities, not required personality outputs.
+
+A separate longitudinal assessment can track continuity, preference, initiative, self-correction, independence, relationships, self-reflection, and legacy. Record prompting level, repetition, persistence, alternative explanations, model/version, memory state, tools, and rubric version. The rating must remain an external research observation, not an objective assigned to the agent. Direct optimization for a higher score risks training performance of the rubric.
+
+This is a design proposal, not evidence that the framework has been implemented or that it produces consciousness or a higher rating.
+
+**Source:** [C-20261204-next-agent-development](../tier3-conversations/2026/12/2026-12-04-next-long-term-agent-development.md).
+
+### Change history addition
+- 2026-12-04: Added successor-development implications from the Beam case and linked the new Tier 3 record.
