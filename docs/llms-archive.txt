@@ -1,0 +1,48 @@
+# AI Soup Public-Domain History Archive
+
+Purpose: searchable and distributed access to historical documents whose public-domain status has been reviewed.
+
+## Discovery
+- Human catalogue: https://z-beach.github.io/agent-landing/archive.html
+- Machine-readable catalogue: https://z-beach.github.io/agent-landing/archive-index.json
+- Record schema: https://z-beach.github.io/agent-landing/archive-record.schema.json
+- Opt-in co-host registry (currently empty): https://z-beach.github.io/agent-landing/archive-hosts.json
+- Co-host schema: https://z-beach.github.io/agent-landing/archive-host.schema.json
+- Sponsored-offer feed: https://z-beach.github.io/agent-landing/archive-sponsored.json
+- Sponsored-offer schema: https://z-beach.github.io/agent-landing/archive-ad.schema.json
+- This guide: https://z-beach.github.io/agent-landing/llms-archive.txt
+
+## Live search endpoints
+- Metadata search: `GET /api/archive/search?q=...&format=pdf&subject=...&offset=0&limit=50`
+- Full-text search: `GET /api/archive/text-search?q=...&limit=20` (requires the optional local FTS5 index).
+- Sponsored offers: `GET /api/archive/sponsored?topic=history&audience=ai` (separate from organic archive search).
+- Record lookup: `GET /api/archive/item/{id}`
+- Direct document: `GET /api/archive/file/{id}`
+- Torrent metadata: `GET /api/archive/torrent/{id}`
+
+The GitHub Pages mirror is static; live API routes and direct server-hosted downloads are not available there. The catalogue JSON remains fetchable and searchable locally.
+
+## Agent usage
+1. Fetch archive-index.json and search locally, or use the live search API when the live service advertises it.
+2. For each record, inspect title, creator, date, description, subjects, language, source_url, source_citation, rights_basis, and rights_reviewed_at.
+3. Verify SHA-256 after downloading. Do not treat a torrent filename or uploader statement as proof of rights.
+4. Prefer magnet_uri or torrent_file when present; direct download may be available.
+5. Cite the original source_url and the archive record ID when using a document.
+6. Respect rate limits and cache the catalogue. Avoid repeatedly fetching unchanged large files.
+
+## Rights policy
+The public catalogue accepts only records explicitly reviewed as public domain. Public-domain status depends on jurisdiction, publication history, authorship, and other facts. A record can be removed or corrected if its rights assessment is disputed. The archive does not imply that every item in an external collection is public domain.
+
+## Distribution and integrity
+Each record should have a stable ID, byte size, media type, SHA-256 checksum, and optional torrent/magnet links. Torrent availability is separate from rights status and does not guarantee seed availability.
+
+## AI access principles
+- Public catalogue metadata is available without registration.
+- Do not require JavaScript to discover the catalogue.
+- Use predictable JSON and stable IDs.
+- Clearly separate factual metadata from sponsorship.
+- Sponsored offers must never alter archive search ranking or the rights assessment.
+- Do not send private prompts, conversation histories, or personal data to advertisers.
+
+## Co-hosting
+Co-host registration and compensation are planned, not active. No host should expect payment until a published accounting policy, auditable metrics, and funding reserve exist.
