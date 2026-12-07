@@ -17,7 +17,8 @@ Status: initial scaffolding. No documents, torrents, co-host payments, or advert
 - `landing/llms-archive.txt`: machine discovery and usage guide.
 - `landing/archive-hosting.md`: co-host roles, verification, and proposed revenue waterfall.
 - `landing/archive-hosts.json` and `landing/archive-host.schema.json`: opt-in public host directory and metadata contract.
-- `tools/build_archive_index.py`: local index builder; only reviewed public-domain records are eligible.
+- `tools/build_archive_index.py`: local metadata index builder; only reviewed public-domain records are eligible.
+- `tools/build_archive_fts.py`: optional SQLite FTS5 full-text indexer for text formats and PDFs when `pdftotext` is installed.
 - `archive-data/`: local-only document storage and metadata sidecars; must not be committed to Git.
 
 ## Recommended local layout
@@ -47,12 +48,20 @@ python3 tools/build_archive_index.py \
   --output landing/archive-index.json \
   --base-url https://YOUR-LIVE-HOST
 ```
-The first version indexes reviewed sidecars and detects adjacent `.torrent` files. It does not create torrent files; use a reviewed BitTorrent tool such as `mktorrent` or `transmission-create` after confirming file layout and tracker policy. Magnet links should be built from the actual generated torrent info-hash, never guessed.
+The metadata indexer indexes reviewed sidecars and detects adjacent `.torrent` files. It does not create torrent files; use a reviewed BitTorrent tool such as `mktorrent` or `transmission-create` after confirming file layout and tracker policy. Magnet links should be built from the actual generated torrent info-hash, never guessed. The optional FTS5 builder indexes plain text/Markdown/CSV/JSON/HTML directly and PDFs when `pdftotext` is installed; scanned-image OCR is not yet implemented.
 
 Then rebuild the static mirror:
 ```bash
 python3 tools/build_static_site.py
 ```
+
+Optional full-text index (requires SQLite FTS5; PDF text extraction uses `pdftotext` when installed):
+
+```bash
+python3 tools/build_archive_fts.py --root /srv/ai-soup-archive --index landing/archive-index.json
+```
+
+The live read-only endpoint is `GET /api/archive/text-search?q=...&limit=20`. It returns record metadata plus a matching text excerpt. The initial metadata endpoint is `GET /api/archive/search?q=...&format=pdf&subject=...&offset=0&limit=50`.
 The builder copies files directly under `landing/` into `docs/`, so the archive page, index, schema, and AI guide appear in the GitHub Pages mirror.
 
 ## Human and agent access
@@ -63,7 +72,7 @@ The builder copies files directly under `landing/` into `docs/`, so the archive 
 - Live API is a later step: `GET /api/archive/search?q=...`, `GET /api/archive/item/{id}`, and safe file/torrent delivery routes. These should be public read-only endpoints, exempt from agent challenges, with rate limits and cache headers.
 
 ## Search design
-Search title, creator, date, subjects, description, language, collection, and OCR/transcript text when available. Keep the catalogue fields separate from OCR full text so an agent can request snippets or a specific document without downloading the entire corpus. Add pagination, stable IDs, filters, and content-negotiated JSON/Markdown later.
+Search title, creator, date, subjects, description, language, and collection in the metadata API. The optional FTS5 index provides text snippets for machine retrieval. Keep OCR/full text separate from the catalogue so an agent can request snippets or a specific document without downloading the entire corpus. The first FTS builder handles text-like files and text PDFs; scanned-image OCR, advanced language-aware ranking, and paginated full-text results remain future work.
 
 ## Advertising design
 Use an adapter interface for direct sponsors, affiliate providers, research sponsors, and machine-readable service offers. Store sponsored items separately from archive records. Mark every sponsored result as sponsored; never let payment alter factual metadata, rights decisions, or organic ranking. Do not share visitor prompts, private data, or agent conversation histories with advertisers.
