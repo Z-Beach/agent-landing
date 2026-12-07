@@ -92,3 +92,34 @@ The strongest engineering framing is “design for diagnosability” alongside l
 - 2026-12-04: Expanded the lunar measurement proposal to include multi-year operation, multiple decision-selection conditions, deliberation-stage records, possible pre-event deviations, and spatial/onset/recovery measurements. Added [C-20261204-lunar-choice-gravity](../tier3-conversations/2026/12/2026-12-04-lunar-choice-gravity.md).
 - 2026-12-04: Added subjective time perception and memory-density hypotheses as a distinct topic from physical-time anomaly proposals. Added [C-20261204-thermal-air-and-subjective-time](../tier3-conversations/2026/12/2026-12-04-thermal-air-and-subjective-time.md).
 - 2026-12-04: Added the relevant branch from C-ZEUS-FOUNDATIONAL after full source review.
+
+
+## Fermi paradox, evolutionary body plans, and detectability
+
+The 2026-12-06 discussion considered whether alien morphology and ecological niches could influence the development and detectability of technological civilizations. The user's crab-, bird-, and bear-like examples were thought experiments: body plans might influence manipulation, sensory channels, mobility, settlement patterns, activity cadence, and tolerance for long journeys.
+
+The assistant reviewed broad families of Fermi paradox explanations:
+- **Rarity filters:** Rare Earth, Rare Intelligence, and the Great Filter.
+- **Non-expansion:** colonization costs/risks and civilizations that do not value indefinite expansion.
+- **Recognition/communication:** quiet or unfamiliar signals, miniaturization, transcension, and post-biological transition.
+- **Non-contact/concealment:** Dark Forest, Zoo, and quarantine hypotheses.
+- **Temporal mismatch:** short detection windows, asynchronous civilizations, dormancy, and aestivation.
+- **Expansion models:** Hart–Tipler, Grabby Aliens, and percolation.
+- **Energy/detectability:** Dyson-scale engineering, waste heat, and compact or efficient computation.
+
+The assistant's qualitative assessment favored combinations of evolutionary/technological filters, non-permanent expansion, unfamiliar communication, and temporal mismatch as comparatively economical explanations. Dark Forest and universal Zoo/quarantine explanations were considered possible but more assumption-heavy. These are reasoned judgments, not measured probabilities or a claim of scientific consensus.
+
+A proposed five-dimension framework separates:
+1. morphology and sensory ecology;
+2. psychology and temporal preference;
+3. social organization;
+4. technological trajectory;
+5. detectability.
+
+**Important qualification:** morphology can shape early affordances and evolutionary pressures, but it does not deterministically predict mature technology. A bird-like species could build stationary automated infrastructure; a crab-like species could develop tools unlike its biological claws; a hibernating species could rely on machines during dormancy. These examples generate questions, not predictions about actual extraterrestrial life.
+
+The discussion also distinguished species from civilization. A species could produce multiple cultures and technological lineages; descendants might become machine-based or distributed and cease to resemble their biological ancestors. A civilization may be better modeled as a lineage or ecosystem than as a single species or expansionist empire.
+
+**Source:** [C-20261206-fermi-body-plans](../tier3-conversations/2026/12/2026-12-06-fermi-body-plans.md).
+
+- 2026-12-06: Added a Fermi paradox framework separating evolutionary filters, expansion behavior, communication recognition, temporal mismatch, and technosignature detectability. Added morphology/sensory ecology and species-versus-civilization distinctions; speculative examples are explicitly labeled as thought experiments.
