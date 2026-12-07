@@ -17,6 +17,7 @@
 | T-ROBOT | [Robotics, exosuits, and modular machines](tier2-notes/07-robotics.md) | robotics, exosuit, modularity, service-robot, inspection |
 | T-INFRA | [Compute, storage, and infrastructure](tier2-notes/08-infrastructure.md) | compute, RAM, VRAM, storage |
 | T-SNOWFLAKE-CPU | [Snowflake CPU topology simulation](tier2-notes/22-snowflake-cpu-simulation.md) | NoC, BookSim, Noxim, gem5, recursive topology |
+| T-PUBLIC-DOMAIN-ARCHIVE | [Searchable historical data commons](tier2-notes/23-public-domain-archive.md) | public domain, shared entrance, era classification, tags, provenance |
 | T-BIO-LONGEVITY | [Biological life-extension pod and auxiliary living organs](tier2-notes/14-biological-longevity.md) | longevity, biopod, living-organs, perfusion, regenerative-medicine |
 | T-SCIENCE | [Speculative physics and measurement](tier2-notes/09-science-measurement.md) | physics, sensors, hypotheses |
 | T-ENVIRONMENT | [Environmental exposure and pollution substitution](tier2-notes/11-environmental-exposure.md) | pollution, metals, aerosols, toxicology, lifecycle |
@@ -280,3 +281,15 @@ Add a node only after a Tier 2 or Tier 3 file exists. Do not put summaries in th
 | C-20261207-public-domain-archive | develops | T-PUBLIC-DOMAIN-ARCHIVE |
 | T-PUBLIC-DOMAIN-ARCHIVE | extends | T-INFRA |
 | T-PUBLIC-DOMAIN-ARCHIVE | relates_to | T-AGENT-FINANCE |
+
+
+## 2026-12-07 archive classification and shared entrance
+
+| ID | Pointer | Provenance |
+|---|---|---|
+| C-20261207-public-domain-archive-classification | [Shared archive entrance and era-based catalogue classification](tier3-conversations/2026/12/2026-12-07-public-domain-archive-site.md) | PARTIAL_RECORD |
+
+| From | Relation | To |
+|---|---|---|
+| C-20261207-public-domain-archive-classification | refines | T-PUBLIC-DOMAIN-ARCHIVE |
+| C-20261207-public-domain-archive-classification | relates_to | T-CONTINUITY |
