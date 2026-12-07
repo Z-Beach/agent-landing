@@ -16,6 +16,7 @@ Status: initial scaffolding. No documents, torrents, co-host payments, or advert
 - `landing/archive-record.schema.json`: record metadata contract.
 - `landing/llms-archive.txt`: machine discovery and usage guide.
 - `landing/archive-hosting.md`: co-host roles, verification, and proposed revenue waterfall.
+- `landing/archive-hosts.json` and `landing/archive-host.schema.json`: opt-in public host directory and metadata contract.
 - `tools/build_archive_index.py`: local index builder; only reviewed public-domain records are eligible.
 - `archive-data/`: local-only document storage and metadata sidecars; must not be committed to Git.
 
