@@ -27,6 +27,7 @@ a{color:var(--link)}h1{margin:.1em 0}h2{margin-top:1.8em}.sub{color:var(--muted)
 </header>
 <main>
 <div class="notice">Only records with reviewed public-domain status are published here. Each entry should include provenance, rights basis, checksum, and available distribution links. Public-domain status is jurisdiction-specific; check the record before reuse.</div>
+<section id="sponsored-section" hidden><h2>Sponsored resources</h2><div id="sponsored" aria-label="Clearly labeled sponsored offers"></div></section>
 <section aria-label="Search archive">
 <h2>Search the collection</h2>
 <div class="search"><input id="q" type="search" placeholder="Search titles, creators, dates, subjects, descriptions…" aria-label="Search archive"><select id="mode" aria-label="Search mode"><option value="metadata">Metadata search</option><option value="fulltext">Full-text search (live)</option></select><select id="kind" aria-label="Filter by format"><option value="">All formats</option><option>text</option><option>pdf</option><option>image</option><option>audio</option><option>video</option><option>dataset</option></select></div>
@@ -54,6 +55,16 @@ a{color:var(--link)}h1{margin:.1em 0}h2{margin-top:1.8em}.sub{color:var(--muted)
 const q=document.getElementById('q'),kind=document.getElementById('kind'),mode=document.getElementById('mode'),results=document.getElementById('results'),status=document.getElementById('status'),more=document.getElementById('more');
 let records=[],apiMode=false,offset=0,total=0,limit=50,timer=null;
 function esc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+function loadSponsors(){
+ const section=document.getElementById('sponsored-section'),container=document.getElementById('sponsored');
+ function show(data){
+  const offers=(data.offers||[]).filter(o=>o.status==='approved'&&o.disclosure==='Sponsored'&&typeof o.destination_url==='string'&&o.destination_url.startsWith('https://')&&(o.audiences||[]).some(a=>a==='human'||a==='both'));
+  if(!offers.length)return;
+  container.innerHTML=offers.map(o=>'<article class="card"><p><span class="tag">Sponsored</span></p><h3>'+esc(o.title)+'</h3><p>'+esc(o.description)+'</p><p class="meta">'+esc(o.advertiser)+' · '+esc(o.pricing_model)+(o.offer_terms?' · '+esc(o.offer_terms):'')+'</p><a href="'+esc(o.destination_url)+'" rel="noopener noreferrer">Visit advertiser</a></article>').join('');
+  section.hidden=false;
+ }
+ fetch('./api/archive/sponsored?audience=human').then(r=>{if(!r.ok)throw Error('live feed unavailable');return r.json();}).then(show).catch(()=>fetch('./archive-sponsored.json').then(r=>r.json()).then(show).catch(()=>{}));
+}
 function card(r){
  const torrent=r.torrent_url||(apiMode&&r.torrent_file?'/api/archive/torrent/'+encodeURIComponent(r.id):'');
  const direct=r.download_url||(apiMode?'/api/archive/file/'+encodeURIComponent(r.id):'');
@@ -88,6 +99,7 @@ async function search(){
 more.addEventListener('click',async()=>{try{await apiSearch(true);}catch(e){status.textContent='Could not load the next page; try again later.';}});
 q.addEventListener('input',()=>{if(apiMode){clearTimeout(timer);timer=setTimeout(search,180);}else render();});
 kind.addEventListener('change',search);mode.addEventListener('change',search);
+loadSponsors();
 fetch('./api/archive/search?limit='+limit).then(r=>{if(!r.ok)throw Error('static mirror');return r.json();}).then(d=>{
  if(!Array.isArray(d.results))throw Error('not a live search response');
  apiMode=true;records=d.results;total=d.total||0;offset=records.length;render();
