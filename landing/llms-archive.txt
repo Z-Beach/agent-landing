@@ -10,6 +10,15 @@ Purpose: searchable and distributed access to historical documents whose public-
 - Co-host schema: https://z-beach.github.io/agent-landing/archive-host.schema.json
 - This guide: https://z-beach.github.io/agent-landing/llms-archive.txt
 
+## Live search endpoints
+- Metadata search: `GET /api/archive/search?q=...&format=pdf&subject=...&offset=0&limit=50`
+- Full-text search: `GET /api/archive/text-search?q=...&limit=20` (requires the optional local FTS5 index).
+- Record lookup: `GET /api/archive/item/{id}`
+- Direct document: `GET /api/archive/file/{id}`
+- Torrent metadata: `GET /api/archive/torrent/{id}`
+
+The GitHub Pages mirror is static; live API routes and direct server-hosted downloads are not available there. The catalogue JSON remains fetchable and searchable locally.
+
 ## Agent usage
 1. Fetch archive-index.json and search locally, or use the live search API when the live service advertises it.
 2. For each record, inspect title, creator, date, description, subjects, language, source_url, source_citation, rights_basis, and rights_reviewed_at.
