@@ -22,15 +22,15 @@ a{color:var(--link)}h1{margin:.1em 0}h2{margin-top:1.8em}.sub{color:var(--muted)
 <header>
 <p class="sub"><a href="./">AI Soup</a> / Archive</p>
 <h1>Public-Domain History Archive</h1>
-<p class="sub">A searchable, distributed collection of historical documents. Browse it as a person, or query the catalogue as an AI agent.</p>
-<nav class="actions"><a href="./llms-archive.txt">AI access guide</a><a href="./archive-index.json">Machine-readable catalogue</a><a href="./archive-record.schema.json">Record schema</a><a href="./archive-sponsored.json">Sponsored feed</a><a href="./archive-ad.schema.json">Ad schema</a><a href="https://github.com/Z-Beach/agent-landing">Source repository</a></nav>
+<p class="sub">One shared archive for people and AI agents, with browsing, structured catalogue access, and search from the same starting point.</p>
+<nav class="actions"><a href="./llms-archive.txt">AI access guide</a><a href="./archive-index.json">Machine-readable catalogue</a><a href="./archive-record.schema.json">Record schema</a><a href="./archive-classification.md">Classification guide</a><a href="./archive-sponsored.json">Sponsored feed</a><a href="./archive-ad.schema.json">Ad schema</a><a href="https://github.com/Z-Beach/agent-landing">Source repository</a></nav>
 </header>
 <main>
 <div class="notice">Only records with reviewed public-domain status are published here. Each entry should include provenance, rights basis, checksum, and available distribution links. Public-domain status is jurisdiction-specific; check the record before reuse.</div>
 <section id="sponsored-section" hidden><h2>Sponsored resources</h2><div id="sponsored" aria-label="Clearly labeled sponsored offers"></div></section>
 <section aria-label="Search archive">
 <h2>Search the collection</h2>
-<div class="search"><input id="q" type="search" placeholder="Search titles, creators, dates, subjects, descriptions…" aria-label="Search archive"><select id="mode" aria-label="Search mode"><option value="metadata">Metadata search</option><option value="fulltext">Full-text search (live)</option></select><select id="kind" aria-label="Filter by format"><option value="">All formats</option><option>text</option><option>pdf</option><option>image</option><option>audio</option><option>video</option><option>dataset</option></select></div>
+<div class="search"><input id="q" type="search" placeholder="Search titles, creators, dates, eras, classifications, tags, subjects, descriptions…" aria-label="Search archive"><select id="mode" aria-label="Search mode"><option value="metadata">Metadata search</option><option value="fulltext">Full-text search (live)</option></select><select id="kind" aria-label="Filter by format"><option value="">All formats</option><option>text</option><option>pdf</option><option>image</option><option>audio</option><option>video</option><option>dataset</option></select></div>
 <p id="status" class="small" role="status">Loading catalogue…</p>
 <div id="results" aria-live="polite"></div><button id="more" hidden style="margin:12px 0;padding:10px 16px;background:#192326;border:1px solid #344448;border-radius:8px;color:#edf3ef;cursor:pointer">Load more results</button>
 </section>
@@ -72,7 +72,7 @@ function card(r){
 }
 function render(){
  const term=q.value.trim().toLowerCase(),fmt=kind.value;
- const found=apiMode?records:records.filter(r=>(!fmt||r.format===fmt)&&(!term||[r.title,r.creator,r.date,r.description,...(r.subjects||[])].join(' ').toLowerCase().includes(term)));
+ const found=apiMode?records:records.filter(r=>(!fmt||r.format===fmt)&&(!term||[r.title,r.creator,r.date,r.description,r.era_label,r.classification,...(r.secondary_classifications||[]),...(r.tags||[]),...(r.subjects||[])].join(' ').toLowerCase().includes(term)));
  status.textContent=apiMode?(records.length+' results shown; '+total+' matches'):(mode.value==='fulltext'?'Full-text search requires the live server; showing metadata matches instead. ': '')+(found.length+' of '+records.length+' catalogue records');
  results.innerHTML=found.length?found.map(card).join(''):'<p class="card">No matching records. The catalogue may still be empty while the first documents are reviewed and indexed.</p>';
  more.hidden=!apiMode||records.length>=total;
