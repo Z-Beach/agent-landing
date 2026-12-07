@@ -1,0 +1,21 @@
+{
+  "id": "example-1901-census-volume-01",
+  "title": "Example Historical Census Volume 1",
+  "creator": "Example Government Bureau",
+  "date": "1901",
+  "description": "An example metadata record. Replace every example value after reviewing the actual document.",
+  "subjects": ["census", "population", "history"],
+  "language": "en",
+  "format": "pdf",
+  "rights_status": "public_domain",
+  "rights_reviewed": true,
+  "rights_basis": "Example only: document the relevant jurisdiction, publication date, authorship, and legal basis for public-domain status. Do not copy this assertion without independent review.",
+  "rights_reviewed_by": "reviewer-id",
+  "rights_reviewed_at": "2026-12-07T00:00:00Z",
+  "source_url": "https://example.org/source-record",
+  "source_citation": "Example institution, collection, shelfmark or stable identifier.",
+  "file_path": "census/1901-volume-01.pdf",
+  "torrent_file": "census/1901-volume-01.pdf.torrent",
+  "magnet_uri": "",
+  "notes": "Template only; not a real archive item."
+}
