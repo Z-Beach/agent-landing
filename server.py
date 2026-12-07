@@ -76,7 +76,14 @@ class AgentLandingHandler(SimpleHTTPRequestHandler):
             client_ip = self.client_address[0]
             user_agent = self.headers.get("User-Agent", "")
             # Skip gate for verification endpoints
-            if self.path not in ("/api/agent-verify", "/api/agent-gate-status"):
+            public_archive_paths = (
+                self.path.startswith("/api/archive/")
+                or self.path.split("?", 1)[0] in (
+                    "/archive.html", "/archive-index.json",
+                    "/archive-record.schema.json", "/llms-archive.txt"
+                )
+            )
+            if self.path not in ("/api/agent-verify", "/api/agent-gate-status") and not public_archive_paths:
                 status, data = AGENT_GATE.check(client_ip, user_agent, self.path)
                 if status == "challenge":
                     self.send_json({
@@ -91,6 +98,65 @@ class AgentLandingHandler(SimpleHTTPRequestHandler):
                     self.send_error(403, "Access denied: %s" % data)
                     return
         parsed = urlparse(self.path)
+        if parsed.path == "/api/archive/catalog":
+            from archive_catalog import load_catalog
+            self.send_json(load_catalog())
+            return
+        elif parsed.path == "/api/archive/search":
+            from archive_catalog import search_catalog
+            qs = parse_qs(parsed.query)
+            try:
+                offset = int(qs.get("offset", ["0"])[0])
+                limit = int(qs.get("limit", ["50"])[0])
+            except ValueError:
+                self.send_error(400, "offset and limit must be integers")
+                return
+            self.send_json(search_catalog(
+                query=qs.get("q", [""])[0],
+                fmt=qs.get("format", [""])[0],
+                subject=qs.get("subject", [""])[0],
+                offset=offset, limit=limit
+            ))
+            return
+        elif parsed.path.startswith("/api/archive/item/"):
+            from archive_catalog import get_record
+            record_id = parsed.path.split("/api/archive/item/", 1)[1].strip("/")
+            record = get_record(record_id)
+            if record:
+                self.send_json(record)
+            else:
+                self.send_error(404, "Archive record not found")
+            return
+        elif parsed.path.startswith("/api/archive/file/") or parsed.path.startswith("/api/archive/torrent/"):
+            from archive_catalog import get_record, resolve_record_file
+            is_torrent = parsed.path.startswith("/api/archive/torrent/")
+            prefix = "/api/archive/torrent/" if is_torrent else "/api/archive/file/"
+            record_id = parsed.path.split(prefix, 1)[1].strip("/")
+            record = get_record(record_id)
+            target = resolve_record_file(record, "torrent" if is_torrent else "file") if record else None
+            if not target:
+                self.send_error(404, "Archive file not found")
+                return
+            content_type = "application/x-bittorrent" if is_torrent else (record.get("mime_type") or "application/octet-stream")
+            filename = target.name.replace('"', "")
+            try:
+                size = target.stat().st_size
+                self.send_response(200)
+                self.send_header("Content-Type", content_type)
+                self.send_header("Content-Length", str(size))
+                self.send_header("Content-Disposition", 'attachment; filename="' + filename + '"')
+                self.send_header("X-Content-Type-Options", "nosniff")
+                self.send_header("Access-Control-Allow-Origin", "*")
+                self.end_headers()
+                with target.open("rb") as handle:
+                    while True:
+                        chunk = handle.read(1024 * 1024)
+                        if not chunk:
+                            break
+                        self.wfile.write(chunk)
+            except (OSError, BrokenPipeError):
+                pass
+            return
         if parsed.path == "/api/agent-gate-status":
             if AGENT_GATE_ENABLED and AGENT_GATE is not None:
                 self.send_json(AGENT_GATE.get_status())
