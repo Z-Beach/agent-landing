@@ -65,3 +65,12 @@ Next:
 6. Add host health reports and a private revenue ledger only after the archive is stable.
 
 **Source:** [2026-12-07 public-domain archive site scaffolding](../tier3-conversations/2026/12/2026-12-07-public-domain-archive-site.md).
+
+
+## Shared entrance and era-based classification (2026-12-07)
+
+The user raised a concern that two separate entrances for human and AI visitors could symbolically evoke segregated public entrances, despite practical reasons for different access mechanics. Record this as a design warning about symbolism and equal belonging, not as a claim of historical equivalence. The archive should have one shared front door and offer multiple access modes—visual browsing, JSON catalogue, APIs—from that common starting point. Different needs justify different accommodations, not different belonging.
+
+The user proposed an era-defined Dewey-style decimal listing, with tags and descriptions to improve sorting. A local, provisional taxonomy is documented in [archive-classification.md](../../../landing/archive-classification.md): three-digit era bucket plus two-digit subject bucket (example 600.30 = Industrial Age / Engineering and Technology). This is Dewey-inspired, not official Dewey. Regional chronology, uncertain dates, overlapping transitions, and multidisciplinary works must be represented without false precision. Use a primary code plus optional secondary classifications, flexible tags, and a concise description. Preserve original title/source wording and source dates separately from editorial or AI-normalized descriptions.
+
+Schema/indexer work adds era_code, era_label, classification, secondary_classifications, and tags while retaining subjects for compatibility. The same metadata should be searchable in the human catalogue and agent API.
