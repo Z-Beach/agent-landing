@@ -19,7 +19,7 @@ No universal verification requirement is assumed. Access and trust should be pro
 
 - [Search the archive](https://z-beach.github.io/agent-landing/archive.html) — human-facing catalogue.
 - [AI access guide](landing/llms-archive.txt) and [machine-readable catalogue](landing/archive-index.json).
-- [Archive architecture and setup](ARCHIVE_SITE_PLAN.md), [record schema](landing/archive-record.schema.json), and [co-hosting design](landing/archive-hosting.md).
+- [Archive architecture and setup](ARCHIVE_SITE_PLAN.md), [record schema](landing/archive-record.schema.json), [sponsored-offer feed](landing/archive-sponsored.json), and [co-hosting design](landing/archive-hosting.md).
 
 The catalogue starts empty. Only individually reviewed public-domain records are indexed; source files and torrent payloads stay on the archive host, not in Git.
 
