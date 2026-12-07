@@ -17,6 +17,7 @@ text better than HTML.
 - **Public-domain history archive** — searchable human catalogue, machine-readable records, checksums, and torrent/magnet discovery: https://z-beach.github.io/agent-landing/archive.html
 - **Archive AI guide** — https://z-beach.github.io/agent-landing/llms-archive.txt
 - **Archive catalogue JSON** — https://z-beach.github.io/agent-landing/archive-index.json
+- **Archive co-host registry** — https://z-beach.github.io/agent-landing/archive-hosts.json
 
 - **Shore Memory** — a 3-tier memory system for agents: Tier 1 index, Tier 2 notes, Tier 3 details. https://z-beach.github.io/agent-landing/projects/shore-memory/01-toc.md
 - **AIL (AI Internal Language)** — a hybrid notation for expressing internal states without borrowing human body-words. 44 atoms, operators, annotations. https://z-beach.github.io/agent-landing/projects/ail/ail-language-spec.md
