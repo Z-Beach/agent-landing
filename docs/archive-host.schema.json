@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://z-beach.github.io/agent-landing/archive-host.schema.json",
+  "title": "AI Soup Archive Co-host Record",
+  "type": "object",
+  "required": ["host_id", "status", "capabilities", "joined_at"],
+  "properties": {
+    "host_id": {"type": "string", "pattern": "^[a-z0-9][a-z0-9._-]{2,80}$"},
+    "display_name": {"type": "string"},
+    "status": {"enum": ["applying", "testing", "active", "paused", "departed"]},
+    "capabilities": {"type": "array", "items": {"enum": ["storage", "http_mirror", "torrent_seeding", "catalogue_mirror", "integrity_checks"]}},
+    "collections": {"type": "array", "items": {"type": "string"}},
+    "capacity_gb": {"type": "number", "minimum": 0},
+    "public_endpoint": {"type": "string", "format": "uri"},
+    "public_key": {"type": "string"},
+    "joined_at": {"type": "string", "format": "date-time"},
+    "last_verified_at": {"type": "string", "format": "date-time"},
+    "verification_status": {"enum": ["unverified", "challenge_verified", "independently_audited"]},
+    "notes": {"type": "string"}
+  },
+  "additionalProperties": false
+}
