@@ -62,3 +62,8 @@ These preserve durable project context when an exact conversation date or transc
 ## Additional December record
 
 - [2026-12-06 — Fermi paradox, alien body plans, and civilization detectability](2026/12/2026-12-06-fermi-body-plans.md) — morphology, sensory ecology, non-expansion, post-biological descendants, signal recognition, and temporal mismatch; PARTIAL_RECORD.
+
+
+## Additional December record
+
+- [2026-12-06 — Snowflake CPU topology and free simulation tools](2026/12/2026-12-06-snowflake-cpu-topology.md) — free/open-source NoC simulator shortlist, custom topology requirements, and staged comparison plan; PARTIAL_RECORD.
