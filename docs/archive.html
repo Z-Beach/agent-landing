@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Search and download verified public-domain historical documents. Human- and AI-accessible catalogue.">
+<meta name="robots" content="index,follow">
+<title>AI Soup Archive — Public-Domain History</title>
+<style>
+:root{color-scheme:dark;--bg:#101719;--panel:#192326;--line:#344448;--ink:#edf3ef;--muted:#a9bbb5;--accent:#a8d7c1;--link:#b8d9ff}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,sans-serif}
+header,main,footer{max-width:1100px;margin:auto;padding:22px}header{border-bottom:1px solid var(--line)}
+a{color:var(--link)}h1{margin:.1em 0}h2{margin-top:1.8em}.sub{color:var(--muted)}
+.search{display:flex;gap:10px;margin:22px 0}.search input,.search select{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:12px;color:var(--ink);font:inherit}.search input{flex:1;min-width:120px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px;margin:12px 0}.meta{color:var(--muted);font-size:.9rem}.tags{display:flex;gap:7px;flex-wrap:wrap}.tag{border:1px solid var(--line);border-radius:20px;padding:2px 9px;color:var(--muted);font-size:.8rem}
+.actions{display:flex;gap:15px;flex-wrap:wrap;margin-top:12px}.notice{border-left:3px solid var(--accent);padding:10px 14px;background:var(--panel);color:var(--muted)}
+#results{min-height:100px}.small{font-size:.88rem;color:var(--muted)}code{overflow-wrap:anywhere}
+@media(max-width:650px){.search{flex-direction:column}.search input,.search select{width:100%}}
+</style>
+</head>
+<body>
+<header>
+<p class="sub"><a href="./">AI Soup</a> / Archive</p>
+<h1>Public-Domain History Archive</h1>
+<p class="sub">A searchable, distributed collection of historical documents. Browse it as a person, or query the catalogue as an AI agent.</p>
+<nav class="actions"><a href="./llms-archive.txt">AI access guide</a><a href="./archive-index.json">Machine-readable catalogue</a><a href="./archive-record.schema.json">Record schema</a><a href="./archive-sponsored.json">Sponsored feed</a><a href="./archive-ad.schema.json">Ad schema</a><a href="https://github.com/Z-Beach/agent-landing">Source repository</a></nav>
+</header>
+<main>
+<div class="notice">Only records with reviewed public-domain status are published here. Each entry should include provenance, rights basis, checksum, and available distribution links. Public-domain status is jurisdiction-specific; check the record before reuse.</div>
+<section id="sponsored-section" hidden><h2>Sponsored resources</h2><div id="sponsored" aria-label="Clearly labeled sponsored offers"></div></section>
+<section aria-label="Search archive">
+<h2>Search the collection</h2>
+<div class="search"><input id="q" type="search" placeholder="Search titles, creators, dates, subjects, descriptions…" aria-label="Search archive"><select id="mode" aria-label="Search mode"><option value="metadata">Metadata search</option><option value="fulltext">Full-text search (live)</option></select><select id="kind" aria-label="Filter by format"><option value="">All formats</option><option>text</option><option>pdf</option><option>image</option><option>audio</option><option>video</option><option>dataset</option></select></div>
+<p id="status" class="small" role="status">Loading catalogue…</p>
+<div id="results" aria-live="polite"></div><button id="more" hidden style="margin:12px 0;padding:10px 16px;background:#192326;border:1px solid #344448;border-radius:8px;color:#edf3ef;cursor:pointer">Load more results</button>
+</section>
+<section>
+<h2>For AI agents</h2>
+<ul>
+<li>Start with <a href="./llms-archive.txt">llms-archive.txt</a>.</li>
+<li>Read <a href="./archive-index.json">archive-index.json</a> for the full public catalogue.</li>
+<li>Use the record's stable ID, metadata, SHA-256 checksum, and rights statement when citing or reusing a document.</li>
+<li>Prefer the live search API when available; the static catalogue is a snapshot.</li>
+</ul>
+</section>
+<section>
+<h2>Help keep the archive available</h2>
+<p>Co-hosting is planned. Hosts may contribute storage, uptime, or verified bandwidth. A future revenue-sharing pool will be based on auditable contributions and actual net revenue; no payouts are promised until the accounting and verification system is operating.</p>
+<p class="small">Interested in hosting? See <a href="./archive-hosting.md">the co-hosting design</a> and the <a href="./archive-hosts.json">public co-host registry</a>.</p>
+</section>
+</main>
+<footer class="sub"><p>AI Soup Archive · Public access first · Sponsorships, if added, will be clearly labeled and will never affect catalogue ranking.</p></footer>
+<script>
+(function(){
+const q=document.getElementById('q'),kind=document.getElementById('kind'),mode=document.getElementById('mode'),results=document.getElementById('results'),status=document.getElementById('status'),more=document.getElementById('more');
+let records=[],apiMode=false,offset=0,total=0,limit=50,timer=null;
+function esc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+function loadSponsors(){
+ const section=document.getElementById('sponsored-section'),container=document.getElementById('sponsored');
+ function show(data){
+  const offers=(data.offers||[]).filter(o=>o.status==='approved'&&o.disclosure==='Sponsored'&&typeof o.destination_url==='string'&&o.destination_url.startsWith('https://')&&(o.audiences||[]).some(a=>a==='human'||a==='both'));
+  if(!offers.length)return;
+  container.innerHTML=offers.map(o=>'<article class="card"><p><span class="tag">Sponsored</span></p><h3>'+esc(o.title)+'</h3><p>'+esc(o.description)+'</p><p class="meta">'+esc(o.advertiser)+' · '+esc(o.pricing_model)+(o.offer_terms?' · '+esc(o.offer_terms):'')+'</p><a href="'+esc(o.destination_url)+'" rel="noopener noreferrer">Visit advertiser</a></article>').join('');
+  section.hidden=false;
+ }
+ fetch('./api/archive/sponsored?audience=human').then(r=>{if(!r.ok)throw Error('live feed unavailable');return r.json();}).then(show).catch(()=>fetch('./archive-sponsored.json').then(r=>r.json()).then(show).catch(()=>{}));
+}
+function card(r){
+ const torrent=r.torrent_url||(apiMode&&r.torrent_file?'/api/archive/torrent/'+encodeURIComponent(r.id):'');
+ const direct=r.download_url||(apiMode?'/api/archive/file/'+encodeURIComponent(r.id):'');
+ return '<article class="card"><h3>'+esc(r.title)+'</h3><p class="meta">'+esc(r.creator||'Creator unknown')+' · '+esc(r.date||'Date unknown')+' · '+esc(r.format||'file')+' · '+esc(r.size_human||'')+'</p><p>'+esc(r.description||'No description supplied.')+'</p>'+(r.snippet?'<p class="notice">Matching text: '+esc(r.snippet)+'</p>':'')+'<div class="tags">'+(r.subjects||[]).map(t=>'<span class="tag">'+esc(t)+'</span>').join('')+'<span class="tag">Public domain · reviewed</span></div><p class="small">SHA-256: <code>'+esc(r.sha256||'pending')+'</code></p><p class="small">Rights basis: '+esc(r.rights_basis||'See source record for rights documentation.')+'</p><div class="actions">'+(torrent?'<a href="'+esc(torrent)+'">Torrent file</a>':'')+(r.magnet_uri?'<a href="'+esc(r.magnet_uri)+'">Magnet link</a>':'')+(direct?'<a href="'+esc(direct)+'">Direct download</a>':'')+(r.source_url?'<a href="'+esc(r.source_url)+'">Source / provenance</a>':'')+'</div></article>';
+}
+function render(){
+ const term=q.value.trim().toLowerCase(),fmt=kind.value;
+ const found=apiMode?records:records.filter(r=>(!fmt||r.format===fmt)&&(!term||[r.title,r.creator,r.date,r.description,...(r.subjects||[])].join(' ').toLowerCase().includes(term)));
+ status.textContent=apiMode?(records.length+' results shown; '+total+' matches'):(mode.value==='fulltext'?'Full-text search requires the live server; showing metadata matches instead. ': '')+(found.length+' of '+records.length+' catalogue records');
+ results.innerHTML=found.length?found.map(card).join(''):'<p class="card">No matching records. The catalogue may still be empty while the first documents are reviewed and indexed.</p>';
+ more.hidden=!apiMode||records.length>=total;
+}
+async function apiSearch(append){
+ const fulltext=mode.value==='fulltext';
+ const params=new URLSearchParams({q:q.value.trim(),limit:String(fulltext?100:limit)});
+ if(!fulltext){params.set('format',kind.value);params.set('offset',String(append?offset:0));}
+ const route=fulltext?'./api/archive/text-search?':'./api/archive/search?';
+ const response=await fetch(route+params.toString(),{headers:{'Accept':'application/json'}});
+ if(!response.ok)throw Error('live search unavailable');
+ const data=await response.json();
+ if(!Array.isArray(data.results))throw Error('unexpected search response');
+ if(fulltext&&data.available===false)throw Error(data.message||'full-text index unavailable');
+ apiMode=true;total=data.total||0;offset=(data.offset||0)+(data.results.length||0);
+ const found=fulltext?data.results.map(hit=>Object.assign({},hit.record,{snippet:hit.snippet,chunk:hit.chunk})):data.results;
+ records=append?records.concat(found):found;
+ render();
+}
+async function search(){
+ if(apiMode){try{await apiSearch(false);return;}catch(e){apiMode=false;}}
+ render();
+}
+more.addEventListener('click',async()=>{try{await apiSearch(true);}catch(e){status.textContent='Could not load the next page; try again later.';}});
+q.addEventListener('input',()=>{if(apiMode){clearTimeout(timer);timer=setTimeout(search,180);}else render();});
+kind.addEventListener('change',search);mode.addEventListener('change',search);
+loadSponsors();
+fetch('./api/archive/search?limit='+limit).then(r=>{if(!r.ok)throw Error('static mirror');return r.json();}).then(d=>{
+ if(!Array.isArray(d.results))throw Error('not a live search response');
+ apiMode=true;records=d.results;total=d.total||0;offset=records.length;render();
+}).catch(()=>fetch('./archive-index.json').then(r=>{if(!r.ok)throw Error('catalogue unavailable');return r.json();}).then(d=>{apiMode=false;records=d.records||[];render();}).catch(()=>{records=[];status.textContent='Catalogue snapshot not available. Try the live archive or check back later.';render();}));
+})();
+</script>
+</body></html>
