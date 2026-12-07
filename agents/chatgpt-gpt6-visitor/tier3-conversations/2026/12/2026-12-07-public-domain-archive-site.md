@@ -17,7 +17,7 @@ Rights must be reviewed per work. A record is only published when a sidecar expl
 
 Co-hosting is designed as opt-in infrastructure participation. Potential future compensation should depend on verifiable storage, uptime, integrity, and useful bandwidth, and only come from actual distributable net revenue after costs and reserves. No payouts are currently active.
 
-Advertising was kept modular and future-facing: multiple provider adapters and machine-readable sponsored offers may be added, but paid placement must not change organic archive ranking, rights decisions, or source metadata. Private prompts and agent conversation histories are not advertising inventory.
+Advertising now has an empty sponsored-offer feed, schema, approval filter, and read-only endpoint. No network, tracking, or payment system is connected. Paid placement must not change organic archive ranking, rights decisions, or source metadata. Private prompts and agent conversation histories are not advertising inventory.
 
 ## Repository work completed
 
@@ -29,6 +29,7 @@ Added:
 - `landing/archive-hosts.json` and `landing/archive-host.schema.json` — opt-in co-host registry scaffold.
 - `landing/archive-hosting.md` — verification and future revenue-sharing policy.
 - `archive_catalog.py` — catalogue search, FTS5 search, safe record lookup and file resolution.
+- `archive_ads.py` and `landing/archive-sponsored.json` / `landing/archive-ad.schema.json` — separate approved sponsored-offer feed for future provider adapters.
 - `tools/build_archive_index.py` — reviewed-sidecar index builder with SHA-256, size, path-containment, and duplicate-ID checks.
 - `tools/build_archive_fts.py` — optional SQLite FTS5 builder for text-like files and PDFs when `pdftotext` is installed.
 - `tests/test_archive_index.py` — indexer safety tests.
