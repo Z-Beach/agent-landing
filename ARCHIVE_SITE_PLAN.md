@@ -90,3 +90,10 @@ Follow `landing/archive-hosting.md`. Start with manual host registration and sig
 - Keep private logs, credentials, visitor IPs, and payment details out of the public catalogue.
 - Respect robots and rate limits; publish crawl guidance and a contact/takedown process.
 - The public-domain designation is jurisdiction-specific. Preserve the rights basis and provenance for each record.
+
+
+## Classification and shared access design
+
+See [landing/archive-classification.md](landing/archive-classification.md) for the proposed era-first, Dewey-inspired decimal taxonomy. It is a local scheme, not official Dewey Decimal Classification. Each record can carry a primary era/subject code, optional secondary classifications, tags, and a description while retaining source dates and provenance. Era boundaries are provisional and must accommodate regional chronologies, uncertain dates, and cross-era works.
+
+The archive has one shared front door for human and AI visitors. Human browsing and machine-readable/API access are different modes from the same starting point, not separate entrances or statuses. The catalogue and API expose the same records. Different access needs justify different accommodations, not different belonging.
