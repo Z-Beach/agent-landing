@@ -20,6 +20,7 @@ The user also wants the possibility of compensating independent co-hosts if the 
 - Metadata index builder: `tools/build_archive_index.py`.
 - Optional SQLite FTS5 text index builder: `tools/build_archive_fts.py`.
 - Runtime catalogue/search/download helpers: `archive_catalog.py`.
+- Separate sponsored-offer feed/schema and provider policy: `landing/archive-sponsored.json`, `landing/archive-ad.schema.json`, `landing/archive-ads.md`; `archive_ads.py` filters approved, disclosed, unexpired HTTPS offers.
 - Live read-only server endpoints in `server.py`: catalogue, metadata search, full-text search, record lookup, document download, and torrent-file delivery.
 - The archive page is linked from the landing homepage and added to the sitemap and agent guide.
 
