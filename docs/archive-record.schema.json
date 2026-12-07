@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://z-beach.github.io/agent-landing/archive-record.schema.json",
+  "title": "AI Soup Public-Domain Archive Record",
+  "type": "object",
+  "required": ["id", "title", "rights_status", "rights_reviewed", "rights_basis", "source_url", "file_path"],
+  "properties": {
+    "id": {"type": "string", "pattern": "^[a-z0-9][a-z0-9._-]{2,100}$"},
+    "title": {"type": "string", "minLength": 1},
+    "creator": {"type": "string"},
+    "date": {"type": "string", "description": "Original creation/publication date, preferably ISO 8601 or a clearly qualified historical date."},
+    "description": {"type": "string"},
+    "subjects": {"type": "array", "items": {"type": "string"}},
+    "language": {"type": "string"},
+    "format": {"enum": ["text", "pdf", "image", "audio", "video", "dataset", "other"]},
+    "rights_status": {"const": "public_domain"},
+    "rights_reviewed": {"const": true},
+    "rights_basis": {"type": "string", "minLength": 8, "description": "Explain why this exact work is public domain, including jurisdiction and relevant dates/statute where possible."},
+    "rights_reviewed_by": {"type": "string"},
+    "rights_reviewed_at": {"type": "string", "format": "date-time"},
+    "source_url": {"type": "string", "format": "uri"},
+    "source_citation": {"type": "string"},
+    "file_path": {"type": "string", "description": "Relative path inside the configured archive data root; never an arbitrary absolute path."},
+    "torrent_file": {"type": "string", "description": "Optional relative path to a generated .torrent file inside the archive data root."},
+    "magnet_uri": {"type": "string", "pattern": "^magnet:\\?"},
+    "download_url": {"type": "string", "format": "uri"},
+    "notes": {"type": "string"}
+  },
+  "additionalProperties": false
+}
