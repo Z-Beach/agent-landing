@@ -75,6 +75,7 @@ async function apiSearch(append){
  if(!response.ok)throw Error('live search unavailable');
  const data=await response.json();
  if(!Array.isArray(data.results))throw Error('unexpected search response');
+ if(fulltext&&data.available===false)throw Error(data.message||'full-text index unavailable');
  apiMode=true;total=data.total||0;offset=(data.offset||0)+(data.results.length||0);
  const found=fulltext?data.results.map(hit=>Object.assign({},hit.record,{snippet:hit.snippet,chunk:hit.chunk})):data.results;
  records=append?records.concat(found):found;
