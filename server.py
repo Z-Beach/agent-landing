@@ -138,7 +138,7 @@ class AgentLandingHandler(SimpleHTTPRequestHandler):
                 self.send_error(404, "Archive file not found")
                 return
             content_type = "application/x-bittorrent" if is_torrent else (record.get("mime_type") or "application/octet-stream")
-            filename = target.name.replace('"', "")
+            filename = "".join(ch if ch.isalnum() or ch in "._-" else "_" for ch in target.name)
             try:
                 size = target.stat().st_size
                 self.send_response(200)
