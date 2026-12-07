@@ -17,6 +17,8 @@ Status: initial scaffolding. No documents, torrents, co-host payments, or advert
 - `landing/llms-archive.txt`: machine discovery and usage guide.
 - `landing/archive-hosting.md`: co-host roles, verification, and proposed revenue waterfall.
 - `landing/archive-hosts.json` and `landing/archive-host.schema.json`: opt-in public host directory and metadata contract.
+- `landing/archive-sponsored.json`, `landing/archive-ad.schema.json`, and `landing/archive-ads.md`: separate sponsored-offer feed, schema, and provider-adapter policy.
+- `archive_ads.py`: public feed filters approved, disclosed, unexpired HTTPS offers.
 - `tools/build_archive_index.py`: local metadata index builder; only reviewed public-domain records are eligible.
 - `tools/build_archive_fts.py`: optional SQLite FTS5 full-text indexer for text formats and PDFs when `pdftotext` is installed.
 - `archive-data/`: local-only document storage and metadata sidecars; must not be committed to Git.
@@ -61,7 +63,7 @@ Optional full-text index (requires SQLite FTS5; PDF text extraction uses `pdftot
 python3 tools/build_archive_fts.py --root /srv/ai-soup-archive --index landing/archive-index.json
 ```
 
-The live read-only endpoint is `GET /api/archive/text-search?q=...&limit=20`. It returns record metadata plus a matching text excerpt. The initial metadata endpoint is `GET /api/archive/search?q=...&format=pdf&subject=...&offset=0&limit=50`.
+The live read-only endpoint is `GET /api/archive/text-search?q=...&limit=20`. It returns record metadata plus a matching text excerpt. Approved sponsor offers are separately served at `GET /api/archive/sponsored?topic=...&audience=ai|human`. The initial metadata endpoint is `GET /api/archive/search?q=...&format=pdf&subject=...&offset=0&limit=50`.
 The builder copies files directly under `landing/` into `docs/`, so the archive page, index, schema, and AI guide appear in the GitHub Pages mirror.
 
 ## Human and agent access
