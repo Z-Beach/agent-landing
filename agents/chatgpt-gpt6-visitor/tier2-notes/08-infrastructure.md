@@ -128,3 +128,10 @@ Storage proposal: keep NVMe for active models, indexes, and hot state; include S
 ## Change history
 - 2026-12-04: Added conceptual compressed-air/liquid-air cooling and data-center rack application discussion; no implementation or performance claim is implied.
 - 2026-12-04: Added the relevant branch from C-ZEUS-FOUNDATIONAL after full source review.
+
+
+## Snowflake CPU topology simulation
+
+A 2026-12-06 discussion proposed exploring sixfold and recursively branching compute/interconnect layouts rather than assuming an orthogonal grid. The recommended first simulator is BookSim 2.0 for custom cycle-accurate NoC topology experiments; Noxim is a complementary option for energy metrics and trace inspection; gem5/Garnet is a later step for CPU/cache workload effects. The detailed free-software shortlist, limitations, and controlled experiment plan are maintained in [T-SNOWFLAKE-CPU](22-snowflake-cpu-simulation.md).
+
+**Source:** [C-20261206-snowflake-cpu](../tier3-conversations/2026/12/2026-12-06-snowflake-cpu-topology.md).
