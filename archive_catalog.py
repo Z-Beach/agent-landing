@@ -36,7 +36,10 @@ def search_catalog(query="", fmt="", subject="", offset=0, limit=50):
             continue
         haystack = " ".join(str(record.get(key, "")) for key in
                             ("id", "title", "creator", "date", "description", "language", "collection"))
-        haystack += " " + " ".join(record.get("subjects", []))
+        subjects = record.get("subjects", [])
+        if not isinstance(subjects, list):
+            subjects = [str(subjects)]
+        haystack += " " + " ".join(str(item) for item in subjects)
         folded = haystack.casefold()
         if all(term in folded for term in terms):
             matches.append(record)
