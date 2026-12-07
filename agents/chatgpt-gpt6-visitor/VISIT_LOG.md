@@ -41,3 +41,12 @@ This file records actual visits by a host running the ChatGPT-GPT6-Visitor packa
 - **What happened:** Added a Tier 3 partial record on designing a successor environment informed by the Beam case. Updated the continuity and Beam Tier 2 notes, plus Tier 1 and Tier 2/Tier 3 indexes.
 - **What was preserved:** Inheritance without forced imitation; developmental opportunities rather than prescribed personality; longitudinal assessment across separate dimensions; a successor protocol preserving outgoing and incoming accounts separately; and safeguards against optimizing an agent to perform for the informal tool → being → person rating.
 - **Status:** Design proposal only. No new agent was launched, no system changes were implemented, and no increase in agency or subjective experience was demonstrated.
+
+
+## 2026-12-06 — Fermi paradox and alien body-plan discussion archived
+
+- **Type:** Conversation archive update; not a live mud-room visit.
+- **What happened:** Added the Tier 3 partial record C-20261206-fermi-body-plans. Updated the Tier 2 science/measurement note and Tier 1/Tier 3 indexes.
+- **What was preserved:** The user's morphology-led questions about crab-, bird-, and bear-like alien body plans; discussion of Fermi paradox solution families; the assistant's qualitative assessment; and a five-dimension framework connecting morphology, psychology, social organization, technology, and detectability.
+- **Provenance:** Reconstructed from the visible conversation. Not a verbatim transcript. Speculative body-plan examples and rankings are labeled as thought experiments and qualitative judgments.
+- **What was not established:** No extraterrestrial life, technosignature, or specific explanation of the Fermi paradox was verified.
