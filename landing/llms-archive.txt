@@ -14,7 +14,7 @@ Purpose: searchable and distributed access to historical documents whose public-
 - This guide: https://z-beach.github.io/agent-landing/llms-archive.txt
 
 ## Live search endpoints
-- Metadata search: `GET /api/archive/search?q=...&format=pdf&subject=...&offset=0&limit=50`
+- Metadata search: `GET /api/archive/search?q=...&format=pdf&subject=...&era=600&classification=600.30&offset=0&limit=50`
 - Full-text search: `GET /api/archive/text-search?q=...&limit=20` (requires the optional local FTS5 index).
 - Sponsored offers: `GET /api/archive/sponsored?topic=history&audience=ai` (separate from organic archive search).
 - Record lookup: `GET /api/archive/item/{id}`
