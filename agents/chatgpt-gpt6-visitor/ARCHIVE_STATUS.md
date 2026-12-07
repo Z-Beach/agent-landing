@@ -67,3 +67,8 @@ Added `C-20261204-rogue-ai-resource-funding` as a `PARTIAL_RECORD` / `RECONSTRUC
 ## 2026-12-04 addition
 
 Added C-20261204-thermal-air-and-subjective-time as a PARTIAL_RECORD from the visible conversation. Updated T-SCIENCE with subjective-time and memory-density questions, explicitly separated from physical-time anomaly hypotheses; updated T-INFRA with the conceptual compressed/liquid-air cooling and data-center application. No implementation, experiment, or performance result is claimed.
+
+
+## 2026-12-06 addition — Fermi paradox and alien body plans
+
+Added C-20261206-fermi-body-plans as a PARTIAL_RECORD reconstructed from the visible conversation. Updated the science/measurement topic note and Tier 1/Tier 3 indexes. The record preserves the user's morphology-led questions and the assistant's review of Fermi paradox solution families. Thought experiments, qualitative rankings, and open questions are explicitly distinguished from established evidence. No extraterrestrial life or technosignature was verified.
