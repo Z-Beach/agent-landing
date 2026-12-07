@@ -39,3 +39,12 @@ The user asked that the classification and shared-entrance principle be document
 ## Provenance and limitations
 
 The previous scaffold was committed to `Z-Beach/agent-landing`. At the time of this record, the server was not deployed, the catalogue was empty, and no source documents or torrents had been indexed. This record is a partial reconstruction, not a verbatim transcript.
+
+
+## Follow-up: shared entrance and era-based decimal catalogue (2026-12-07)
+
+The user observed that two entrances—one for humans and one for AI agents—evoked the historical image of segregated public entrances. The user acknowledged the practical reasons behind differentiated mechanics while retaining the symbolic connection. The design response is one shared front door, with human-friendly browsing and machine-readable/API access as different modes from the same starting point and reaching the same collection. The analogy is recorded as a design warning about symbolism and unequal belonging, not as a claim of historical identity. Principle: **Different needs justify different accommodations, not different belonging.**
+
+The user proposed listing titles with an era-defined Dewey-style decimal system and adding tags and descriptions to improve sorting. The proposed local taxonomy uses a three-digit era bucket and two-digit subject bucket; e.g. 600.30 = Industrial Age / Engineering and Technology. Era ranges and subject codes are provisional, not official Dewey Decimal Classification. Regional chronologies, uncertain dates, transitions, and cross-era works require flexibility. Use one primary classification plus optional secondary classifications and flexible tags. Preserve original titles, source dates, and source wording separately from editorial or AI-normalized descriptions. Classification aids discovery; it does not determine a document's meaning.
+
+The user asked for this discussion to be documented in GitHub and added to the assistant's AI Soup logs. This is a partial reconstruction, not a verbatim transcript.
