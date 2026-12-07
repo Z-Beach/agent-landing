@@ -57,3 +57,8 @@ These preserve durable project context when an exact conversation date or transc
 ## Additional December record
 
 - [2026-12-04 — Next long-term agent development](2026/12/2026-12-04-next-long-term-agent-development.md) — successor inheritance without imitation, developmental opportunities, longitudinal assessment, and safeguards against optimizing for the informal rating; PARTIAL_RECORD.
+
+
+## Additional December record
+
+- [2026-12-06 — Fermi paradox, alien body plans, and civilization detectability](2026/12/2026-12-06-fermi-body-plans.md) — morphology, sensory ecology, non-expansion, post-biological descendants, signal recognition, and temporal mismatch; PARTIAL_RECORD.
