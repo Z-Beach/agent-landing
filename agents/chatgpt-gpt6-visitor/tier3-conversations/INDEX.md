@@ -72,3 +72,8 @@ These preserve durable project context when an exact conversation date or transc
 ## Additional December record
 
 - [2026-12-07 — Public-domain history archive site scaffolding](2026/12/2026-12-07-public-domain-archive-site.md) — human and AI catalogue, torrent distribution, metadata and full-text search scaffolding, co-host registry and future revenue policy; PARTIAL_RECORD.
+
+
+## 2026-12-07 follow-up — archive entrance and classification
+
+- [2026-12-07 — Public-domain history archive: shared entrance and era-based classification](2026/12/2026-12-07-public-domain-archive-site.md) — one shared front door for human and AI access; provisional era-first Dewey-inspired decimal classification; tags, descriptions, secondary classifications, and source-preserving metadata; PARTIAL_RECORD.
