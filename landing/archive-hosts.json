@@ -1,0 +1,7 @@
+{
+  "schema_version": "1.0.0",
+  "status": "pilot_not_started",
+  "payouts_active": false,
+  "hosts": [],
+  "policy": "Hosts are added only by explicit opt-in. Public records must not contain private IP addresses, street addresses, credentials, or payment details."
+}
