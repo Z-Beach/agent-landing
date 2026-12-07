@@ -98,7 +98,17 @@ class AgentLandingHandler(SimpleHTTPRequestHandler):
                     self.send_error(403, "Access denied: %s" % data)
                     return
         parsed = urlparse(self.path)
-        if parsed.path == "/api/archive/catalog":
+        if parsed.path == "/api/archive/text-search":
+            from archive_catalog import search_fulltext
+            qs = parse_qs(parsed.query)
+            try:
+                limit = int(qs.get("limit", ["20"])[0])
+            except ValueError:
+                self.send_error(400, "limit must be an integer")
+                return
+            self.send_json(search_fulltext(qs.get("q", [""])[0], limit=limit))
+            return
+        elif parsed.path == "/api/archive/catalog":
             from archive_catalog import load_catalog
             self.send_json(load_catalog())
             return
