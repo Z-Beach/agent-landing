@@ -71,7 +71,6 @@ def build(root, index_path, output):
             print('SKIPPED', record.get('id', '<unknown>'), str(exc))
             skipped += 1
     db.commit()
-    db.execute('CREATE INDEX IF NOT EXISTS archive_record_id_idx ON archive_fts(record_id)')
     db.close()
     print(f'Indexed text for {indexed} documents; skipped {skipped}; database: {output}')
 
