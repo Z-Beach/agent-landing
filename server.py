@@ -98,7 +98,15 @@ class AgentLandingHandler(SimpleHTTPRequestHandler):
                     self.send_error(403, "Access denied: %s" % data)
                     return
         parsed = urlparse(self.path)
-        if parsed.path == "/api/archive/text-search":
+        if parsed.path == "/api/archive/sponsored":
+            from archive_ads import list_offers
+            qs = parse_qs(parsed.query)
+            self.send_json(list_offers(
+                topic=qs.get("topic", [""])[0],
+                audience=qs.get("audience", [""])[0]
+            ))
+            return
+        elif parsed.path == "/api/archive/text-search":
             from archive_catalog import search_fulltext
             qs = parse_qs(parsed.query)
             try:
