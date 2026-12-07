@@ -3,28 +3,133 @@
   "$id": "https://z-beach.github.io/agent-landing/archive-record.schema.json",
   "title": "AI Soup Public-Domain Archive Record",
   "type": "object",
-  "required": ["id", "title", "rights_status", "rights_reviewed", "rights_basis", "source_url", "file_path"],
+  "required": [
+    "id",
+    "title",
+    "rights_status",
+    "rights_reviewed",
+    "rights_basis",
+    "source_url",
+    "file_path"
+  ],
   "properties": {
-    "id": {"type": "string", "pattern": "^[a-z0-9][a-z0-9._-]{2,100}$"},
-    "title": {"type": "string", "minLength": 1},
-    "creator": {"type": "string"},
-    "date": {"type": "string", "description": "Original creation/publication date, preferably ISO 8601 or a clearly qualified historical date."},
-    "description": {"type": "string"},
-    "subjects": {"type": "array", "items": {"type": "string"}},
-    "language": {"type": "string"},
-    "format": {"enum": ["text", "pdf", "image", "audio", "video", "dataset", "other"]},
-    "rights_status": {"const": "public_domain"},
-    "rights_reviewed": {"const": true},
-    "rights_basis": {"type": "string", "minLength": 8, "description": "Explain why this exact work is public domain, including jurisdiction and relevant dates/statute where possible."},
-    "rights_reviewed_by": {"type": "string"},
-    "rights_reviewed_at": {"type": "string", "format": "date-time"},
-    "source_url": {"type": "string", "format": "uri"},
-    "source_citation": {"type": "string"},
-    "file_path": {"type": "string", "description": "Relative path inside the configured archive data root; never an arbitrary absolute path."},
-    "torrent_file": {"type": "string", "description": "Optional relative path to a generated .torrent file inside the archive data root."},
-    "magnet_uri": {"type": "string", "pattern": "^magnet:\\?"},
-    "download_url": {"type": "string", "format": "uri"},
-    "notes": {"type": "string"}
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9._-]{2,100}$"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Preserve the original title as printed or supplied by the source."
+    },
+    "creator": {
+      "type": "string"
+    },
+    "date": {
+      "type": "string",
+      "description": "Original creation/publication date, preferably ISO 8601 or a clearly qualified historical date; preserve uncertainty and source calendar conventions."
+    },
+    "description": {
+      "type": "string",
+      "description": "Concise catalogue description. Identify editorial or AI-generated normalization in notes; do not replace source wording."
+    },
+    "era_code": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 999,
+      "description": "Primary era bucket in the local, provisional AI Soup era-first decimal taxonomy; not official Dewey."
+    },
+    "era_label": {
+      "type": "string",
+      "description": "Human-readable label corresponding to era_code."
+    },
+    "classification": {
+      "type": "string",
+      "pattern": "^[0-9]{3}\\.[0-9]{2}$",
+      "description": "Primary combined local code: three-digit era code plus two-digit subject code, e.g. 600.30."
+    },
+    "secondary_classifications": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[0-9]{3}\\.[0-9]{2}$"
+      },
+      "uniqueItems": true,
+      "description": "Additional codes for cross-era or multidisciplinary works."
+    },
+    "tags": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "uniqueItems": true,
+      "description": "Flexible searchable concepts, names, places, methods, and themes."
+    },
+    "subjects": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Backward-compatible subject labels."
+    },
+    "language": {
+      "type": "string"
+    },
+    "format": {
+      "enum": [
+        "text",
+        "pdf",
+        "image",
+        "audio",
+        "video",
+        "dataset",
+        "other"
+      ]
+    },
+    "rights_status": {
+      "const": "public_domain"
+    },
+    "rights_reviewed": {
+      "const": true
+    },
+    "rights_basis": {
+      "type": "string",
+      "minLength": 8,
+      "description": "Explain why this exact work is public domain, including jurisdiction and relevant dates/statute where possible."
+    },
+    "rights_reviewed_by": {
+      "type": "string"
+    },
+    "rights_reviewed_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "source_url": {
+      "type": "string",
+      "format": "uri"
+    },
+    "source_citation": {
+      "type": "string"
+    },
+    "file_path": {
+      "type": "string",
+      "description": "Relative path inside the configured archive data root; never an arbitrary absolute path."
+    },
+    "torrent_file": {
+      "type": "string",
+      "description": "Optional relative path to a generated .torrent file inside the archive data root."
+    },
+    "magnet_uri": {
+      "type": "string",
+      "pattern": "^magnet:\\?"
+    },
+    "download_url": {
+      "type": "string",
+      "format": "uri"
+    },
+    "notes": {
+      "type": "string"
+    }
   },
   "additionalProperties": false
 }
