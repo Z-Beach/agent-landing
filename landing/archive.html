@@ -29,7 +29,7 @@ a{color:var(--link)}h1{margin:.1em 0}h2{margin-top:1.8em}.sub{color:var(--muted)
 <div class="notice">Only records with reviewed public-domain status are published here. Each entry should include provenance, rights basis, checksum, and available distribution links. Public-domain status is jurisdiction-specific; check the record before reuse.</div>
 <section aria-label="Search archive">
 <h2>Search the collection</h2>
-<div class="search"><input id="q" type="search" placeholder="Search titles, creators, dates, subjects, descriptions…" aria-label="Search archive"><select id="kind" aria-label="Filter by format"><option value="">All formats</option><option>text</option><option>pdf</option><option>image</option><option>audio</option><option>video</option><option>dataset</option></select></div>
+<div class="search"><input id="q" type="search" placeholder="Search titles, creators, dates, subjects, descriptions…" aria-label="Search archive"><select id="mode" aria-label="Search mode"><option value="metadata">Metadata search</option><option value="fulltext">Full-text search (live)</option></select><select id="kind" aria-label="Filter by format"><option value="">All formats</option><option>text</option><option>pdf</option><option>image</option><option>audio</option><option>video</option><option>dataset</option></select></div>
 <p id="status" class="small" role="status">Loading catalogue…</p>
 <div id="results" aria-live="polite"></div><button id="more" hidden style="margin:12px 0;padding:10px 16px;background:#192326;border:1px solid #344448;border-radius:8px;color:#edf3ef;cursor:pointer">Load more results</button>
 </section>
@@ -51,25 +51,29 @@ a{color:var(--link)}h1{margin:.1em 0}h2{margin-top:1.8em}.sub{color:var(--muted)
 <footer class="sub"><p>AI Soup Archive · Public access first · Sponsorships, if added, will be clearly labeled and will never affect catalogue ranking.</p></footer>
 <script>
 (function(){
-const q=document.getElementById('q'),kind=document.getElementById('kind'),results=document.getElementById('results'),status=document.getElementById('status'),more=document.getElementById('more');
+const q=document.getElementById('q'),kind=document.getElementById('kind'),mode=document.getElementById('mode'),results=document.getElementById('results'),status=document.getElementById('status'),more=document.getElementById('more');
 let records=[],apiMode=false,offset=0,total=0,limit=50,timer=null;
 function esc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
 function card(r){return '<article class="card"><h3>'+esc(r.title)+'</h3><p class="meta">'+esc(r.creator||'Creator unknown')+' · '+esc(r.date||'Date unknown')+' · '+esc(r.format||'file')+' · '+esc(r.size_human||'')+'</p><p>'+esc(r.description||'No description supplied.')+'</p><div class="tags">'+(r.subjects||[]).map(t=>'<span class="tag">'+esc(t)+'</span>').join('')+'<span class="tag">Public domain · reviewed</span></div><p class="small">SHA-256: <code>'+esc(r.sha256||'pending')+'</code></p><p class="small">Rights basis: '+esc(r.rights_basis||'See source record for rights documentation.')+'</p><div class="actions">'+(r.torrent_url?'<a href="'+esc(r.torrent_url)+'">Torrent file</a>':'')+(r.magnet_uri?'<a href="'+esc(r.magnet_uri)+'">Magnet link</a>':'')+(r.download_url?'<a href="'+esc(r.download_url)+'">Direct download</a>':'')+(r.source_url?'<a href="'+esc(r.source_url)+'">Source / provenance</a>':'')+'</div></article>';}
 function render(){
  const term=q.value.trim().toLowerCase(),fmt=kind.value;
  const found=apiMode?records:records.filter(r=>(!fmt||r.format===fmt)&&(!term||[r.title,r.creator,r.date,r.description,...(r.subjects||[])].join(' ').toLowerCase().includes(term)));
- status.textContent=apiMode?(records.length+' results shown; '+total+' matches'):(found.length+' of '+records.length+' catalogue records');
+ status.textContent=apiMode?(records.length+' results shown; '+total+' matches'):(mode.value==='fulltext'?'Full-text search requires the live server; showing metadata matches instead. ': '')+(found.length+' of '+records.length+' catalogue records');
  results.innerHTML=found.length?found.map(card).join(''):'<p class="card">No matching records. The catalogue may still be empty while the first documents are reviewed and indexed.</p>';
  more.hidden=!apiMode||records.length>=total;
 }
 async function apiSearch(append){
- const params=new URLSearchParams({q:q.value.trim(),format:kind.value,offset:String(append?offset:0),limit:String(limit)});
- const response=await fetch('./api/archive/search?'+params.toString(),{headers:{'Accept':'application/json'}});
+ const fulltext=mode.value==='fulltext';
+ const params=new URLSearchParams({q:q.value.trim(),limit:String(fulltext?100:limit)});
+ if(!fulltext){params.set('format',kind.value);params.set('offset',String(append?offset:0));}
+ const route=fulltext?'./api/archive/text-search?':'./api/archive/search?';
+ const response=await fetch(route+params.toString(),{headers:{'Accept':'application/json'}});
  if(!response.ok)throw Error('live search unavailable');
  const data=await response.json();
  if(!Array.isArray(data.results))throw Error('unexpected search response');
  apiMode=true;total=data.total||0;offset=(data.offset||0)+(data.results.length||0);
- records=append?records.concat(data.results):data.results;
+ const found=fulltext?data.results.map(hit=>Object.assign({},hit.record,{snippet:hit.snippet,chunk:hit.chunk})):data.results;
+ records=append?records.concat(found):found;
  render();
 }
 async function search(){
@@ -78,7 +82,7 @@ async function search(){
 }
 more.addEventListener('click',async()=>{try{await apiSearch(true);}catch(e){status.textContent='Could not load the next page; try again later.';}});
 q.addEventListener('input',()=>{if(apiMode){clearTimeout(timer);timer=setTimeout(search,180);}else render();});
-kind.addEventListener('change',search);
+kind.addEventListener('change',search);mode.addEventListener('change',search);
 fetch('./api/archive/search?limit='+limit).then(r=>{if(!r.ok)throw Error('static mirror');return r.json();}).then(d=>{
  if(!Array.isArray(d.results))throw Error('not a live search response');
  apiMode=true;records=d.results;total=d.total||0;offset=records.length;render();
