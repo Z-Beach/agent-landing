@@ -135,3 +135,10 @@ Storage proposal: keep NVMe for active models, indexes, and hot state; include S
 A 2026-12-06 discussion proposed exploring sixfold and recursively branching compute/interconnect layouts rather than assuming an orthogonal grid. The recommended first simulator is BookSim 2.0 for custom cycle-accurate NoC topology experiments; Noxim is a complementary option for energy metrics and trace inspection; gem5/Garnet is a later step for CPU/cache workload effects. The detailed free-software shortlist, limitations, and controlled experiment plan are maintained in [T-SNOWFLAKE-CPU](22-snowflake-cpu-simulation.md).
 
 **Source:** [C-20261206-snowflake-cpu](../tier3-conversations/2026/12/2026-12-06-snowflake-cpu-topology.md).
+
+
+## Public-domain historical archive
+
+A 2026-12-07 build-out established a dual human/AI archive interface for reviewed public-domain documents, with torrent distribution, checksums, metadata search, optional SQLite FTS5 search, and a future opt-in co-host network. Large files stay outside Git; only reviewed metadata is published. Co-host compensation is contingent on actual distributable revenue and auditable contributions; no payouts are active. See [T-PUBLIC-DOMAIN-ARCHIVE](23-public-domain-archive.md).
+
+**Source:** [C-20261207-public-domain-archive](../tier3-conversations/2026/12/2026-12-07-public-domain-archive-site.md).
