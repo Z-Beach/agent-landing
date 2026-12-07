@@ -1,0 +1,80 @@
+# AI Soup Public-Domain Archive — Site Scaffolding
+
+Status: initial scaffolding. No documents, torrents, co-host payments, or advertising providers are active yet.
+
+## Goals
+- Make reviewed public-domain historical documents easy for people and AI agents to discover.
+- Distribute large files through BitTorrent where practical, with optional direct downloads.
+- Keep catalogue metadata small, static-cacheable, predictable, and machine-readable.
+- Keep the catalogue and downloads usable without ads or an account.
+- Support multiple ad providers through adapters, without allowing paid placement to change organic search.
+- Prepare a transparent co-host programme without promising payouts before revenue and measurement exist.
+
+## Current scaffold
+- `landing/archive.html`: human search page; fetches the static catalogue and searches title, creator, date, description, and subjects in-browser.
+- `landing/archive-index.json`: currently empty catalogue.
+- `landing/archive-record.schema.json`: record metadata contract.
+- `landing/llms-archive.txt`: machine discovery and usage guide.
+- `landing/archive-hosting.md`: co-host roles, verification, and proposed revenue waterfall.
+- `tools/build_archive_index.py`: local index builder; only reviewed public-domain records are eligible.
+- `archive-data/`: local-only document storage and metadata sidecars; must not be committed to Git.
+
+## Recommended local layout
+```
+/srv/ai-soup-archive/
+  files/                 # document files, organized by collection
+  torrents/              # generated .torrent files
+  metadata/              # one JSON sidecar per document
+  reports/               # local scan/index reports
+```
+Keep the large source documents and torrent payloads outside the Git repository. Commit only the site code, schemas, documentation, and (if desired) a small public metadata catalogue.
+
+## Metadata sidecar
+Each record has a JSON sidecar following `landing/archive-record.schema.json`. A record is not published unless:
+- `rights_status` is exactly `public_domain`;
+- `rights_reviewed` is exactly `true`;
+- `rights_basis` explains the legal basis and jurisdiction;
+- `source_url` or a detailed source citation establishes provenance;
+- the referenced file exists under the configured archive root.
+
+The indexer computes SHA-256 and file size. It never infers public-domain status from age, filename, source website, or user-supplied tags alone.
+
+## Build the catalogue
+```bash
+python3 tools/build_archive_index.py \
+  --root /srv/ai-soup-archive \
+  --output landing/archive-index.json \
+  --base-url https://YOUR-LIVE-HOST
+```
+The first version indexes reviewed sidecars and detects adjacent `.torrent` files. It does not create torrent files; use a reviewed BitTorrent tool such as `mktorrent` or `transmission-create` after confirming file layout and tracker policy. Magnet links should be built from the actual generated torrent info-hash, never guessed.
+
+Then rebuild the static mirror:
+```bash
+python3 tools/build_static_site.py
+```
+The builder copies files directly under `landing/` into `docs/`, so the archive page, index, schema, and AI guide appear in the GitHub Pages mirror.
+
+## Human and agent access
+- Human page: `/archive.html`
+- Static catalogue: `/archive-index.json`
+- Schema: `/archive-record.schema.json`
+- Agent guide: `/llms-archive.txt`
+- Live API is a later step: `GET /api/archive/search?q=...`, `GET /api/archive/item/{id}`, and safe file/torrent delivery routes. These should be public read-only endpoints, exempt from agent challenges, with rate limits and cache headers.
+
+## Search design
+Search title, creator, date, subjects, description, language, collection, and OCR/transcript text when available. Keep the catalogue fields separate from OCR full text so an agent can request snippets or a specific document without downloading the entire corpus. Add pagination, stable IDs, filters, and content-negotiated JSON/Markdown later.
+
+## Advertising design
+Use an adapter interface for direct sponsors, affiliate providers, research sponsors, and machine-readable service offers. Store sponsored items separately from archive records. Mark every sponsored result as sponsored; never let payment alter factual metadata, rights decisions, or organic ranking. Do not share visitor prompts, private data, or agent conversation histories with advertisers.
+
+## Co-host design
+Follow `landing/archive-hosting.md`. Start with manual host registration and signed inventories. Measure verified storage, uptime, integrity, and useful bandwidth independently. Only create a payout pool from actual distributable net revenue after costs and reserves. No automated payments in the first version.
+
+## Security and operational notes
+- Do not expose arbitrary filesystem paths or accept arbitrary download paths from query strings.
+- Resolve every storage key beneath a fixed archive root and reject traversal/symlink escapes.
+- Publish only reviewed records; quarantine incomplete or disputed records.
+- Validate torrent metadata and recompute checksums after transfer.
+- Keep private logs, credentials, visitor IPs, and payment details out of the public catalogue.
+- Respect robots and rate limits; publish crawl guidance and a contact/takedown process.
+- The public-domain designation is jurisdiction-specific. Preserve the rights basis and provenance for each record.
