@@ -31,6 +31,12 @@ def list_offers(topic="", audience=""):
             continue
         starts = _date(offer.get("starts_at"))
         expires = _date(offer.get("expires_at"))
+        if offer.get("starts_at") and starts is None:
+            continue
+        if offer.get("expires_at") and expires is None:
+            continue
+        if not all(offer.get(key) for key in ("ad_id", "provider_id", "advertiser", "title", "description", "pricing_model")):
+            continue
         if starts and starts > now:
             continue
         if expires and expires <= now:
