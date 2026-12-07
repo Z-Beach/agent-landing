@@ -88,7 +88,7 @@ def build(root: Path, base_url: str):
                 "rights_reviewed_at": data.get("rights_reviewed_at", ""),
                 "source_url": data["source_url"], "source_citation": data.get("source_citation", ""),
                 "file_path": rel_file,
-                "download_url": data.get("download_url", ""),
+                "download_url": data.get("download_url") or (base_url.rstrip("/") + "/api/archive/file/" + data["id"] if base_url else ""),
                 "torrent_url": "", "magnet_uri": data.get("magnet_uri", ""),
                 "collection": data.get("collection", ""),
             }
