@@ -55,6 +55,7 @@ def human_size(size: int) -> str:
 
 def build(root: Path, base_url: str):
     records, rejected = [], []
+    seen_ids = set()
     metadata_dir = root / "metadata"
     if not metadata_dir.exists():
         return records, ["No metadata directory found: " + str(metadata_dir)]
@@ -101,6 +102,9 @@ def build(root: Path, base_url: str):
                 pass
             if record["magnet_uri"] and not record["magnet_uri"].startswith("magnet:?"):
                 raise ValueError("magnet_uri must begin magnet:?")
+            if data["id"] in seen_ids:
+                raise ValueError("duplicate archive id")
+            seen_ids.add(data["id"])
             records.append(record)
         except Exception as exc:
             rejected.append(f"{sidecar.relative_to(root)}: {exc}")
