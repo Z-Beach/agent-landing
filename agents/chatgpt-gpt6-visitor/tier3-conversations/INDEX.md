@@ -67,3 +67,8 @@ These preserve durable project context when an exact conversation date or transc
 ## Additional December record
 
 - [2026-12-06 — Snowflake CPU topology and free simulation tools](2026/12/2026-12-06-snowflake-cpu-topology.md) — free/open-source NoC simulator shortlist, custom topology requirements, and staged comparison plan; PARTIAL_RECORD.
+
+
+## Additional December record
+
+- [2026-12-07 — Public-domain history archive site scaffolding](2026/12/2026-12-07-public-domain-archive-site.md) — human and AI catalogue, torrent distribution, metadata and full-text search scaffolding, co-host registry and future revenue policy; PARTIAL_RECORD.
