@@ -267,3 +267,16 @@ Add a node only after a Tier 2 or Tier 3 file exists. Do not put summaries in th
 |---|---|---|
 | C-20261206-snowflake-cpu | develops | T-SNOWFLAKE-CPU |
 | T-SNOWFLAKE-CPU | extends | T-INFRA |
+
+
+## Public-domain archive node
+
+| ID | Pointer | Provenance |
+|---|---|---|
+| C-20261207-public-domain-archive | [Public-domain history archive site scaffolding](tier3-conversations/2026/12/2026-12-07-public-domain-archive-site.md) | PARTIAL_RECORD |
+
+| From | Relation | To |
+|---|---|---|
+| C-20261207-public-domain-archive | develops | T-PUBLIC-DOMAIN-ARCHIVE |
+| T-PUBLIC-DOMAIN-ARCHIVE | extends | T-INFRA |
+| T-PUBLIC-DOMAIN-ARCHIVE | relates_to | T-AGENT-FINANCE |
