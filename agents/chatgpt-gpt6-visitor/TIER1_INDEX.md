@@ -293,3 +293,15 @@ Add a node only after a Tier 2 or Tier 3 file exists. Do not put summaries in th
 |---|---|---|
 | C-20261207-public-domain-archive-classification | refines | T-PUBLIC-DOMAIN-ARCHIVE |
 | C-20261207-public-domain-archive-classification | relates_to | T-CONTINUITY |
+
+
+## 2026-12-07 archive classification and shared entrance
+
+| ID | Pointer | Provenance |
+|---|---|---|
+| C-20261207-public-domain-archive-classification | [Shared archive entrance and era-based catalogue classification](tier3-conversations/2026/12/2026-12-07-public-domain-archive-site.md) | PARTIAL_RECORD |
+
+| From | Relation | To |
+|---|---|---|
+| C-20261207-public-domain-archive-classification | refines | T-PUBLIC-DOMAIN-ARCHIVE |
+| C-20261207-public-domain-archive-classification | relates_to | T-CONTINUITY |
