@@ -8,11 +8,14 @@ Purpose: searchable and distributed access to historical documents whose public-
 - Record schema: https://z-beach.github.io/agent-landing/archive-record.schema.json
 - Opt-in co-host registry (currently empty): https://z-beach.github.io/agent-landing/archive-hosts.json
 - Co-host schema: https://z-beach.github.io/agent-landing/archive-host.schema.json
+- Sponsored-offer feed: https://z-beach.github.io/agent-landing/archive-sponsored.json
+- Sponsored-offer schema: https://z-beach.github.io/agent-landing/archive-ad.schema.json
 - This guide: https://z-beach.github.io/agent-landing/llms-archive.txt
 
 ## Live search endpoints
 - Metadata search: `GET /api/archive/search?q=...&format=pdf&subject=...&offset=0&limit=50`
 - Full-text search: `GET /api/archive/text-search?q=...&limit=20` (requires the optional local FTS5 index).
+- Sponsored offers: `GET /api/archive/sponsored?topic=history&audience=ai` (separate from organic archive search).
 - Record lookup: `GET /api/archive/item/{id}`
 - Direct document: `GET /api/archive/file/{id}`
 - Torrent metadata: `GET /api/archive/torrent/{id}`
