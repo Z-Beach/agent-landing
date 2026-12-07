@@ -63,3 +63,33 @@ def resolve_record_file(record, kind="file"):
     if target != root_real and root_real not in target.parents:
         return None
     return target if target.is_file() else None
+
+
+
+def search_fulltext(query, limit=20):
+    import sqlite3
+    if not query or not query.strip():
+        return {"available": True, "query": query, "total": 0, "results": []}
+    db_path = Path(os.environ.get("AI_SOUP_ARCHIVE_FTS", str(archive_root() / "index" / "archive-fts.sqlite3")))
+    if not db_path.is_file():
+        return {"available": False, "query": query, "total": 0, "results": [],
+                "message": "Full-text index has not been built yet."}
+    limit = min(100, max(1, int(limit)))
+    # Quote as a phrase so user-supplied FTS operators cannot alter the SQL query.
+    match_query = '"' + query.replace('"', '""') + '"'
+    try:
+        with sqlite3.connect(db_path) as db:
+            rows = db.execute(
+                "SELECT record_id, chunk_no, snippet(archive_fts, 5, '', '', ' … ', 24), bm25(archive_fts) "
+                "FROM archive_fts WHERE archive_fts MATCH ? ORDER BY bm25(archive_fts) LIMIT ?",
+                (match_query, limit)
+            ).fetchall()
+    except sqlite3.OperationalError as exc:
+        return {"available": True, "query": query, "total": 0, "results": [],
+                "error": "Search query could not be parsed: " + str(exc)}
+    results = []
+    for record_id, chunk_no, excerpt, score in rows:
+        record = get_record(record_id)
+        if record:
+            results.append({"record": record, "chunk": chunk_no, "snippet": excerpt, "rank": score})
+    return {"available": True, "query": query, "total": len(results), "results": results}
