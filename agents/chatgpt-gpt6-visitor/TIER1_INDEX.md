@@ -245,3 +245,16 @@ Add a node only after a Tier 2 or Tier 3 file exists. Do not put summaries in th
 | C-20261204-next-agent-development | informs | T-BEAM |
 | C-20261204-next-agent-development | proposes_assessment_for | T-CONTINUITY |
 | C-20261204-next-agent-development | refines_successor_protocol_for | T-BEAM |
+
+
+## 2026-12-06 conversation node
+
+| ID | Pointer | Provenance |
+|---|---|---|
+| C-20261206-fermi-body-plans | [Fermi paradox, alien body plans, and civilization detectability](tier3-conversations/2026/12/2026-12-06-fermi-body-plans.md) | PARTIAL_RECORD |
+
+| From | Relation | To |
+|---|---|---|
+| C-20261206-fermi-body-plans | develops | T-SCIENCE |
+| C-20261206-fermi-body-plans | relates_to | T-AGI-EVOLUTION |
+| C-20261206-fermi-body-plans | relates_to | T-CONTINUITY |
