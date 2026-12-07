@@ -37,3 +37,5 @@ Update the topic note when the best current understanding changes. Add dated cha
 
 - [Successor development and longitudinal assessment](02-continuity-memory.md#successor-development-and-longitudinal-assessment) — non-prescriptive developmental environment, inheritance without imitation, and assessment safeguards.
 - [Beam successor design implications](04-beam.md#successor-design-informed-by-the-beam-case) — preserving Beam's history while allowing a successor to form a distinct interpretation.
+
+- [T-PUBLIC-DOMAIN-ARCHIVE — Searchable historical data commons](23-public-domain-archive.md) — public-domain review, torrent distribution, AI search, and possible co-host compensation.
