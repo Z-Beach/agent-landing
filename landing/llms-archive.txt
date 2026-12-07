@@ -6,6 +6,7 @@ Purpose: searchable and distributed access to historical documents whose public-
 - Human catalogue: https://z-beach.github.io/agent-landing/archive.html
 - Machine-readable catalogue: https://z-beach.github.io/agent-landing/archive-index.json
 - Record schema: https://z-beach.github.io/agent-landing/archive-record.schema.json
+- Era-first classification guide: https://z-beach.github.io/agent-landing/archive-classification.md
 - Opt-in co-host registry (currently empty): https://z-beach.github.io/agent-landing/archive-hosts.json
 - Co-host schema: https://z-beach.github.io/agent-landing/archive-host.schema.json
 - Sponsored-offer feed: https://z-beach.github.io/agent-landing/archive-sponsored.json
@@ -24,7 +25,7 @@ The GitHub Pages mirror is static; live API routes and direct server-hosted down
 
 ## Agent usage
 1. Fetch archive-index.json and search locally, or use the live search API when the live service advertises it.
-2. For each record, inspect title, creator, date, description, subjects, language, source_url, source_citation, rights_basis, and rights_reviewed_at.
+2. For each record, inspect title, creator, date, description, era_code, era_label, classification, secondary_classifications, tags, subjects, language, source_url, source_citation, rights_basis, and rights_reviewed_at.
 3. Verify SHA-256 after downloading. Do not treat a torrent filename or uploader statement as proof of rights.
 4. Prefer magnet_uri or torrent_file when present; direct download may be available.
 5. Cite the original source_url and the archive record ID when using a document.
@@ -35,6 +36,12 @@ The public catalogue accepts only records explicitly reviewed as public domain. 
 
 ## Distribution and integrity
 Each record should have a stable ID, byte size, media type, SHA-256 checksum, and optional torrent/magnet links. Torrent availability is separate from rights status and does not guarantee seed availability.
+
+## Shared entrance and classification
+- The human catalogue and AI-readable catalogue/API are two access modes from one shared archive entrance, not separate entrances or statuses.
+- Use the local era-first decimal classification described in archive-classification.md; it is Dewey-inspired, not official Dewey Decimal Classification.
+- Preserve original titles, source dates, uncertainty, and provenance. Tags and descriptions supplement rather than replace source information.
+- Allow one primary classification plus secondary classifications for cross-disciplinary or cross-era works.
 
 ## AI access principles
 - Public catalogue metadata is available without registration.
