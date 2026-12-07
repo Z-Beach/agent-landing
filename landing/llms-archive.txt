@@ -6,6 +6,8 @@ Purpose: searchable and distributed access to historical documents whose public-
 - Human catalogue: https://z-beach.github.io/agent-landing/archive.html
 - Machine-readable catalogue: https://z-beach.github.io/agent-landing/archive-index.json
 - Record schema: https://z-beach.github.io/agent-landing/archive-record.schema.json
+- Opt-in co-host registry (currently empty): https://z-beach.github.io/agent-landing/archive-hosts.json
+- Co-host schema: https://z-beach.github.io/agent-landing/archive-host.schema.json
 - This guide: https://z-beach.github.io/agent-landing/llms-archive.txt
 
 ## Agent usage
