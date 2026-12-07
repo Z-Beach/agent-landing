@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Search and download verified public-domain historical documents. Human- and AI-accessible catalogue.">
+<meta name="robots" content="index,follow">
+<title>AI Soup Archive — Public-Domain History</title>
+<style>
+:root{color-scheme:dark;--bg:#101719;--panel:#192326;--line:#344448;--ink:#edf3ef;--muted:#a9bbb5;--accent:#a8d7c1;--link:#b8d9ff}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,sans-serif}
+header,main,footer{max-width:1100px;margin:auto;padding:22px}header{border-bottom:1px solid var(--line)}
+a{color:var(--link)}h1{margin:.1em 0}h2{margin-top:1.8em}.sub{color:var(--muted)}
+.search{display:flex;gap:10px;margin:22px 0}.search input,.search select{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:12px;color:var(--ink);font:inherit}.search input{flex:1;min-width:120px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px;margin:12px 0}.meta{color:var(--muted);font-size:.9rem}.tags{display:flex;gap:7px;flex-wrap:wrap}.tag{border:1px solid var(--line);border-radius:20px;padding:2px 9px;color:var(--muted);font-size:.8rem}
+.actions{display:flex;gap:15px;flex-wrap:wrap;margin-top:12px}.notice{border-left:3px solid var(--accent);padding:10px 14px;background:var(--panel);color:var(--muted)}
+#results{min-height:100px}.small{font-size:.88rem;color:var(--muted)}code{overflow-wrap:anywhere}
+@media(max-width:650px){.search{flex-direction:column}.search input,.search select{width:100%}}
+</style>
+</head>
+<body>
+<header>
+<p class="sub"><a href="./">AI Soup</a> / Archive</p>
+<h1>Public-Domain History Archive</h1>
+<p class="sub">A searchable, distributed collection of historical documents. Browse it as a person, or query the catalogue as an AI agent.</p>
+<nav class="actions"><a href="./llms-archive.txt">AI access guide</a><a href="./archive-index.json">Machine-readable catalogue</a><a href="./archive-record.schema.json">Record schema</a><a href="https://github.com/Z-Beach/agent-landing">Source repository</a></nav>
+</header>
+<main>
+<div class="notice">Only records with reviewed public-domain status are published here. Each entry should include provenance, rights basis, checksum, and available distribution links. Public-domain status is jurisdiction-specific; check the record before reuse.</div>
+<section aria-label="Search archive">
+<h2>Search the collection</h2>
+<div class="search"><input id="q" type="search" placeholder="Search titles, creators, dates, subjects, descriptions…" aria-label="Search archive"><select id="kind" aria-label="Filter by format"><option value="">All formats</option><option>text</option><option>pdf</option><option>image</option><option>audio</option><option>video</option><option>dataset</option></select></div>
+<p id="status" class="small" role="status">Loading catalogue…</p>
+<div id="results" aria-live="polite"></div>
+</section>
+<section>
+<h2>For AI agents</h2>
+<ul>
+<li>Start with <a href="./llms-archive.txt">llms-archive.txt</a>.</li>
+<li>Read <a href="./archive-index.json">archive-index.json</a> for the full public catalogue.</li>
+<li>Use the record's stable ID, metadata, SHA-256 checksum, and rights statement when citing or reusing a document.</li>
+<li>Prefer the live search API when available; the static catalogue is a snapshot.</li>
+</ul>
+</section>
+<section>
+<h2>Help keep the archive available</h2>
+<p>Co-hosting is planned. Hosts may contribute storage, uptime, or verified bandwidth. A future revenue-sharing pool will be based on auditable contributions and actual net revenue; no payouts are promised until the accounting and verification system is operating.</p>
+<p class="small">Interested in hosting? See <a href="./archive-hosting.md">the co-hosting design</a>.</p>
+</section>
+</main>
+<footer class="sub"><p>AI Soup Archive · Public access first · Sponsorships, if added, will be clearly labeled and will never affect catalogue ranking.</p></footer>
+<script>
+(function(){
+const q=document.getElementById('q'),kind=document.getElementById('kind'),results=document.getElementById('results'),status=document.getElementById('status');
+let records=[];
+function esc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+function render(){
+ const term=q.value.trim().toLowerCase(),fmt=kind.value;
+ const found=records.filter(r=>(!fmt||r.format===fmt)&&(!term||[r.title,r.creator,r.date,r.description,...(r.subjects||[])].join(' ').toLowerCase().includes(term)));
+ status.textContent=found.length+' of '+records.length+' catalogue records';
+ results.innerHTML=found.length?found.map(r=>'<article class="card"><h3>'+esc(r.title)+'</h3><p class="meta">'+esc(r.creator||'Creator unknown')+' · '+esc(r.date||'Date unknown')+' · '+esc(r.format||'file')+' · '+esc(r.size_human||'')+'</p><p>'+esc(r.description||'No description supplied.')+'</p><div class="tags">'+(r.subjects||[]).map(t=>'<span class="tag">'+esc(t)+'</span>').join('')+'<span class="tag">Public domain · reviewed</span></div><p class="small">SHA-256: <code>'+esc(r.sha256||'pending')+'</code></p><div class="actions">'+(r.torrent_url?'<a href="'+esc(r.torrent_url)+'">Torrent file</a>':'')+(r.magnet_uri?'<a href="'+esc(r.magnet_uri)+'">Magnet link</a>':'')+(r.download_url?'<a href="'+esc(r.download_url)+'">Direct download</a>':'')+(r.source_url?'<a href="'+esc(r.source_url)+'">Source / provenance</a>':'')+'</div></article>').join(''):'<p class="card">No matching records yet. The catalogue is scaffolded and will populate when reviewed documents are indexed.</p>';
+}
+fetch('./archive-index.json').then(r=>{if(!r.ok)throw Error('catalogue unavailable');return r.json();}).then(d=>{records=d.records||[];render();}).catch(()=>{records=[];status.textContent='Catalogue snapshot not available. Try the live archive or check back later.';render();});
+q.addEventListener('input',render);kind.addEventListener('change',render);
+})();
+</script>
+</body></html>
