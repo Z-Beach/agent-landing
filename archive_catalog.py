@@ -23,7 +23,7 @@ def load_catalog():
                 "record_count": 0, "records": [], "error": "catalogue unavailable"}
 
 
-def search_catalog(query="", fmt="", subject="", offset=0, limit=50):
+def search_catalog(query="", fmt="", subject="", era="", classification="", offset=0, limit=50):
     data = load_catalog()
     terms = [part.casefold() for part in query.split() if part]
     matches = []
@@ -32,14 +32,26 @@ def search_catalog(query="", fmt="", subject="", offset=0, limit=50):
             continue
         if fmt and record.get("format") != fmt:
             continue
-        if subject and subject.casefold() not in " ".join(record.get("subjects", [])).casefold():
-            continue
-        haystack = " ".join(str(record.get(key, "")) for key in
-                            ("id", "title", "creator", "date", "description", "language", "collection"))
         subjects = record.get("subjects", [])
+        tags = record.get("tags", [])
+        secondary = record.get("secondary_classifications", [])
         if not isinstance(subjects, list):
             subjects = [str(subjects)]
-        haystack += " " + " ".join(str(item) for item in subjects)
+        if not isinstance(tags, list):
+            tags = [str(tags)]
+        if not isinstance(secondary, list):
+            secondary = [str(secondary)]
+        if subject and subject.casefold() not in " ".join(str(x) for x in subjects + tags).casefold():
+            continue
+        if era and era.casefold() not in (str(record.get("era_code", "")) + " " + str(record.get("era_label", ""))).casefold():
+            continue
+        if classification and classification.casefold() not in " ".join(
+                [str(record.get("classification", ""))] + [str(x) for x in secondary]).casefold():
+            continue
+        haystack = " ".join(str(record.get(key, "")) for key in
+                            ("id", "title", "creator", "date", "description", "language", "collection",
+                             "era_code", "era_label", "classification"))
+        haystack += " " + " ".join(str(item) for item in subjects + tags + secondary)
         folded = haystack.casefold()
         if all(term in folded for term in terms):
             matches.append(record)
