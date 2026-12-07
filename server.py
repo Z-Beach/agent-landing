@@ -133,6 +133,8 @@ class AgentLandingHandler(SimpleHTTPRequestHandler):
                 query=qs.get("q", [""])[0],
                 fmt=qs.get("format", [""])[0],
                 subject=qs.get("subject", [""])[0],
+                era=qs.get("era", [""])[0],
+                classification=qs.get("classification", [""])[0],
                 offset=offset, limit=limit
             ))
             return
