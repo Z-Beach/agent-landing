@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://z-beach.github.io/agent-landing/archive-ad.schema.json",
+  "title": "AI Soup Archive Sponsored Offer",
+  "type": "object",
+  "required": ["ad_id", "provider_id", "advertiser", "title", "description", "topics", "audiences", "destination_url", "pricing_model", "disclosure", "status"],
+  "properties": {
+    "ad_id": {"type": "string", "pattern": "^[a-z0-9][a-z0-9._-]{2,80}$"},
+    "provider_id": {"type": "string"},
+    "advertiser": {"type": "string"},
+    "title": {"type": "string"},
+    "description": {"type": "string"},
+    "topics": {"type": "array", "items": {"type": "string"}},
+    "audiences": {"type": "array", "items": {"enum": ["human", "ai", "both"]}},
+    "destination_url": {"type": "string", "format": "uri", "pattern": "^https://"},
+    "pricing_model": {"enum": ["sponsorship", "cpc", "cpa", "affiliate", "free_trial", "other"]},
+    "offer_terms": {"type": "string"},
+    "disclosure": {"const": "Sponsored"},
+    "claims_evidence_url": {"type": "string", "format": "uri"},
+    "starts_at": {"type": "string", "format": "date-time"},
+    "expires_at": {"type": "string", "format": "date-time"},
+    "status": {"enum": ["pending", "approved", "paused", "expired"]},
+    "provider_notes": {"type": "string"}
+  },
+  "additionalProperties": false
+}
