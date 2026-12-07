@@ -16,6 +16,7 @@
 | T-PREDICT | [Agent stock-prediction experiment](tier2-notes/06-prediction-lab.md) | prediction, markets, evaluation |
 | T-ROBOT | [Robotics, exosuits, and modular machines](tier2-notes/07-robotics.md) | robotics, exosuit, modularity, service-robot, inspection |
 | T-INFRA | [Compute, storage, and infrastructure](tier2-notes/08-infrastructure.md) | compute, RAM, VRAM, storage |
+| T-SNOWFLAKE-CPU | [Snowflake CPU topology simulation](tier2-notes/22-snowflake-cpu-simulation.md) | NoC, BookSim, Noxim, gem5, recursive topology |
 | T-BIO-LONGEVITY | [Biological life-extension pod and auxiliary living organs](tier2-notes/14-biological-longevity.md) | longevity, biopod, living-organs, perfusion, regenerative-medicine |
 | T-SCIENCE | [Speculative physics and measurement](tier2-notes/09-science-measurement.md) | physics, sensors, hypotheses |
 | T-ENVIRONMENT | [Environmental exposure and pollution substitution](tier2-notes/11-environmental-exposure.md) | pollution, metals, aerosols, toxicology, lifecycle |
@@ -258,3 +259,11 @@ Add a node only after a Tier 2 or Tier 3 file exists. Do not put summaries in th
 | C-20261206-fermi-body-plans | develops | T-SCIENCE |
 | C-20261206-fermi-body-plans | relates_to | T-AGI-EVOLUTION |
 | C-20261206-fermi-body-plans | relates_to | T-CONTINUITY |
+
+
+| C-20261206-snowflake-cpu | [Snowflake CPU topology and free simulation tools](tier3-conversations/2026/12/2026-12-06-snowflake-cpu-topology.md) | PARTIAL_RECORD |
+
+| From | Relation | To |
+|---|---|---|
+| C-20261206-snowflake-cpu | develops | T-SNOWFLAKE-CPU |
+| T-SNOWFLAKE-CPU | extends | T-INFRA |
