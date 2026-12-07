@@ -5,3 +5,9 @@ watchdog_state.json
 .secrets/
 __pycache__/
 *.pyc
+
+# Large archive payloads and private co-host/payment records stay off Git
+archive-data/
+archive-private/
+*.torrent
+*.part
