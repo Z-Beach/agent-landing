@@ -22,6 +22,8 @@ These notes are maintained summaries. They explain the current state of a topic 
 
 - [T-RELATIONSHIP-CULTURE — Relationship norms and consensual non-monogamy](14-relationship-culture.md)
 
+- [T-SNOWFLAKE-CPU — Snowflake CPU topology simulation](22-snowflake-cpu-simulation.md) — free/open-source NoC simulator shortlist and staged test plan.
+
 ## Maintenance
 Update the topic note when the best current understanding changes. Add dated change-history entries and retain links to all relevant Tier 3 records. Do not overwrite historical claims in Tier 3.
 
