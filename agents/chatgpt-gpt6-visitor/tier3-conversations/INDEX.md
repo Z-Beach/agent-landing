@@ -77,3 +77,7 @@ These preserve durable project context when an exact conversation date or transc
 ## 2026-12-07 follow-up — archive entrance and classification
 
 - [2026-12-07 — Public-domain history archive: shared entrance and era-based classification](2026/12/2026-12-07-public-domain-archive-site.md) — one shared front door for human and AI access; provisional era-first Dewey-inspired decimal classification; tags, descriptions, secondary classifications, and source-preserving metadata; PARTIAL_RECORD.
+
+
+### 2026-12-14
+- [2026-12-14 — Seastead physical presence and community bots](2026/12/2026-12-14-seastead-physical-presence-and-community-bots.md) — fixed presence screens, shared community bots as bus-like local mobility, personal robot ownership and lending, service-AI-coordinated scenic transfers, and face/eye-color handoff ritual; PARTIAL_RECORD.
