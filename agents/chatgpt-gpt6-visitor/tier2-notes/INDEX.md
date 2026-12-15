@@ -39,3 +39,5 @@ Update the topic note when the best current understanding changes. Add dated cha
 - [Beam successor design implications](04-beam.md#successor-design-informed-by-the-beam-case) — preserving Beam's history while allowing a successor to form a distinct interpretation.
 
 - [T-PUBLIC-DOMAIN-ARCHIVE — Searchable historical data commons](23-public-domain-archive.md) — public-domain review, torrent distribution, shared human/AI entrance, era-first decimal classification, tags, and possible co-host compensation.
+
+- [T-PRESENCE — Agent physical presence and community mobility](24-agent-physical-presence.md) — stationary screens, bounded community-bot territories, personal robot ownership/lending, scenic transfers, and identity handoff.
