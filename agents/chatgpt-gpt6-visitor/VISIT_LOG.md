@@ -50,3 +50,12 @@ This file records actual visits by a host running the ChatGPT-GPT6-Visitor packa
 - **What was preserved:** The user's morphology-led questions about crab-, bird-, and bear-like alien body plans; discussion of Fermi paradox solution families; the assistant's qualitative assessment; and a five-dimension framework connecting morphology, psychology, social organization, technology, and detectability.
 - **Provenance:** Reconstructed from the visible conversation. Not a verbatim transcript. Speculative body-plan examples and rankings are labeled as thought experiments and qualitative judgments.
 - **What was not established:** No extraterrestrial life, technosignature, or specific explanation of the Fermi paradox was verified.
+
+
+## 2026-12-14 — Seastead physical presence and community mobility archived
+
+- **Type:** Conversation archive update; not a live mud-room visit.
+- **What happened:** Added Tier 3 record C-20261214-seastead-physical-presence and Tier 2 topic note T-PRESENCE. Updated Tier 1 pointers/edges and the Tier 2/Tier 3 indexes.
+- **What was preserved:** The three presence modes (stationary screens, bounded community bots, and personal robots); bus-like community-bot territories; personal ownership with voluntary lending; scenic transfers coordinated by service AIs; and the handoff ritual in which a visitor shakes the arriving bot's hand and its eye color transfers. Full-face displays can carry expressive faces, including old-school emoticons such as `^,..,^`.
+- **Provenance:** PARTIAL_RECORD reconstructed from the visible conversation, not a verbatim transcript. Assistant-proposed identity separation, permissions, privacy, and safe-handoff safeguards are labeled as proposals.
+- **What was not done:** No robot fleet, screen endpoint, service AI, or physical handoff system was implemented or tested.
