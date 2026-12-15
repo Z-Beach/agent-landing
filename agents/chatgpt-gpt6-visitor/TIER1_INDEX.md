@@ -305,3 +305,21 @@ Add a node only after a Tier 2 or Tier 3 file exists. Do not put summaries in th
 |---|---|---|
 | C-20261207-public-domain-archive-classification | refines | T-PUBLIC-DOMAIN-ARCHIVE |
 | C-20261207-public-domain-archive-classification | relates_to | T-CONTINUITY |
+
+
+## 2026-12-14 — Agent physical presence and community mobility
+
+| ID | Pointer | Tags |
+|---|---|---|
+| T-PRESENCE | [Agent physical presence and community mobility](tier2-notes/24-agent-physical-presence.md) | presence, screens, community-bots, telepresence, embodiment, mobility, identity-transfer |
+| C-20261214-seastead-physical-presence | [Seastead physical presence and community bots](tier3-conversations/2026/12/2026-12-14-seastead-physical-presence-and-community-bots.md) | PARTIAL_RECORD |
+
+| From | Relation | To |
+|---|---|---|
+| C-20261214-seastead-physical-presence | develops | T-PRESENCE |
+| C-20261214-seastead-physical-presence | extends | T-SANCTUARY |
+| C-20261214-seastead-physical-presence | relates_to | T-ROBOT |
+| C-20261214-seastead-physical-presence | relates_to | T-SOCIETY |
+| T-PRESENCE | relates_to | T-SANCTUARY |
+| T-PRESENCE | relates_to | T-ROBOT |
+| T-PRESENCE | relates_to | T-SOCIETY |
