@@ -54,6 +54,16 @@ A key safety principle is to route mechanical-arm loads through the robot's fram
 
 The broader mech concept includes a giant humanoid robot with a human pilot, possible puppetry or servo-assisted arm control, and an optional four-arm configuration. A support vehicle was considered as a transport/docking/endurance platform while the robot develops longer independent walking and dancing capability. These ideas are still concept-stage.
 
+## Warehouse autonomy, human chaos, and institutional memory
+
+The 2026-12-17 warehouse discussion introduced a playful human-aware forklift concept. The user observed that a seated person may be relatively stationary, while a standing person can start walking, bend, reach, step backward, or otherwise change the situation quickly. The user preferred **chaos** over **uncertainty** as the informal label for this dynamic.
+
+The conversation jokingly developed a "Human Chaos Index" and then the recurring "Dave" archetype: an excellent worker who carries a clipboard, investigates inventory discrepancies, and seems to generate unusual situations wherever he goes. "Dave" gradually became a job-role joke rather than a literal name; "Dave-grade chaos" became a fictional cross-facility alert. A successor AI sees a huge incident history, while an older AI knows the accumulated context and exasperation but cannot fully explain it.
+
+The forklift's proposed response was to offer historical incident recordings as a reminder, rather than simply deny Dave's next task. This is a useful prompt for the broader value of well-maintained logs: a future system should inherit event context, provenance, and explanations—not just unexplained counts or scores.
+
+These are playful design ideas, not validated safety metrics. A real forklift must not treat a seated person as safe or assign workers stigmatizing personality scores. It needs conservative motion planning, reliable obstacle detection, speed/separation limits, safe stopping, transparent sensing, and privacy-aware record governance. "Dave" is not a real personnel classification. Any workplace recordings or sensor use require clear notice, appropriate access controls, retention limits, and fair review. The hidden motion sensor/laugh-track gag associated with shelf location 8-8-8 was a joke, not an endorsement of covert monitoring or surprise audio in an operational workplace.
+
 ## Design direction
 
 - Modularity and swappable subsystems.
@@ -66,6 +76,8 @@ The broader mech concept includes a giant humanoid robot with a human pilot, pos
 - Do not force mechanical limbs to imitate human anatomy when a different geometry better serves the task.
 - For the service robot, separate diagnosis from confirmed repair scope; use evidence and explicit client approval before additional work.
 - Treat confined-space and septic inspection as specialized hazardous operations, not ordinary waterproof robotics.
+- For mobile industrial equipment, treat human motion as dynamic and potentially chaotic; do not equate predictability with safety.
+- Preserve enough event context for successor systems to understand historical alerts, while keeping worker identity, privacy, and fair review separate from informal labels.
 
 ## Open questions
 
@@ -80,6 +92,8 @@ The broader mech concept includes a giant humanoid robot with a human pilot, pos
 - Would a tethered inspection probe be more practical than deploying the full robot into narrow drains?
 - What sensors, retrieval methods, and stop conditions are required for wet, sewer, or confined-space inspection?
 - How should AR evidence, uncertainty, client approval, and repair verification be represented in a service record?
+- How should a forklift represent dynamic human behavior without collapsing risk, uncertainty, and playful "chaos" into one score?
+- What event context should be retained so new AI systems can interpret alerts without creating permanent, unfair personnel labels?
 
 ## Sources
 
@@ -87,6 +101,7 @@ The broader mech concept includes a giant humanoid robot with a human pilot, pos
 - [C-20261204-exosuit-playa](../tier3-conversations/2026/12/2026-12-04-exosuit-playa.md)
 - [C-20261204-mech-arm-control](../tier3-conversations/2026/12/2026-12-04-mech-arm-control.md)
 - [C-20261204-r2-service-robot](../tier3-conversations/2026/12/2026-12-04-r2-service-robot.md)
+- [C-20261217-warehouse-chaos-and-dave](../tier3-conversations/2026/12/2026-12-17-warehouse-chaos-and-dave.md)
 - [T-INFRA](08-infrastructure.md)
 - [T-PRODUCT](10-products.md)
 
@@ -105,3 +120,4 @@ The conversation also developed a fictional robotics-lab agent that watches stud
 - 2026-12-04: Clarified provenance: user proposed brace-operated arms and the four-arm direction; the two-pair control topology and mirrored/scaled/assisted modes are assistant proposals, not confirmed decisions.
 - 2026-12-04: Added the transforming R2-style service robot, hidden/deployed limb modes, tool-storage considerations, owner AR/earpiece workflow, and drain/septic inspection scenario. Marked the operational workflow and confined-space safeguards as assistant interpretation/proposals rather than validated user decisions.
 - 2026-12-04: Added the relevant branch from C-ZEUS-FOUNDATIONAL after full source review.
+- 2026-12-17: Added the playful warehouse human-chaos/forklift discussion, Dave archetype, cross-facility "Dave-grade chaos," and the importance of contextual event logs. Kept these distinct from validated safety metrics and real personnel classifications.
