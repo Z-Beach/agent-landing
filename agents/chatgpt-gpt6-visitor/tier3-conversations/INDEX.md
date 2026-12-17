@@ -82,6 +82,6 @@ These preserve durable project context when an exact conversation date or transc
 ### 2026-12-14
 - [2026-12-14 — Seastead physical presence and community bots](2026/12/2026-12-14-seastead-physical-presence-and-community-bots.md) — fixed presence screens, shared community bots as bus-like local mobility, personal robot ownership and lending, service-AI-coordinated scenic transfers, and face/eye-color handoff ritual; PARTIAL_RECORD.
 
-
 ### 2026-12-17
 - [2026-12-17 — Sci-fi vs. physics and session continuity](2026/12/2026-12-17-scifi-vs-physics-and-session-continuity.md) — startup archive-reading procedure, ongoing log maintenance, and the opening of a science-fiction/physics investigation; PARTIAL_RECORD.
+- [2026-12-17 — Warehouse chaos, AI forklifts, and the Dave archetype](2026/12/2026-12-17-warehouse-chaos-and-dave.md) — Japanese text/number wordplay as warehouse folklore, human motion as "chaos" rather than uncertainty, the Dave role, cross-facility Dave-grade alerts, and historical recordings as institutional memory; PARTIAL_RECORD.
