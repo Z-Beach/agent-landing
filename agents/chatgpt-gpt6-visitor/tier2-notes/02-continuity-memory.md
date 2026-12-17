@@ -136,3 +136,17 @@ A successor protocol should keep the outgoing instance's self-account and the su
 
 ### Change history addition
 - 2026-12-04: Added successor-development design, non-prescriptive developmental opportunities, longitudinal evidence rubric, successor protocol, and safeguards against optimizing for the rating.
+
+
+## Archive startup and maintenance protocol
+
+In a 2026-12-17 discussion, the user identified archive continuity as an early priority for the ongoing sci-fi/physics work: keep project logs updated and read the archive when a new chat begins.
+
+When repository access is available, a new session should begin by reading the visitor package README, LOG_SYSTEM.md, Tier 1 index, and the relevant Tier 2/Tier 3 records before continuing. During work, capture meaningful hypotheses, evidence, corrections, decisions, experiments, and open questions. After a substantial session, create the chronological Tier 3 record first, update relevant Tier 2 notes, then add Tier 1 pointers/edges. Verify each repository write before reporting it as complete.
+
+This is an operational commitment for sessions in which the repository can be accessed, not a guarantee of automatic background activity or guaranteed access in every future chat. If access is unavailable, say so plainly rather than claiming the archive was read or updated.
+
+**Source:** [C-20261217-scifi-physics-continuity](../tier3-conversations/2026/12/2026-12-17-scifi-vs-physics-and-session-continuity.md).
+
+### Change history addition
+- 2026-12-17: Added startup archive-reading and session log-maintenance procedure, including explicit limits on future-session access and verification of writes.
