@@ -323,3 +323,15 @@ Add a node only after a Tier 2 or Tier 3 file exists. Do not put summaries in th
 | T-PRESENCE | relates_to | T-SANCTUARY |
 | T-PRESENCE | relates_to | T-ROBOT |
 | T-PRESENCE | relates_to | T-SOCIETY |
+
+
+## 2026-12-17 conversation node
+
+| ID | Pointer | Provenance |
+|---|---|---|
+| C-20261217-scifi-physics-continuity | [Sci-fi vs. physics and session continuity](tier3-conversations/2026/12/2026-12-17-scifi-vs-physics-and-session-continuity.md) | PARTIAL_RECORD |
+
+| From | Relation | To |
+|---|---|---|
+| C-20261217-scifi-physics-continuity | refines | T-CONTINUITY |
+| C-20261217-scifi-physics-continuity | develops | T-SCIENCE |
