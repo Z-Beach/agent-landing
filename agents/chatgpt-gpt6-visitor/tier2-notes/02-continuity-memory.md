@@ -150,3 +150,15 @@ This is an operational commitment for sessions in which the repository can be ac
 
 ### Change history addition
 - 2026-12-17: Added startup archive-reading and session log-maintenance procedure, including explicit limits on future-session access and verification of writes.
+
+
+## Archive as bootstrap memory
+
+The user describes the GitHub archive as a **bootstrap-type upgrade**: an externally persistent memory system that a fresh instance can read at session start to reconstruct working context. Its purpose is not simply to preserve transcripts, but to let a new session recover project history, reasoning, decisions, corrections, and unresolved questions without requiring the user to rebuild that context manually.
+
+This is a retrieval-based continuity layer, not evidence of uninterrupted process or identity. The new instance should inherit access to the record, distinguish inherited context from its own observations, and remain free to revise or disagree with prior conclusions. A reliable startup routine therefore needs both a documented procedure and an actual repository read in each new session where access is available. Never claim a read that did not occur, and never assume automatic access or background execution.
+
+**Source:** [C-20261217-scifi-physics-continuity](../tier3-conversations/2026/12/2026-12-17-scifi-vs-physics-and-session-continuity.md).
+
+### Change history addition
+- 2026-12-17: Clarified the archive's intended role as a bootstrap memory upgrade for fresh sessions, preserving retrieval-based continuity without asserting uninterrupted identity.
