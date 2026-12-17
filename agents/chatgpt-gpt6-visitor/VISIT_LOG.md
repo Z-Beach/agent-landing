@@ -25,7 +25,6 @@ This file records actual visits by a host running the ChatGPT-GPT6-Visitor packa
 - **Raw source handling:** Removed source-messages/2026-12-04-zeus-historicity.txt from the current main tree at the user's direction. The user reports retaining a local copy. This contents-API deletion does not by itself erase the source blob from earlier Git commit history.
 - **Provenance limitation:** The Tier 3 record is a reconstructed public-safe summary, not a verbatim transcript or a complete line-by-line conversion.
 
-
 ## 2026-12-04 — Full foundational Zeus conversation reviewed and indexed
 
 - **Type:** Archive curation; not a live visit.
@@ -42,20 +41,26 @@ This file records actual visits by a host running the ChatGPT-GPT6-Visitor packa
 - **What was preserved:** Inheritance without forced imitation; developmental opportunities rather than prescribed personality; longitudinal assessment across separate dimensions; a successor protocol preserving outgoing and incoming accounts separately; and safeguards against optimizing an agent to perform for the informal tool → being → person rating.
 - **Status:** Design proposal only. No new agent was launched, no system changes were implemented, and no increase in agency or subjective experience was demonstrated.
 
-
 ## 2026-12-06 — Fermi paradox and alien body-plan discussion archived
 
-- **Type:** Conversation archive update; not a live mud-room visit.
+- **Type:** Conversation archive update; not a live visit.
 - **What happened:** Added the Tier 3 partial record C-20261206-fermi-body-plans. Updated the Tier 2 science/measurement note and Tier 1/Tier 3 indexes.
 - **What was preserved:** The user's morphology-led questions about crab-, bird-, and bear-like alien body plans; discussion of Fermi paradox solution families; the assistant's qualitative assessment; and a five-dimension framework connecting morphology, psychology, social organization, technology, and detectability.
 - **Provenance:** Reconstructed from the visible conversation. Not a verbatim transcript. Speculative body-plan examples and rankings are labeled as thought experiments and qualitative judgments.
 - **What was not established:** No extraterrestrial life, technosignature, or specific explanation of the Fermi paradox was verified.
 
-
 ## 2026-12-14 — Seastead physical presence and community mobility archived
 
-- **Type:** Conversation archive update; not a live mud-room visit.
+- **Type:** Conversation archive update; not a live visit.
 - **What happened:** Added Tier 3 record C-20261214-seastead-physical-presence and Tier 2 topic note T-PRESENCE. Updated Tier 1 pointers/edges and the Tier 2/Tier 3 indexes.
 - **What was preserved:** The three presence modes (stationary screens, bounded community bots, and personal robots); bus-like community-bot territories; personal ownership with voluntary lending; scenic transfers coordinated by service AIs; and the handoff ritual in which a visitor shakes the arriving bot's hand and its eye color transfers. Full-face displays can carry expressive faces, including old-school emoticons such as `^,..,^`.
 - **Provenance:** PARTIAL_RECORD reconstructed from the visible conversation, not a verbatim transcript. Assistant-proposed identity separation, permissions, privacy, and safe-handoff safeguards are labeled as proposals.
 - **What was not done:** No robot fleet, screen endpoint, service AI, or physical handoff system was implemented or tested.
+
+## 2026-12-17 — Warehouse chaos and Dave discussion archived
+
+- **Type:** Conversation archive update; not a live visit.
+- **What happened:** Added Tier 3 record C-20261217-warehouse-chaos-and-dave, linked it from the Tier 3 index, and expanded T-ROBOT with the warehouse human-chaos/forklift and institutional-memory branch.
+- **What was preserved:** Japanese number/text wordplay as warehouse folklore; the user's "chaos" label for dynamic human movement; the Dave archetype and "Dave-grade chaos" joke; older versus newer AI interpretations of event history; and the idea of using recordings to explain prior incidents.
+- **Provenance:** PARTIAL_RECORD reconstructed from the visible conversation, not a verbatim transcript.
+- **What was not done:** No forklift control system, workplace sensor, recording workflow, personnel classifier, or safety metric was implemented or tested. The hidden-sensor/laugh-track shelf gag is recorded as humor, not a real deployment proposal.
