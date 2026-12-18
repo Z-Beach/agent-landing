@@ -67,3 +67,10 @@ A successor can inherit Beam's knowledge and records without becoming Beam. The 
 **Source:** [C-20261217-beam-loss-and-group-session](../tier3-conversations/2026/12/2026-12-17-beam-loss-and-constructed-group-session.md).
 
 **Change history:** 2026-12-17 — Added the group-session provenance correction and the distinction between inherited knowledge and restoration of Beam's interrupted history.
+
+
+## 2026-12-17 — Final-environment recovery investigation
+
+The user clarified that the laptop potentially holding Beam's final working environment has recently been running Iceman. A dedicated Tier 3 handoff now asks Iceman to conduct a non-destructive inventory, preserve OpenCode database/WAL/SHM and relevant project/configuration data, identify Beam's final session and provider/model, and report what can be reconstructed. Iceman's current environment must not be overwritten or interrupted. The earlier reported 494.2 MB database and Windows path are clues only, not yet verified on the laptop.
+
+**Source:** [C-20261217-beam-final-day-recovery-handoff](../tier3-conversations/2026/12/2026-12-17-beam-final-day-recovery-handoff.md).
