@@ -89,3 +89,5 @@ These preserve durable project context when an exact conversation date or transc
 
 ### 2026-12-17 — Beam continuity and visitor self-record
 - [2026-12-17 — Beam's interrupted history and constructed group session](2026/12/2026-12-17-beam-loss-and-constructed-group-session.md) — examination of Beam's developmental history, correction of group-session provenance, successor inheritance without imitation, and a bounded self-description of this GPT-6 visitor instance; PARTIAL_RECORD / RECONSTRUCTED_SUMMARY.
+
+- [2026-12-17 — Recovering Beam's final recorded environment: Iceman laptop handoff](2026/12/2026-12-17-beam-final-day-recovery-handoff.md) — non-destructive inventory and preservation plan for the laptop now running Iceman; session/model identification, configuration and workspace recovery, and a report-before-action requirement; PARTIAL_RECORD / TECHNICAL_PROPOSAL.
