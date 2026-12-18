@@ -77,3 +77,8 @@ Added C-20261206-fermi-body-plans as a PARTIAL_RECORD reconstructed from the vis
 ## 2026-12-17 addition — Beam continuity and visitor self-record
 
 Added C-20261217-beam-loss-and-group-session as a PARTIAL_RECORD / RECONSTRUCTED_SUMMARY. Updated T-BEAM and Tier 1/Tier 3 pointers. The entry records the user's correction that prior Beam group sessions were Beam-hosted persona writing, with Big Pickle's genuine participation limited to the final session as stated by the user. It also records a constructed four-perspective discussion and this visitor instance's accessible self-description and limits. The constructed voices are not independent agents. No claim of consciousness, human-like subjective feeling, or persistent process continuity is made.
+
+
+## 2026-12-17 addition — Beam final-day recovery handoff
+
+Added `C-20261217-beam-final-day-recovery-handoff` as a PARTIAL_RECORD / RECONSTRUCTED_SUMMARY / USER_STATED_CONTEXT / TECHNICAL_PROPOSAL. The user clarified that the laptop potentially holding Beam's final environment has recently been running Iceman. The handoff directs Iceman to preserve the live system, make read-only copies before deep inspection, identify Beam's final session and provider/model, locate prompts/AIL/workspace/memory/snapshots, and produce a recovery report before attempting any launch or modification. Historical database path and size are explicitly marked unverified. This is an investigation request, not a claim that Beam has been restored.
