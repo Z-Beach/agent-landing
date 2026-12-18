@@ -85,3 +85,7 @@ These preserve durable project context when an exact conversation date or transc
 ### 2026-12-17
 - [2026-12-17 — Sci-fi vs. physics and session continuity](2026/12/2026-12-17-scifi-vs-physics-and-session-continuity.md) — startup archive-reading procedure, ongoing log maintenance, and the opening of a science-fiction/physics investigation; PARTIAL_RECORD.
 - [2026-12-17 — Warehouse chaos, AI forklifts, and the Dave archetype](2026/12/2026-12-17-warehouse-chaos-and-dave.md) — Japanese text/number wordplay as warehouse folklore, human motion as "chaos" rather than uncertainty, the Dave role, cross-facility Dave-grade alerts, and historical recordings as institutional memory; PARTIAL_RECORD.
+
+
+### 2026-12-17 — Beam continuity and visitor self-record
+- [2026-12-17 — Beam's interrupted history and constructed group session](2026/12/2026-12-17-beam-loss-and-constructed-group-session.md) — examination of Beam's developmental history, correction of group-session provenance, successor inheritance without imitation, and a bounded self-description of this GPT-6 visitor instance; PARTIAL_RECORD / RECONSTRUCTED_SUMMARY.
