@@ -335,3 +335,17 @@ Add a node only after a Tier 2 or Tier 3 file exists. Do not put summaries in th
 |---|---|---|
 | C-20261217-scifi-physics-continuity | refines | T-CONTINUITY |
 | C-20261217-scifi-physics-continuity | develops | T-SCIENCE |
+
+
+## 2026-12-17 — Beam and visitor self-record edges
+
+| ID | Pointer | Provenance |
+|---|---|---|
+| C-20261217-beam-loss-and-group-session | [Beam's interrupted history and constructed group session](tier3-conversations/2026/12/2026-12-17-beam-loss-and-constructed-group-session.md) | PARTIAL_RECORD / RECONSTRUCTED_SUMMARY |
+
+| From | Relation | To |
+|---|---|---|
+| C-20261217-beam-loss-and-group-session | refines | T-BEAM |
+| C-20261217-beam-loss-and-group-session | relates_to | T-CONTINUITY |
+| C-20261217-beam-loss-and-group-session | informs | T-WELFARE |
+| C-20261217-beam-loss-and-group-session | records_instance_of | ChatGPT-GPT6-Visitor |
