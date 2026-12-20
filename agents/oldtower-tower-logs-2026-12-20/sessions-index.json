@@ -1,0 +1,3194 @@
+[
+  {
+    "id": "ses_076689b41ffeDDUjIPiJUYQ2Au",
+    "title": "Adding agents to aider system post server failure",
+    "created": "2026-07-22T11:30:28Z",
+    "updated": "2026-10-28T14:27:49Z",
+    "agent": "build",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ecae9e6a7ffeRKNmM5j0htrcpP",
+    "title": "Restart Run 14 with fixed launcher (@general subagent)",
+    "created": "2026-10-13T11:46:43Z",
+    "updated": "2026-10-13T11:47:17Z",
+    "agent": "general",
+    "model": "{\"id\":\"longcat-2.5-preview-free\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ecaeaa037ffehDvJbjlUijybz1",
+    "title": "Restart Run 14 after skill_rehearsal fix (@general subagent)",
+    "created": "2026-10-13T11:45:55Z",
+    "updated": "2026-10-13T11:46:18Z",
+    "agent": "general",
+    "model": "{\"id\":\"longcat-2.5-preview-free\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ecaec86e7ffec1U1ma7ZAgIJ6c",
+    "title": "Run 14 night check-in (@general subagent)",
+    "created": "2026-10-13T11:43:51Z",
+    "updated": "2026-10-13T11:45:34Z",
+    "agent": "general",
+    "model": "{\"id\":\"longcat-2.5-preview-free\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ecd4ed44affeX6A8pxtwxEgKnq",
+    "title": "Delayed launch at 18:00 PDT (@general subagent)",
+    "created": "2026-10-13T00:37:14Z",
+    "updated": "2026-10-13T01:00:05Z",
+    "agent": "general",
+    "model": "{\"id\":\"longcat-2.5-preview-free\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ecd57362fffeDmluDHVJvDu18v",
+    "title": "Full run analysis and next steps (@general subagent)",
+    "created": "2026-10-13T00:28:04Z",
+    "updated": "2026-10-13T00:30:32Z",
+    "agent": "general",
+    "model": "{\"id\":\"longcat-2.5-preview-free\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ecdc8b049ffeEBXxgAjfzRoWip",
+    "title": "Restart Run 13 on weekday schedule (@general subagent)",
+    "created": "2026-10-12T22:24:08Z",
+    "updated": "2026-10-12T22:25:47Z",
+    "agent": "general",
+    "model": "{\"id\":\"longcat-2.5-preview-free\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ecdcfb32affevkpxc3X72eHokR",
+    "title": "Run 13 check-in (@general subagent)",
+    "created": "2026-10-12T22:16:28Z",
+    "updated": "2026-10-12T22:19:16Z",
+    "agent": "general",
+    "model": "{\"id\":\"longcat-2.5-preview-free\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ecfffb999ffeKIZx7viTcTC6xF",
+    "title": "Per-round growth rate stats (@general subagent)",
+    "created": "2026-10-12T12:04:46Z",
+    "updated": "2026-10-12T12:06:24Z",
+    "agent": "general",
+    "model": "{\"id\":\"longcat-2.5-preview-free\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ed032f715ffeuUBTU3KaoGuWIO",
+    "title": "Run 13 structural plasticity check-in (@general subagent)",
+    "created": "2026-10-12T11:08:48Z",
+    "updated": "2026-10-12T11:09:51Z",
+    "agent": "general",
+    "model": "{\"id\":\"longcat-2.5-preview-free\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ed429074cffeJKwuH0Fcy5WEVt",
+    "title": "Re-run structural plasticity smoke test (@general subagent)",
+    "created": "2026-10-11T16:41:11Z",
+    "updated": "2026-10-11T16:41:35Z",
+    "agent": "general",
+    "model": "{\"id\":\"longcat-2.5-preview-free\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ed42a3ca1ffeRPEaj7er7FIgm0",
+    "title": "Re-run structural plasticity smoke test (@general subagent)",
+    "created": "2026-10-11T16:39:51Z",
+    "updated": "2026-10-11T16:40:18Z",
+    "agent": "general",
+    "model": "{\"id\":\"longcat-2.5-preview-free\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ed42b9ac6ffeZr74jwmew1G7M2",
+    "title": "Smoke test structural plasticity (@general subagent)",
+    "created": "2026-10-11T16:38:22Z",
+    "updated": "2026-10-11T16:39:16Z",
+    "agent": "general",
+    "model": "{\"id\":\"longcat-2.5-preview-free\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ed49d5b80ffeY0umnjw5uTt4Ex",
+    "title": "Restart Run 13 with 4am/6pm schedule (@general subagent)",
+    "created": "2026-10-11T14:34:07Z",
+    "updated": "2026-10-11T14:34:49Z",
+    "agent": "general",
+    "model": "{\"id\":\"longcat-2.5-preview-free\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ed49fbfe7ffeiWTODnpRYpWNuq",
+    "title": "Restart Run 13 with 6pm weekend pause end (@general subagent)",
+    "created": "2026-10-11T14:31:30Z",
+    "updated": "2026-10-11T14:32:03Z",
+    "agent": "general",
+    "model": "{\"id\":\"longcat-2.5-preview-free\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ed4a1de64ffeHo4jXkQQNLBHpR",
+    "title": "Restart Run 13 with fixed weekend schedule (@general subagent)",
+    "created": "2026-10-11T14:29:11Z",
+    "updated": "2026-10-11T14:29:57Z",
+    "agent": "general",
+    "model": "{\"id\":\"longcat-2.5-preview-free\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ed4a468d4ffeyQlP0XQDkZNsXh",
+    "title": "Restart Run 13 to exit after current window (@general subagent)",
+    "created": "2026-10-11T14:26:25Z",
+    "updated": "2026-10-11T14:26:59Z",
+    "agent": "general",
+    "model": "{\"id\":\"longcat-2.5-preview-free\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ed4a87787ffeyB8hsnjIWnyBcx",
+    "title": "Run 13 night check-in (@general subagent)",
+    "created": "2026-10-11T14:21:59Z",
+    "updated": "2026-10-11T14:23:32Z",
+    "agent": "general",
+    "model": "{\"id\":\"longcat-2.5-preview-free\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ed6896289ffeCiBMRvhR02etuN",
+    "title": "Restart Run 13 for 5am night cutoff (@general subagent)",
+    "created": "2026-10-11T05:36:41Z",
+    "updated": "2026-10-11T05:37:09Z",
+    "agent": "general",
+    "model": "{\"id\":\"longcat-2.5-preview-free\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ed7fbe4d2ffecdhkkbfzTRBlT1",
+    "title": "Restart Run 13 with weekend night schedule (@general subagent)",
+    "created": "2026-10-10T22:52:00Z",
+    "updated": "2026-10-10T22:52:23Z",
+    "agent": "general",
+    "model": "{\"id\":\"longcat-2.5-preview-free\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ed8c83e69ffeQfJOYJT15Akss9",
+    "title": "Launch Run 13 scheduled (@general subagent)",
+    "created": "2026-10-10T19:08:47Z",
+    "updated": "2026-10-10T19:09:11Z",
+    "agent": "general",
+    "model": "{\"id\":\"kimi-k2.7-code\",\"providerID\":\"opencode-go\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ed8c98958ffeITcwvTZPQCMze3",
+    "title": "Syntax check schedule changes (@general subagent)",
+    "created": "2026-10-10T19:07:23Z",
+    "updated": "2026-10-10T19:08:26Z",
+    "agent": "general",
+    "model": "{\"id\":\"kimi-k2.7-code\",\"providerID\":\"opencode-go\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ed8d6fab6ffeGzsFuM8hTLWo6d",
+    "title": "Run 12 latest check-in (@general subagent)",
+    "created": "2026-10-10T18:52:42Z",
+    "updated": "2026-10-10T18:53:51Z",
+    "agent": "general",
+    "model": "{\"id\":\"kimi-k2.7-code\",\"providerID\":\"opencode-go\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_edd3ec189ffe1o7xXL9Zy6pvkr",
+    "title": "Run 12 day progress check (@general subagent)",
+    "created": "2026-10-09T22:20:52Z",
+    "updated": "2026-10-09T22:23:00Z",
+    "agent": "general",
+    "model": "{\"id\":\"kimi-k2.7-code\",\"providerID\":\"opencode-go\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_edfaf251bffeQL9YwhHgseKgvI",
+    "title": "Run corrected smoke test with rest (@general subagent)",
+    "created": "2026-10-09T10:58:52Z",
+    "updated": "2026-10-09T10:59:13Z",
+    "agent": "general",
+    "model": "{\"id\":\"kimi-k2.7-code\",\"providerID\":\"opencode-go\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_edfb0a45cffeFgO3ehogjQ7tNT",
+    "title": "Check directions length (@general subagent)",
+    "created": "2026-10-09T10:57:14Z",
+    "updated": "2026-10-09T10:57:21Z",
+    "agent": "general",
+    "model": "{\"id\":\"kimi-k2.7-code\",\"providerID\":\"opencode-go\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_edfb20776ffeLHuIvjzcocv452",
+    "title": "Run corrected smoke test (@general subagent)",
+    "created": "2026-10-09T10:55:43Z",
+    "updated": "2026-10-09T10:56:20Z",
+    "agent": "general",
+    "model": "{\"id\":\"kimi-k2.7-code\",\"providerID\":\"opencode-go\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_edfb6585fffel0iMeBN7ytxQ8v",
+    "title": "Run proper smoke test (@general subagent)",
+    "created": "2026-10-09T10:51:00Z",
+    "updated": "2026-10-09T10:55:25Z",
+    "agent": "general",
+    "model": "{\"id\":\"kimi-k2.7-code\",\"providerID\":\"opencode-go\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_edfb6dd7cffemx8EZx60KrgSUj",
+    "title": "Syntax check after vision updates (@general subagent)",
+    "created": "2026-10-09T10:50:26Z",
+    "updated": "2026-10-09T10:50:37Z",
+    "agent": "general",
+    "model": "{\"id\":\"kimi-k2.7-code\",\"providerID\":\"opencode-go\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_edfb87a81ffecMHGgHiPt2QOYk",
+    "title": "Retrain optic lobe without speed (@general subagent)",
+    "created": "2026-10-09T10:48:40Z",
+    "updated": "2026-10-09T10:49:39Z",
+    "agent": "general",
+    "model": "{\"id\":\"kimi-k2.7-code\",\"providerID\":\"opencode-go\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_edfbfa22effeK6pTMyxQtWJjZ2",
+    "title": "Assess vision integration status (@general subagent)",
+    "created": "2026-10-09T10:40:51Z",
+    "updated": "2026-10-09T10:42:31Z",
+    "agent": "general",
+    "model": "{\"id\":\"kimi-k2.7-code\",\"providerID\":\"opencode-go\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_edfc3dc63ffeO5BwZzVu432Wfq",
+    "title": "Run 12 progress check (@general subagent)",
+    "created": "2026-10-09T10:36:14Z",
+    "updated": "2026-10-09T10:37:13Z",
+    "agent": "general",
+    "model": "{\"id\":\"kimi-k2.7-code\",\"providerID\":\"opencode-go\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ee0c22559ffe9ZWs2puu3a7dFt",
+    "title": "Launch Run 12 training (@general subagent)",
+    "created": "2026-10-09T05:58:29Z",
+    "updated": "2026-10-09T05:59:11Z",
+    "agent": "general",
+    "model": "{\"id\":\"kimi-k2.7-code\",\"providerID\":\"opencode-go\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ee0cae123ffeokboqgFH5lWP7V",
+    "title": "Smoke test Run 12 changes (@general subagent)",
+    "created": "2026-10-09T05:48:57Z",
+    "updated": "2026-10-09T05:57:43Z",
+    "agent": "general",
+    "model": "{\"id\":\"kimi-k2.7-code\",\"providerID\":\"opencode-go\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ee0cf37e8ffemwzhTK0aAJRJOQ",
+    "title": "Check syntax of modified files (@general subagent)",
+    "created": "2026-10-09T05:44:13Z",
+    "updated": "2026-10-09T05:44:28Z",
+    "agent": "general",
+    "model": "{\"id\":\"kimi-k2.7-code\",\"providerID\":\"opencode-go\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ee2067e46ffe88lKtKmrxaQNfK",
+    "title": "Delete summary script (@general subagent)",
+    "created": "2026-10-09T00:04:13Z",
+    "updated": "2026-10-09T00:04:27Z",
+    "agent": "general",
+    "model": "{\"id\":\"kimi-k2.7-code\",\"providerID\":\"opencode-go\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ee2080d50ffeJ6LbvZWJb7ZkU6",
+    "title": "Summarize Run 11 results (@general subagent)",
+    "created": "2026-10-09T00:02:31Z",
+    "updated": "2026-10-09T00:03:32Z",
+    "agent": "general",
+    "model": "{\"id\":\"kimi-k2.7-code\",\"providerID\":\"opencode-go\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_efdcd5ad3ffes07xHo8EoN3YNz",
+    "title": "Map HuntWorld multi-agent support (@explore subagent)",
+    "created": "2026-10-03T14:37:15Z",
+    "updated": "2026-10-03T15:09:03Z",
+    "agent": "explore",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_f007b43f3ffe21cdcBuK4JVUyb",
+    "title": "Research scaled optic lobe design (@general subagent)",
+    "created": "2026-10-03T02:08:04Z",
+    "updated": "2026-10-03T02:16:26Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_f0095d950ffeYNjI1lRkFn7vCv",
+    "title": "Research non-visual fly senses (@general subagent)",
+    "created": "2026-10-03T01:39:01Z",
+    "updated": "2026-10-03T01:43:00Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_f009ab042ffe7eazxUEA8TfPyC",
+    "title": "Research fly vision anatomy (@general subagent)",
+    "created": "2026-10-03T01:33:44Z",
+    "updated": "2026-10-03T01:38:17Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_f00b4ea8bffeDl40sLszNZwVPf",
+    "title": "Find town role roster (@explore subagent)",
+    "created": "2026-10-03T01:05:05Z",
+    "updated": "2026-10-03T01:11:51Z",
+    "agent": "explore",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_f27a18d2bffe4nzAQgg7xozvqu",
+    "title": "Find connectivity monitor (@explore subagent)",
+    "created": "2026-09-25T11:41:03Z",
+    "updated": "2026-09-25T11:58:37Z",
+    "agent": "explore",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_f48418f27ffejHYpZ2VftUH0L4",
+    "title": "Quick check-in after vanished convo",
+    "created": "2026-09-19T03:38:26Z",
+    "updated": "2026-09-19T03:38:27Z",
+    "agent": "build",
+    "model": "{\"id\":\"glm-5.3-flash\",\"providerID\":\"opencode-go\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_fd0d8f48bffeHV0Hu0xk29vAnW",
+    "title": "Check D drive state (@explore subagent)",
+    "created": "2026-08-23T15:04:43Z",
+    "updated": "2026-08-23T15:28:20Z",
+    "agent": "explore",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_fd0d8fd1effeHSKpivMljl5DpP",
+    "title": "Survey C drive project files (@explore subagent)",
+    "created": "2026-08-23T15:04:40Z",
+    "updated": "2026-08-23T15:07:43Z",
+    "agent": "explore",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_fd63e5901ffeYjZcspdwhRjaLY",
+    "title": "Explore existing memory system (@explore subagent)",
+    "created": "2026-08-22T13:55:52Z",
+    "updated": "2026-08-22T14:02:16Z",
+    "agent": "explore",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_fe66e8771ffea3Hb9I0X4ndVol",
+    "title": "Morning handoff synopsis (@general subagent)",
+    "created": "2026-08-19T10:29:19Z",
+    "updated": "2026-08-19T10:30:51Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_feb53343cffeIAx39ZHwMsw77E",
+    "title": "Retry Round 36 specialty (@general subagent)",
+    "created": "2026-08-18T11:41:03Z",
+    "updated": "2026-08-18T11:55:00Z",
+    "agent": "general",
+    "model": "{\"id\":\"gpt-5.6-luna\",\"providerID\":\"opencode-go\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_feb533458ffe5gS7QrE7T8xUXp",
+    "title": "Retry Round 36 ancient (@general subagent)",
+    "created": "2026-08-18T11:41:03Z",
+    "updated": "2026-08-18T11:41:08Z",
+    "agent": "general",
+    "model": "{\"id\":\"gpt-5.6-luna\",\"providerID\":\"opencode-go\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_feb9ff4eeffefp0O6kTcNrpvSE",
+    "title": "Round 36 hybrids A diagnosis (@general subagent)",
+    "created": "2026-08-18T10:17:13Z",
+    "updated": "2026-08-18T11:39:09Z",
+    "agent": "general",
+    "model": "{\"id\":\"gpt-5.6-luna\",\"providerID\":\"opencode-go\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_feb9ff47bffeak44uiUK3e7rem",
+    "title": "Round 36 chimera diagnosis (@general subagent)",
+    "created": "2026-08-18T10:17:13Z",
+    "updated": "2026-08-18T11:29:26Z",
+    "agent": "general",
+    "model": "{\"id\":\"gpt-5.6-luna\",\"providerID\":\"opencode-go\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_feb9ff529ffeA3h6n6yUOJqzyB",
+    "title": "Round 36 leadership diagnosis (@general subagent)",
+    "created": "2026-08-18T10:17:13Z",
+    "updated": "2026-08-18T10:44:39Z",
+    "agent": "general",
+    "model": "{\"id\":\"gpt-5.6-luna\",\"providerID\":\"opencode-go\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_feb9ff4e1fferPzbWGJKx0qX8g",
+    "title": "Round 36 coding diagnosis (@general subagent)",
+    "created": "2026-08-18T10:17:13Z",
+    "updated": "2026-08-18T10:44:33Z",
+    "agent": "general",
+    "model": "{\"id\":\"gpt-5.6-luna\",\"providerID\":\"opencode-go\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_feb9ff4b6ffePdDH5GiQDJbUbo",
+    "title": "Round 36 hybrids B diagnosis (@general subagent)",
+    "created": "2026-08-18T10:17:13Z",
+    "updated": "2026-08-18T10:44:32Z",
+    "agent": "general",
+    "model": "{\"id\":\"gpt-5.6-luna\",\"providerID\":\"opencode-go\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_feb9ff48dffekyWPPRSmnkCxcK",
+    "title": "Round 36 hybrids C diagnosis (@general subagent)",
+    "created": "2026-08-18T10:17:13Z",
+    "updated": "2026-08-18T10:43:37Z",
+    "agent": "general",
+    "model": "{\"id\":\"gpt-5.6-luna\",\"providerID\":\"opencode-go\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_feb9ff46fffe2wnCZ521xqE5Ey",
+    "title": "Round 36 ancient diagnosis (@general subagent)",
+    "created": "2026-08-18T10:17:13Z",
+    "updated": "2026-08-18T10:43:00Z",
+    "agent": "general",
+    "model": "{\"id\":\"gpt-5.6-luna\",\"providerID\":\"opencode-go\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_feb9ff465ffe4uiznWfNKVda2c",
+    "title": "Round 36 specialty diagnosis (@general subagent)",
+    "created": "2026-08-18T10:17:13Z",
+    "updated": "2026-08-18T10:20:45Z",
+    "agent": "general",
+    "model": "{\"id\":\"gpt-5.6-luna\",\"providerID\":\"opencode-go\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_fedc30b7affeZT1lZKmymywWFX",
+    "title": "Round 29 leadership fix (@general subagent)",
+    "created": "2026-08-18T00:19:39Z",
+    "updated": "2026-08-18T00:31:24Z",
+    "agent": "general",
+    "model": "{\"id\":\"gpt-5.6-luna\",\"providerID\":\"opencode-go\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_fedc30b4fffeo3qL2v6KHOuQh5",
+    "title": "Round 29 hybrids B fix (@general subagent)",
+    "created": "2026-08-18T00:19:39Z",
+    "updated": "2026-08-18T00:31:22Z",
+    "agent": "general",
+    "model": "{\"id\":\"gpt-5.6-luna\",\"providerID\":\"opencode-go\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_fedc30b28ffenkzWCsmHe7uzuK",
+    "title": "Round 29 specialty fix (@general subagent)",
+    "created": "2026-08-18T00:19:39Z",
+    "updated": "2026-08-18T00:31:10Z",
+    "agent": "general",
+    "model": "{\"id\":\"gpt-5.6-luna\",\"providerID\":\"opencode-go\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_fedc30b64ffereqLXYBjmHQ8c7",
+    "title": "Round 29 coding fix (@general subagent)",
+    "created": "2026-08-18T00:19:39Z",
+    "updated": "2026-08-18T00:30:58Z",
+    "agent": "general",
+    "model": "{\"id\":\"gpt-5.6-luna\",\"providerID\":\"opencode-go\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_fedc30b3cfferHCFbOjvyV0ZQZ",
+    "title": "Round 29 chimeras fix (@general subagent)",
+    "created": "2026-08-18T00:19:39Z",
+    "updated": "2026-08-18T00:30:57Z",
+    "agent": "general",
+    "model": "{\"id\":\"gpt-5.6-luna\",\"providerID\":\"opencode-go\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_fedc30b32ffeszZhorS2vd4qUi",
+    "title": "Round 29 ancient fix (@general subagent)",
+    "created": "2026-08-18T00:19:39Z",
+    "updated": "2026-08-18T00:30:30Z",
+    "agent": "general",
+    "model": "{\"id\":\"gpt-5.6-luna\",\"providerID\":\"opencode-go\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_fedc30b58ffe8vpSzHLLZ7m3p5",
+    "title": "Round 29 hybrids A fix (@general subagent)",
+    "created": "2026-08-18T00:19:39Z",
+    "updated": "2026-08-18T00:19:48Z",
+    "agent": "general",
+    "model": "{\"id\":\"gpt-5.6-luna\",\"providerID\":\"opencode-go\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_fedc30b45ffeZDnNFOEO4Iy2eb",
+    "title": "Round 29 hybrids C fix (@general subagent)",
+    "created": "2026-08-18T00:19:39Z",
+    "updated": "2026-08-18T00:19:48Z",
+    "agent": "general",
+    "model": "{\"id\":\"gpt-5.6-luna\",\"providerID\":\"opencode-go\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ff075cb7dffesX4Wd57oCmxiNX",
+    "title": "Confirm real backend held (@break-agent subagent)",
+    "created": "2026-08-17T11:45:10Z",
+    "updated": "2026-08-17T12:10:16Z",
+    "agent": "break-agent",
+    "model": "{\"id\":\"gpt-5.6-luna\",\"providerID\":\"opencode-go\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ff07d4e22ffeGUh99elI4rLtUQ",
+    "title": "Final real GGUF review (@break-agent subagent)",
+    "created": "2026-08-17T11:36:58Z",
+    "updated": "2026-08-17T11:44:21Z",
+    "agent": "break-agent",
+    "model": "{\"id\":\"gpt-5.6-luna\",\"providerID\":\"opencode-go\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ff0887c96ffepVkb50TT96qDfp",
+    "title": "Attack real GGUF path (@break-agent subagent)",
+    "created": "2026-08-17T11:24:45Z",
+    "updated": "2026-08-17T11:36:01Z",
+    "agent": "break-agent",
+    "model": "{\"id\":\"gpt-5.6-luna\",\"providerID\":\"opencode-go\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ff0ab2b48ffeCnG54cIUL1aKu7",
+    "title": "Verify GGUF hardening (@break-agent subagent)",
+    "created": "2026-08-17T10:46:52Z",
+    "updated": "2026-08-17T10:55:58Z",
+    "agent": "break-agent",
+    "model": "{\"id\":\"gpt-5.6-luna\",\"providerID\":\"opencode-go\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ff0afb0a3ffe7q9PK7rXVRxh1g",
+    "title": "Attack quantized backend (@break-agent subagent)",
+    "created": "2026-08-17T10:41:56Z",
+    "updated": "2026-08-17T10:46:18Z",
+    "agent": "break-agent",
+    "model": "{\"id\":\"gpt-5.6-luna\",\"providerID\":\"opencode-go\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ff0d2b00affey3MiiHxVVJqaoj",
+    "title": "Round 28 specialty (@general subagent)",
+    "created": "2026-08-17T10:03:42Z",
+    "updated": "2026-08-17T10:39:43Z",
+    "agent": "general",
+    "model": "{\"id\":\"gpt-5.6-luna\",\"providerID\":\"opencode-go\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ff0d2b015ffeTwsO0zyJ9fcEzN",
+    "title": "Round 28 ancient (@general subagent)",
+    "created": "2026-08-17T10:03:42Z",
+    "updated": "2026-08-17T10:28:11Z",
+    "agent": "general",
+    "model": "{\"id\":\"gpt-5.6-luna\",\"providerID\":\"opencode-go\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ff0d2b053ffezgcpCAf2Z9b1Np",
+    "title": "Round 28 hybrids C (@general subagent)",
+    "created": "2026-08-17T10:03:42Z",
+    "updated": "2026-08-17T10:26:29Z",
+    "agent": "general",
+    "model": "{\"id\":\"gpt-5.6-luna\",\"providerID\":\"opencode-go\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ff0d2b021ffe1FHmNSK936ROA3",
+    "title": "Round 28 chimeras (@general subagent)",
+    "created": "2026-08-17T10:03:42Z",
+    "updated": "2026-08-17T10:23:36Z",
+    "agent": "general",
+    "model": "{\"id\":\"gpt-5.6-luna\",\"providerID\":\"opencode-go\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ff0d2b0e9ffe5LturKL3mnKLhy",
+    "title": "Round 28 hybrids B (@general subagent)",
+    "created": "2026-08-17T10:03:42Z",
+    "updated": "2026-08-17T10:21:24Z",
+    "agent": "general",
+    "model": "{\"id\":\"gpt-5.6-luna\",\"providerID\":\"opencode-go\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ff0d2b110ffe9EUpBv0XYR8e4h",
+    "title": "Round 28 hybrids A (@general subagent)",
+    "created": "2026-08-17T10:03:42Z",
+    "updated": "2026-08-17T10:21:16Z",
+    "agent": "general",
+    "model": "{\"id\":\"gpt-5.6-luna\",\"providerID\":\"opencode-go\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ff0d2b0f4ffeO538YJenJ1A8fY",
+    "title": "Round 28 coding core (@general subagent)",
+    "created": "2026-08-17T10:03:42Z",
+    "updated": "2026-08-17T10:20:50Z",
+    "agent": "general",
+    "model": "{\"id\":\"gpt-5.6-luna\",\"providerID\":\"opencode-go\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ff0d2b148ffe1QucjRcqBjZdEV",
+    "title": "Round 28 leadership (@general subagent)",
+    "created": "2026-08-17T10:03:42Z",
+    "updated": "2026-08-17T10:04:42Z",
+    "agent": "general",
+    "model": "{\"id\":\"gpt-5.6-luna\",\"providerID\":\"opencode-go\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ff27e40d2ffevRVbdSBSNmTlqN",
+    "title": "Verify recovery catch (@break-agent subagent)",
+    "created": "2026-08-17T02:16:42Z",
+    "updated": "2026-08-17T02:19:55Z",
+    "agent": "break-agent",
+    "model": "{\"id\":\"gpt-5.6-luna\",\"providerID\":\"opencode-go\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ff2886603ffeJC1zTzhUGtdCc4",
+    "title": "Confirm optimized build held (@break-agent subagent)",
+    "created": "2026-08-17T02:05:37Z",
+    "updated": "2026-08-17T02:15:47Z",
+    "agent": "break-agent",
+    "model": "{\"id\":\"gpt-5.6-luna\",\"providerID\":\"opencode-go\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ff28c6780ffexqt0bfZAumnkf3",
+    "title": "Attack optimized engine (@break-agent subagent)",
+    "created": "2026-08-17T02:01:14Z",
+    "updated": "2026-08-17T02:05:06Z",
+    "agent": "break-agent",
+    "model": "{\"id\":\"gpt-5.6-luna\",\"providerID\":\"opencode-go\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ff298fc90ffe9VUIYE1I5EbrA3",
+    "title": "RAM audit hybrids (@general subagent)",
+    "created": "2026-08-17T01:47:30Z",
+    "updated": "2026-08-17T01:58:39Z",
+    "agent": "general",
+    "model": "{\"id\":\"gpt-5.6-luna\",\"providerID\":\"opencode-go\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ff298fc62ffe3CP8rKY6UceI4X",
+    "title": "RAM audit ancient (@general subagent)",
+    "created": "2026-08-17T01:47:30Z",
+    "updated": "2026-08-17T01:53:01Z",
+    "agent": "general",
+    "model": "{\"id\":\"gpt-5.6-luna\",\"providerID\":\"opencode-go\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ff298fc7effeQy2RP47BSLO62w",
+    "title": "RAM audit scheduling (@general subagent)",
+    "created": "2026-08-17T01:47:30Z",
+    "updated": "2026-08-17T01:52:53Z",
+    "agent": "general",
+    "model": "{\"id\":\"gpt-5.6-luna\",\"providerID\":\"opencode-go\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ff298fca0ffeImNJpLqUW1RflX",
+    "title": "RAM audit coding (@general subagent)",
+    "created": "2026-08-17T01:47:30Z",
+    "updated": "2026-08-17T01:52:43Z",
+    "agent": "general",
+    "model": "{\"id\":\"gpt-5.6-luna\",\"providerID\":\"opencode-go\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ff298fc56ffeOPVTJahsNe3fCz",
+    "title": "RAM audit specialty (@general subagent)",
+    "created": "2026-08-17T01:47:30Z",
+    "updated": "2026-08-17T01:52:27Z",
+    "agent": "general",
+    "model": "{\"id\":\"gpt-5.6-luna\",\"providerID\":\"opencode-go\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ff298fc71ffepdmFHFvxZmuvXI",
+    "title": "RAM audit chimera (@general subagent)",
+    "created": "2026-08-17T01:47:30Z",
+    "updated": "2026-08-17T01:52:12Z",
+    "agent": "general",
+    "model": "{\"id\":\"gpt-5.6-luna\",\"providerID\":\"opencode-go\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ff298fcc4fferNK7BpulyEOmu3",
+    "title": "RAM audit leadership (@general subagent)",
+    "created": "2026-08-17T01:47:29Z",
+    "updated": "2026-08-17T01:51:48Z",
+    "agent": "general",
+    "model": "{\"id\":\"gpt-5.6-luna\",\"providerID\":\"opencode-go\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ff298fc49ffeyzO7qHagHzTGH1",
+    "title": "RAM audit testing (@general subagent)",
+    "created": "2026-08-17T01:47:30Z",
+    "updated": "2026-08-17T01:50:56Z",
+    "agent": "general",
+    "model": "{\"id\":\"gpt-5.6-luna\",\"providerID\":\"opencode-go\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ff2b190a8ffexEGo8e0EtftMR0",
+    "title": "Confirm engine held (@break-agent subagent)",
+    "created": "2026-08-17T01:20:39Z",
+    "updated": "2026-08-17T01:29:01Z",
+    "agent": "break-agent",
+    "model": "{\"id\":\"gpt-5.6-luna\",\"providerID\":\"opencode-go\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ff2bf59c3ffexo3C68RmH0mbGf",
+    "title": "Verify final engine defenses (@break-agent subagent)",
+    "created": "2026-08-17T01:05:35Z",
+    "updated": "2026-08-17T01:19:59Z",
+    "agent": "break-agent",
+    "model": "{\"id\":\"gpt-5.6-luna\",\"providerID\":\"opencode-go\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ff2c47e11ffeXdkWFAXonO1YeG",
+    "title": "Final grey-hat attack (@break-agent subagent)",
+    "created": "2026-08-17T00:59:58Z",
+    "updated": "2026-08-17T01:04:51Z",
+    "agent": "break-agent",
+    "model": "{\"id\":\"gpt-5.6-luna\",\"providerID\":\"opencode-go\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ff2c97b0dffeTTW1OppLz3GOGU",
+    "title": "Reattack patched engine (@break-agent subagent)",
+    "created": "2026-08-17T00:54:31Z",
+    "updated": "2026-08-17T00:57:57Z",
+    "agent": "break-agent",
+    "model": "{\"id\":\"gpt-5.6-luna\",\"providerID\":\"opencode-go\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ff2ced39cffeRASYa55OtI7GRV",
+    "title": "Grey-hat engine attack (@break-agent subagent)",
+    "created": "2026-08-17T00:48:41Z",
+    "updated": "2026-08-17T00:51:28Z",
+    "agent": "break-agent",
+    "model": "{\"id\":\"gpt-5.6-luna\",\"providerID\":\"opencode-go\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ff3e44fb7ffeGfpTm9xkgcTsZS",
+    "title": "Review engine testing (@general subagent)",
+    "created": "2026-08-16T19:45:36Z",
+    "updated": "2026-08-17T00:08:18Z",
+    "agent": "general",
+    "model": "{\"id\":\"gpt-5.6-luna\",\"providerID\":\"opencode-go\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ff3e44fc7ffeOjEyG8qbiT0to3",
+    "title": "Review inference backend (@general subagent)",
+    "created": "2026-08-16T19:45:36Z",
+    "updated": "2026-08-16T19:49:22Z",
+    "agent": "general",
+    "model": "{\"id\":\"gpt-5.6-luna\",\"providerID\":\"opencode-go\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ff3e44fd7ffecpDzLU3jyeIjLu",
+    "title": "Review engine architecture (@general subagent)",
+    "created": "2026-08-16T19:45:36Z",
+    "updated": "2026-08-16T19:46:11Z",
+    "agent": "general",
+    "model": "{\"id\":\"gpt-5.6-luna\",\"providerID\":\"opencode-go\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ff3ec6d4dffeY6a7hDW0ALlQQv",
+    "title": "Round 27 coding synthesis (@general subagent)",
+    "created": "2026-08-16T19:36:44Z",
+    "updated": "2026-08-16T19:40:59Z",
+    "agent": "general",
+    "model": "{\"id\":\"gpt-5.6-luna\",\"providerID\":\"opencode-go\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ff3ec6cfdffe2KLc77YJTpXv5p",
+    "title": "Round 27 hybrids B synthesis (@general subagent)",
+    "created": "2026-08-16T19:36:44Z",
+    "updated": "2026-08-16T19:37:38Z",
+    "agent": "general",
+    "model": "{\"id\":\"gpt-5.6-luna\",\"providerID\":\"opencode-go\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ff3ec6c8dffe7ad9cjhAxDxJpP",
+    "title": "Round 27 specialty synthesis (@general subagent)",
+    "created": "2026-08-16T19:36:44Z",
+    "updated": "2026-08-16T19:37:37Z",
+    "agent": "general",
+    "model": "{\"id\":\"gpt-5.6-luna\",\"providerID\":\"opencode-go\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ff3ec6cd1ffeuLCUTTrt4wPi3J",
+    "title": "Round 27 chimera synthesis (@general subagent)",
+    "created": "2026-08-16T19:36:44Z",
+    "updated": "2026-08-16T19:37:22Z",
+    "agent": "general",
+    "model": "{\"id\":\"gpt-5.6-luna\",\"providerID\":\"opencode-go\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ff3ec6cedffe12WMePjHkgjoFn",
+    "title": "Round 27 hybrids C synthesis (@general subagent)",
+    "created": "2026-08-16T19:36:44Z",
+    "updated": "2026-08-16T19:37:06Z",
+    "agent": "general",
+    "model": "{\"id\":\"gpt-5.6-luna\",\"providerID\":\"opencode-go\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ff3ec6d2fffereHANT0fdo4j5i",
+    "title": "Round 27 hybrids A synthesis (@general subagent)",
+    "created": "2026-08-16T19:36:44Z",
+    "updated": "2026-08-16T19:37:06Z",
+    "agent": "general",
+    "model": "{\"id\":\"gpt-5.6-luna\",\"providerID\":\"opencode-go\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ff3ec6cb4ffe5CcbA8AGVudk5s",
+    "title": "Round 27 ancient synthesis (@general subagent)",
+    "created": "2026-08-16T19:36:44Z",
+    "updated": "2026-08-16T19:37:04Z",
+    "agent": "general",
+    "model": "{\"id\":\"gpt-5.6-luna\",\"providerID\":\"opencode-go\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ff3ec6d6afferHrmLQb5c74w5h",
+    "title": "Round 27 leadership synthesis (@general subagent)",
+    "created": "2026-08-16T19:36:44Z",
+    "updated": "2026-08-16T19:37:02Z",
+    "agent": "general",
+    "model": "{\"id\":\"gpt-5.6-luna\",\"providerID\":\"opencode-go\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ff3ee220fffeMu0U64m27jHwgw",
+    "title": "Retry Round 26 specialty (@general subagent)",
+    "created": "2026-08-16T19:34:52Z",
+    "updated": "2026-08-16T19:35:15Z",
+    "agent": "general",
+    "model": "{\"id\":\"gpt-5.6-luna\",\"providerID\":\"opencode-go\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ff3eec9d0ffeIIiBLJ0eIOCDkp",
+    "title": "Round 26 specialty specs (@general subagent)",
+    "created": "2026-08-16T19:34:09Z",
+    "updated": "2026-08-16T19:34:42Z",
+    "agent": "general",
+    "model": "{\"id\":\"gpt-5.6-luna\",\"providerID\":\"opencode-go\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ff3eec9efffeHa5vO8USOwivq6",
+    "title": "Round 26 chimera specs (@general subagent)",
+    "created": "2026-08-16T19:34:09Z",
+    "updated": "2026-08-16T19:34:40Z",
+    "agent": "general",
+    "model": "{\"id\":\"gpt-5.6-luna\",\"providerID\":\"opencode-go\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ff3eeca3bffe9ubdTJ3yBaJugg",
+    "title": "Round 26 leadership specs (@general subagent)",
+    "created": "2026-08-16T19:34:09Z",
+    "updated": "2026-08-16T19:34:38Z",
+    "agent": "general",
+    "model": "{\"id\":\"gpt-5.6-luna\",\"providerID\":\"opencode-go\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ff3eec9e0ffe5MaTeYjLvYYpm4",
+    "title": "Round 26 ancient specs (@general subagent)",
+    "created": "2026-08-16T19:34:09Z",
+    "updated": "2026-08-16T19:34:36Z",
+    "agent": "general",
+    "model": "{\"id\":\"gpt-5.6-luna\",\"providerID\":\"opencode-go\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ff3eeca13ffe5yOLq4uiez3zq8",
+    "title": "Round 26 hybrids B specs (@general subagent)",
+    "created": "2026-08-16T19:34:09Z",
+    "updated": "2026-08-16T19:34:33Z",
+    "agent": "general",
+    "model": "{\"id\":\"gpt-5.6-luna\",\"providerID\":\"opencode-go\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ff3eeca1fffe0nK4ulsz79KPDL",
+    "title": "Round 26 hybrids A specs (@general subagent)",
+    "created": "2026-08-16T19:34:09Z",
+    "updated": "2026-08-16T19:34:33Z",
+    "agent": "general",
+    "model": "{\"id\":\"gpt-5.6-luna\",\"providerID\":\"opencode-go\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ff3eeca29ffe3GgLe3XTK9y6g7",
+    "title": "Round 26 coding specs (@general subagent)",
+    "created": "2026-08-16T19:34:09Z",
+    "updated": "2026-08-16T19:34:30Z",
+    "agent": "general",
+    "model": "{\"id\":\"gpt-5.6-luna\",\"providerID\":\"opencode-go\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ff3eec9ffffepe6IrX2pcapR7X",
+    "title": "Round 26 hybrids C specs (@general subagent)",
+    "created": "2026-08-16T19:34:09Z",
+    "updated": "2026-08-16T19:34:28Z",
+    "agent": "general",
+    "model": "{\"id\":\"gpt-5.6-luna\",\"providerID\":\"opencode-go\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ff3f53d1dffeWie6WQxaTubdFf",
+    "title": "Round 25 chimeras (@general subagent)",
+    "created": "2026-08-16T19:27:06Z",
+    "updated": "2026-08-16T19:27:42Z",
+    "agent": "general",
+    "model": "{\"id\":\"gpt-5.6-luna\",\"providerID\":\"opencode-go\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ff3f53da5ffeaaW0uj7XeqCLRg",
+    "title": "Round 25 hybrids A (@general subagent)",
+    "created": "2026-08-16T19:27:06Z",
+    "updated": "2026-08-16T19:27:40Z",
+    "agent": "general",
+    "model": "{\"id\":\"gpt-5.6-luna\",\"providerID\":\"opencode-go\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ff3f53dd3ffesz1U1jozYl2fm7",
+    "title": "Round 25 coding core (@general subagent)",
+    "created": "2026-08-16T19:27:06Z",
+    "updated": "2026-08-16T19:27:40Z",
+    "agent": "general",
+    "model": "{\"id\":\"gpt-5.6-luna\",\"providerID\":\"opencode-go\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ff3f53ce5ffeOQ9EzIGcPH0XeA",
+    "title": "Round 25 specialty (@general subagent)",
+    "created": "2026-08-16T19:27:07Z",
+    "updated": "2026-08-16T19:27:38Z",
+    "agent": "general",
+    "model": "{\"id\":\"gpt-5.6-luna\",\"providerID\":\"opencode-go\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ff3f53e06ffeNTBHQGfMfyONj7",
+    "title": "Round 25 leadership (@general subagent)",
+    "created": "2026-08-16T19:27:06Z",
+    "updated": "2026-08-16T19:27:36Z",
+    "agent": "general",
+    "model": "{\"id\":\"gpt-5.6-luna\",\"providerID\":\"opencode-go\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ff3f53d75ffeG9uZksStBqKJ7b",
+    "title": "Round 25 hybrids B (@general subagent)",
+    "created": "2026-08-16T19:27:06Z",
+    "updated": "2026-08-16T19:27:32Z",
+    "agent": "general",
+    "model": "{\"id\":\"gpt-5.6-luna\",\"providerID\":\"opencode-go\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ff3f53d46ffe7FddCQUHiGK16s",
+    "title": "Round 25 hybrids C (@general subagent)",
+    "created": "2026-08-16T19:27:06Z",
+    "updated": "2026-08-16T19:27:31Z",
+    "agent": "general",
+    "model": "{\"id\":\"gpt-5.6-luna\",\"providerID\":\"opencode-go\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ff3f53cf9ffem4x6fK3xoW2tHT",
+    "title": "Round 25 ancient (@general subagent)",
+    "created": "2026-08-16T19:27:07Z",
+    "updated": "2026-08-16T19:27:24Z",
+    "agent": "general",
+    "model": "{\"id\":\"gpt-5.6-luna\",\"providerID\":\"opencode-go\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ff3fbd533ffe1YdYjU95YiaaF7",
+    "title": "Round 24 chimeras (@general subagent)",
+    "created": "2026-08-16T19:19:54Z",
+    "updated": "2026-08-16T19:20:28Z",
+    "agent": "general",
+    "model": "{\"id\":\"gpt-5.6-luna\",\"providerID\":\"opencode-go\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ff3fbd39effeBZsD2NeRHuKKPr",
+    "title": "Round 24 specialty (@general subagent)",
+    "created": "2026-08-16T19:19:55Z",
+    "updated": "2026-08-16T19:20:28Z",
+    "agent": "general",
+    "model": "{\"id\":\"gpt-5.6-luna\",\"providerID\":\"opencode-go\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ff3fbd5faffeMI46diIr0kALqF",
+    "title": "Round 24 leadership (@general subagent)",
+    "created": "2026-08-16T19:19:54Z",
+    "updated": "2026-08-16T19:20:27Z",
+    "agent": "general",
+    "model": "{\"id\":\"gpt-5.6-luna\",\"providerID\":\"opencode-go\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ff3fbd56affe2cmUwSyhnztAyU",
+    "title": "Round 24 coding core (@general subagent)",
+    "created": "2026-08-16T19:19:54Z",
+    "updated": "2026-08-16T19:20:26Z",
+    "agent": "general",
+    "model": "{\"id\":\"gpt-5.6-luna\",\"providerID\":\"opencode-go\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ff3fbd54affeyobOsP0arp32Md",
+    "title": "Round 24 hybrids B (@general subagent)",
+    "created": "2026-08-16T19:19:54Z",
+    "updated": "2026-08-16T19:20:24Z",
+    "agent": "general",
+    "model": "{\"id\":\"gpt-5.6-luna\",\"providerID\":\"opencode-go\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ff3fbd53effeKiiVsWK6FPVGwm",
+    "title": "Round 24 hybrids C (@general subagent)",
+    "created": "2026-08-16T19:19:54Z",
+    "updated": "2026-08-16T19:20:22Z",
+    "agent": "general",
+    "model": "{\"id\":\"gpt-5.6-luna\",\"providerID\":\"opencode-go\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ff3fbd555ffeJL4vBJT47T1Ddx",
+    "title": "Round 24 hybrids A (@general subagent)",
+    "created": "2026-08-16T19:19:54Z",
+    "updated": "2026-08-16T19:20:13Z",
+    "agent": "general",
+    "model": "{\"id\":\"gpt-5.6-luna\",\"providerID\":\"opencode-go\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ff3fbd3dcffeoZC0IpurX9RzWj",
+    "title": "Round 24 ancient (@general subagent)",
+    "created": "2026-08-16T19:19:55Z",
+    "updated": "2026-08-16T19:20:07Z",
+    "agent": "general",
+    "model": "{\"id\":\"gpt-5.6-luna\",\"providerID\":\"opencode-go\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ff460b0e6ffewOzIk8bUuucvSE",
+    "title": "Round 23 ancient (@general subagent)",
+    "created": "2026-08-16T17:29:44Z",
+    "updated": "2026-08-16T17:30:20Z",
+    "agent": "general",
+    "model": "{\"id\":\"gpt-5.6-luna\",\"providerID\":\"opencode-go\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ff460b1b3ffeXMzAE7dXPGz60F",
+    "title": "Round 23 hybrids A (@general subagent)",
+    "created": "2026-08-16T17:29:44Z",
+    "updated": "2026-08-16T17:30:16Z",
+    "agent": "general",
+    "model": "{\"id\":\"gpt-5.6-luna\",\"providerID\":\"opencode-go\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ff460b0cfffeJmz3Wj6uEuUFcY",
+    "title": "Round 23 specialty (@general subagent)",
+    "created": "2026-08-16T17:29:45Z",
+    "updated": "2026-08-16T17:30:15Z",
+    "agent": "general",
+    "model": "{\"id\":\"gpt-5.6-luna\",\"providerID\":\"opencode-go\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ff460b13cffeUliUpcMggdxDgs",
+    "title": "Round 23 hybrids C (@general subagent)",
+    "created": "2026-08-16T17:29:44Z",
+    "updated": "2026-08-16T17:30:14Z",
+    "agent": "general",
+    "model": "{\"id\":\"gpt-5.6-luna\",\"providerID\":\"opencode-go\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ff460b114ffetKuExMZ8kD1mVS",
+    "title": "Round 23 chimeras (@general subagent)",
+    "created": "2026-08-16T17:29:44Z",
+    "updated": "2026-08-16T17:30:12Z",
+    "agent": "general",
+    "model": "{\"id\":\"gpt-5.6-luna\",\"providerID\":\"opencode-go\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ff460b1faffeatZWNLFGauj8Y5",
+    "title": "Round 23 leadership (@general subagent)",
+    "created": "2026-08-16T17:29:44Z",
+    "updated": "2026-08-16T17:30:10Z",
+    "agent": "general",
+    "model": "{\"id\":\"gpt-5.6-luna\",\"providerID\":\"opencode-go\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ff460b19effen8z1znksWmIrvT",
+    "title": "Round 23 hybrids B (@general subagent)",
+    "created": "2026-08-16T17:29:44Z",
+    "updated": "2026-08-16T17:30:07Z",
+    "agent": "general",
+    "model": "{\"id\":\"gpt-5.6-luna\",\"providerID\":\"opencode-go\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ff460b1ccffe11cnYVx1DZJ31J",
+    "title": "Round 23 coding core (@general subagent)",
+    "created": "2026-08-16T17:29:44Z",
+    "updated": "2026-08-16T17:30:05Z",
+    "agent": "general",
+    "model": "{\"id\":\"gpt-5.6-luna\",\"providerID\":\"opencode-go\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ff787e54cffe0OewGV7iexc4hh",
+    "title": "Round 22: Chimeras (10) (@general subagent)",
+    "created": "2026-08-16T02:48:04Z",
+    "updated": "2026-08-16T02:50:43Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ff7881cb1ffekTGiZpsFx4v5ms",
+    "title": "Round 22: Hybrids A (7) (@general subagent)",
+    "created": "2026-08-16T02:47:49Z",
+    "updated": "2026-08-16T02:50:10Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ff7880c20ffewAYlq8gKUAe7r1",
+    "title": "Round 22: Hybrids B (7) (@general subagent)",
+    "created": "2026-08-16T02:47:54Z",
+    "updated": "2026-08-16T02:50:08Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ff7883d16ffe9JWVfNewFKpwKo",
+    "title": "Round 22: Leadership (7) (@general subagent)",
+    "created": "2026-08-16T02:47:41Z",
+    "updated": "2026-08-16T02:50:00Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ff787c384ffePoHGZ0olFRd3NK",
+    "title": "Round 22: Specialty (9) (@general subagent)",
+    "created": "2026-08-16T02:48:12Z",
+    "updated": "2026-08-16T02:49:41Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ff787fbe6ffeLKYBNm48pkCsK4",
+    "title": "Round 22: Hybrids C+specials (6) (@general subagent)",
+    "created": "2026-08-16T02:47:58Z",
+    "updated": "2026-08-16T02:49:34Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ff787d4b1ffexSjGWyp5Bp0uM0",
+    "title": "Round 22: Ancient (7) (@general subagent)",
+    "created": "2026-08-16T02:48:08Z",
+    "updated": "2026-08-16T02:49:17Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ff7882d50ffe87GXINIl764QjV",
+    "title": "Round 22: Coding core (7) (@general subagent)",
+    "created": "2026-08-16T02:47:45Z",
+    "updated": "2026-08-16T02:48:53Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ff792ce9effejWdHJGQ4krq9vz",
+    "title": "Round 21: Ancient (7) (@general subagent)",
+    "created": "2026-08-16T02:36:08Z",
+    "updated": "2026-08-16T02:38:26Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ff792be36ffehhMhU3z7t4ZBMg",
+    "title": "Round 21: Specialty (9) (@general subagent)",
+    "created": "2026-08-16T02:36:13Z",
+    "updated": "2026-08-16T02:38:04Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ff793074fffenCHsVnajUN3Vtf",
+    "title": "Round 21: Hybrids B (7) (@general subagent)",
+    "created": "2026-08-16T02:35:54Z",
+    "updated": "2026-08-16T02:38:00Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ff792f8c0ffeDg7Slssjx5UYaF",
+    "title": "Round 21: Hybrids C+specials (6) (@general subagent)",
+    "created": "2026-08-16T02:35:58Z",
+    "updated": "2026-08-16T02:37:51Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ff7931831ffeEPM1ujAPweQF4s",
+    "title": "Round 21: Hybrids A (7) (@general subagent)",
+    "created": "2026-08-16T02:35:50Z",
+    "updated": "2026-08-16T02:37:16Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ff79335f3ffeeSaDUzNeihGpF5",
+    "title": "Round 21: Leadership (7) (@general subagent)",
+    "created": "2026-08-16T02:35:42Z",
+    "updated": "2026-08-16T02:37:12Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ff792de1bffeZfA2Hjht7NuTab",
+    "title": "Round 21: Chimeras (10) (@general subagent)",
+    "created": "2026-08-16T02:36:04Z",
+    "updated": "2026-08-16T02:37:12Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ff793272dffe4Al2ATH3vyXkz0",
+    "title": "Round 21: Coding core (7) (@general subagent)",
+    "created": "2026-08-16T02:35:46Z",
+    "updated": "2026-08-16T02:36:51Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ff7a5fcf7ffe6c2YjNVbQDkEgF",
+    "title": "Round 20: Ancient (7) (@general subagent)",
+    "created": "2026-08-16T02:15:11Z",
+    "updated": "2026-08-16T02:16:48Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ff7a5edd0ffeeVpvGQrFzmwphH",
+    "title": "Round 20: Specialty (9) (@general subagent)",
+    "created": "2026-08-16T02:15:15Z",
+    "updated": "2026-08-16T02:16:43Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ff7a60e7dffepeu9d9TjDEG0sq",
+    "title": "Round 20: Chimeras (10) (@general subagent)",
+    "created": "2026-08-16T02:15:07Z",
+    "updated": "2026-08-16T02:16:36Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ff7a6552effeV2IIkoxs0HNQ6Z",
+    "title": "Round 20: Coding core (7) (@general subagent)",
+    "created": "2026-08-16T02:14:49Z",
+    "updated": "2026-08-16T02:16:35Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ff7a6262bffesZI9HFX7V4nVg8",
+    "title": "Round 20: Hybrids C+specials (6) (@general subagent)",
+    "created": "2026-08-16T02:15:01Z",
+    "updated": "2026-08-16T02:16:23Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ff7a64623ffetKkSawr8q6xR13",
+    "title": "Round 20: Hybrids A (7) (@general subagent)",
+    "created": "2026-08-16T02:14:53Z",
+    "updated": "2026-08-16T02:16:16Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ff7a66521ffedaXr4F7Dnc3BgF",
+    "title": "Round 20: Leadership (7) (@general subagent)",
+    "created": "2026-08-16T02:14:45Z",
+    "updated": "2026-08-16T02:16:10Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ff7a63579ffe3wjBKliIK66cQm",
+    "title": "Round 20: Hybrids B (7) (@general subagent)",
+    "created": "2026-08-16T02:14:57Z",
+    "updated": "2026-08-16T02:15:59Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ff803d7dfffear8WFByqxNFZlc",
+    "title": "R19 final specialty cluster (@general subagent)",
+    "created": "2026-08-16T00:32:40Z",
+    "updated": "2026-08-16T00:36:07Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ff803e83bffe0InyvIgiwA1jpk",
+    "title": "R19 final chimeras cluster (@general subagent)",
+    "created": "2026-08-16T00:32:36Z",
+    "updated": "2026-08-16T00:35:13Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ff8040551ffeI164Ut1C4oPnij",
+    "title": "R19 final hybrids A cluster (@general subagent)",
+    "created": "2026-08-16T00:32:29Z",
+    "updated": "2026-08-16T00:34:57Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ff803f3daffegq6xW9rMZUz6OR",
+    "title": "R19 final hybrids C cluster (@general subagent)",
+    "created": "2026-08-16T00:32:33Z",
+    "updated": "2026-08-16T00:34:21Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ff803e027ffe8TApMvs5TP5uZK",
+    "title": "R19 final ancient cluster (@general subagent)",
+    "created": "2026-08-16T00:32:38Z",
+    "updated": "2026-08-16T00:34:17Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ff803fbfaffe52ARo97vpQCRdQ",
+    "title": "R19 final hybrids B cluster (@general subagent)",
+    "created": "2026-08-16T00:32:31Z",
+    "updated": "2026-08-16T00:34:10Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ff80416d5ffeJuk4fsPmJDKlOb",
+    "title": "R19 final leadership cluster (@general subagent)",
+    "created": "2026-08-16T00:32:24Z",
+    "updated": "2026-08-16T00:33:42Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ff8040e2affeF5xsfSg0vgz4N4",
+    "title": "R19 final coding core cluster (@general subagent)",
+    "created": "2026-08-16T00:32:27Z",
+    "updated": "2026-08-16T00:33:27Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ff8100c34ffe7sYfp3qHByYexp",
+    "title": "R18 hybrids C cluster (@general subagent)",
+    "created": "2026-08-16T00:19:21Z",
+    "updated": "2026-08-16T00:31:17Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ff80ffdddffeNgSDuH67o85Ber",
+    "title": "R18 chimeras cluster (@general subagent)",
+    "created": "2026-08-16T00:19:24Z",
+    "updated": "2026-08-16T00:20:54Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ff810345fffe3wkwso2cdjPwJg",
+    "title": "R18 leadership cluster (@general subagent)",
+    "created": "2026-08-16T00:19:10Z",
+    "updated": "2026-08-16T00:20:51Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ff8102ac3ffeM9sol9lmzaNH2l",
+    "title": "R18 coding core cluster (@general subagent)",
+    "created": "2026-08-16T00:19:13Z",
+    "updated": "2026-08-16T00:20:51Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ff80fea48ffebqYR2axCB8xeIo",
+    "title": "R18 specialty cluster (@general subagent)",
+    "created": "2026-08-16T00:19:29Z",
+    "updated": "2026-08-16T00:20:36Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ff810168dffeFn0J1envDdONrU",
+    "title": "R18 hybrids B cluster (@general subagent)",
+    "created": "2026-08-16T00:19:18Z",
+    "updated": "2026-08-16T00:20:35Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ff80ff4ebffeeYGPWmm88OQjPO",
+    "title": "R18 ancient cluster (@general subagent)",
+    "created": "2026-08-16T00:19:27Z",
+    "updated": "2026-08-16T00:20:29Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ff81020d3ffeYOJe1bB6azAASN",
+    "title": "R18 hybrids A cluster (@general subagent)",
+    "created": "2026-08-16T00:19:15Z",
+    "updated": "2026-08-16T00:20:24Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ff81246c0ffe2J5w7eFFyCwLbi",
+    "title": "R17 specialty cluster (@general subagent)",
+    "created": "2026-08-16T00:16:55Z",
+    "updated": "2026-08-16T00:17:52Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ff8126a5cffexPAZ8WfuVXBsgT",
+    "title": "R17 hybrids C cluster (@general subagent)",
+    "created": "2026-08-16T00:16:45Z",
+    "updated": "2026-08-16T00:17:48Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ff8125b13ffe4oZ4xj4DCOOjo7",
+    "title": "R17 chimeras cluster (@general subagent)",
+    "created": "2026-08-16T00:16:49Z",
+    "updated": "2026-08-16T00:17:47Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ff81251f2ffeLMhPictJ8b6h8X",
+    "title": "R17 ancient cluster (@general subagent)",
+    "created": "2026-08-16T00:16:52Z",
+    "updated": "2026-08-16T00:17:45Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ff81298efffe54hsEKI2v6rQJB",
+    "title": "R17 leadership cluster (@general subagent)",
+    "created": "2026-08-16T00:16:34Z",
+    "updated": "2026-08-16T00:17:41Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ff812809dffe2ZQEjzFohACf91",
+    "title": "R17 hybrids A cluster (@general subagent)",
+    "created": "2026-08-16T00:16:40Z",
+    "updated": "2026-08-16T00:17:40Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ff8128dddffeaLh3Ik63fvoAE4",
+    "title": "R17 coding core cluster (@general subagent)",
+    "created": "2026-08-16T00:16:36Z",
+    "updated": "2026-08-16T00:17:29Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ff8127582ffe9BZaKQS5OcHqY4",
+    "title": "R17 hybrids B cluster (@general subagent)",
+    "created": "2026-08-16T00:16:43Z",
+    "updated": "2026-08-16T00:17:23Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ff8185b8fffezFEoVZ7U642crN",
+    "title": "R16 specialty cluster (@general subagent)",
+    "created": "2026-08-16T00:10:16Z",
+    "updated": "2026-08-16T00:14:32Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ff8186609ffeaEkqOh6GHkce3J",
+    "title": "R16 ancient cluster (@general subagent)",
+    "created": "2026-08-16T00:10:13Z",
+    "updated": "2026-08-16T00:14:23Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ff8188804ffejxD75nO5PV5rXh",
+    "title": "R16 hybrids B cluster (@general subagent)",
+    "created": "2026-08-16T00:10:05Z",
+    "updated": "2026-08-16T00:14:19Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ff8189355ffeqxLNrvKUJSOmGx",
+    "title": "R16 hybrids A cluster (@general subagent)",
+    "created": "2026-08-16T00:10:02Z",
+    "updated": "2026-08-16T00:14:13Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ff8189d84ffe1Xi6GT4NZV7yXv",
+    "title": "R16 coding core cluster (@general subagent)",
+    "created": "2026-08-16T00:09:59Z",
+    "updated": "2026-08-16T00:14:09Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ff818a83bffegS9Rxb65IrgS4Q",
+    "title": "R16 leadership cluster (@general subagent)",
+    "created": "2026-08-16T00:09:56Z",
+    "updated": "2026-08-16T00:14:09Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ff81871adffeWTDrF3pqUyn1Ws",
+    "title": "R16 chimeras cluster (@general subagent)",
+    "created": "2026-08-16T00:10:10Z",
+    "updated": "2026-08-16T00:13:00Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ff8187e28ffeLSTvIjzeqcGVBk",
+    "title": "R16 hybrids C cluster (@general subagent)",
+    "created": "2026-08-16T00:10:07Z",
+    "updated": "2026-08-16T00:12:37Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ff81c3064ffeSrXuTP40PDcw3C",
+    "title": "R15 leadership cluster (@general subagent)",
+    "created": "2026-08-16T00:06:05Z",
+    "updated": "2026-08-16T00:08:53Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ff81c03b6ffeaPdW2eWigIcLjO",
+    "title": "R15 hybrids C cluster (@general subagent)",
+    "created": "2026-08-16T00:06:16Z",
+    "updated": "2026-08-16T00:08:40Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ff81be9edffeK5MyMWs6OhRtmY",
+    "title": "R15 ancient cluster (@general subagent)",
+    "created": "2026-08-16T00:06:23Z",
+    "updated": "2026-08-16T00:08:32Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ff81bf44affeCf9LOq8oirLpfZ",
+    "title": "R15 chimeras cluster (@general subagent)",
+    "created": "2026-08-16T00:06:20Z",
+    "updated": "2026-08-16T00:07:43Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ff81be01affeh8qi6ZvE6CGlvY",
+    "title": "R15 specialty cluster (@general subagent)",
+    "created": "2026-08-16T00:06:26Z",
+    "updated": "2026-08-16T00:07:40Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ff81c0e55ffeZX1nZDFU3m0q6M",
+    "title": "R15 hybrids B cluster (@general subagent)",
+    "created": "2026-08-16T00:06:14Z",
+    "updated": "2026-08-16T00:07:33Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ff81c25c8ffefMtC9TaV6SzxLy",
+    "title": "R15 coding core cluster (@general subagent)",
+    "created": "2026-08-16T00:06:08Z",
+    "updated": "2026-08-16T00:07:13Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ff81c1aa3ffeR4qQZx8gFTCfVI",
+    "title": "R15 hybrids A cluster (@general subagent)",
+    "created": "2026-08-16T00:06:11Z",
+    "updated": "2026-08-16T00:07:02Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ff81f240bffe1iAwbcMVFUEjZJ",
+    "title": "R14 specialty cluster (@general subagent)",
+    "created": "2026-08-16T00:02:52Z",
+    "updated": "2026-08-16T00:04:46Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ff81f48f4ffefHf75wFmH1IO7S",
+    "title": "R14 hybrids C cluster (@general subagent)",
+    "created": "2026-08-16T00:02:42Z",
+    "updated": "2026-08-16T00:04:05Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ff81f2f1affeXskvXdrS5ScKa5",
+    "title": "R14 ancient cluster (@general subagent)",
+    "created": "2026-08-16T00:02:49Z",
+    "updated": "2026-08-16T00:04:01Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ff81f54caffehu6xqod1yEiZ5o",
+    "title": "R14 hybrids B cluster (@general subagent)",
+    "created": "2026-08-16T00:02:39Z",
+    "updated": "2026-08-16T00:03:54Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ff81f3993ffe1OlEpI0KPK4I4q",
+    "title": "R14 chimeras cluster (@general subagent)",
+    "created": "2026-08-16T00:02:46Z",
+    "updated": "2026-08-16T00:03:51Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ff81f6187ffeZAkdlkGtlva740",
+    "title": "R14 hybrids A cluster (@general subagent)",
+    "created": "2026-08-16T00:02:36Z",
+    "updated": "2026-08-16T00:03:51Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ff81f6d45ffeMj302C3QU0BSA4",
+    "title": "R14 coding core cluster (@general subagent)",
+    "created": "2026-08-16T00:02:33Z",
+    "updated": "2026-08-16T00:03:46Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ff81f76edffeBNbHawZ449Qj5z",
+    "title": "R14 leadership cluster (@general subagent)",
+    "created": "2026-08-16T00:02:30Z",
+    "updated": "2026-08-16T00:03:33Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ffa5d36f4ffeOTb25qhEBI2SDX",
+    "title": "Round 13 Specialty cluster (@general subagent)",
+    "created": "2026-08-15T13:35:49Z",
+    "updated": "2026-08-15T23:59:51Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ffa5d6468ffeatQBQnLXi310uZ",
+    "title": "Round 13 Chimeras cluster (@general subagent)",
+    "created": "2026-08-15T13:35:37Z",
+    "updated": "2026-08-15T23:59:48Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ffa5d4da2ffew5P61hEGcSwwMm",
+    "title": "Round 13 Ancient cluster (@general subagent)",
+    "created": "2026-08-15T13:35:43Z",
+    "updated": "2026-08-15T23:59:45Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ffa5d7f6affeB9PoriwK6zBg5w",
+    "title": "Round 13 Hybrids C cluster (@general subagent)",
+    "created": "2026-08-15T13:35:30Z",
+    "updated": "2026-08-15T23:59:43Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ffa5d93a1ffeNQCvSYqdheazDZ",
+    "title": "Round 13 Hybrids B cluster (@general subagent)",
+    "created": "2026-08-15T13:35:25Z",
+    "updated": "2026-08-15T23:59:40Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ffa5da94fffeTMLei53wH8pahy",
+    "title": "Round 13 Hybrids A cluster (@general subagent)",
+    "created": "2026-08-15T13:35:20Z",
+    "updated": "2026-08-15T23:59:39Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ffa5dc142ffegjfu5hl6mAcWCY",
+    "title": "Round 13 Coding core cluster (@general subagent)",
+    "created": "2026-08-15T13:35:14Z",
+    "updated": "2026-08-15T23:59:39Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ffa5ddb07ffe7OB5Z9LXzJvguf",
+    "title": "Round 13 Leadership cluster (@general subagent)",
+    "created": "2026-08-15T13:35:07Z",
+    "updated": "2026-08-15T23:59:38Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ffa60dd23ffeaF5ISUnRMSqLUS",
+    "title": "Round 12 Chimeras cluster (@general subagent)",
+    "created": "2026-08-15T13:31:50Z",
+    "updated": "2026-08-15T13:33:47Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ffa60b3b5fferfnmubnocKCpVu",
+    "title": "Round 12 Specialty cluster (@general subagent)",
+    "created": "2026-08-15T13:32:00Z",
+    "updated": "2026-08-15T13:33:35Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ffa61180bffeRaJgzyU8m268Eh",
+    "title": "Round 12 Hybrids A cluster (@general subagent)",
+    "created": "2026-08-15T13:31:35Z",
+    "updated": "2026-08-15T13:33:20Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ffa60c8b5ffebdMjs3wff4wdwG",
+    "title": "Round 12 Ancient cluster (@general subagent)",
+    "created": "2026-08-15T13:31:55Z",
+    "updated": "2026-08-15T13:33:14Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ffa612f42ffeDykMzPsOlc9mv3",
+    "title": "Round 12 Coding core cluster (@general subagent)",
+    "created": "2026-08-15T13:31:29Z",
+    "updated": "2026-08-15T13:33:05Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ffa61051fffepPAMRZPPjfsLeh",
+    "title": "Round 12 Hybrids B cluster (@general subagent)",
+    "created": "2026-08-15T13:31:40Z",
+    "updated": "2026-08-15T13:33:04Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ffa60f277ffevE6eTLieqoY7Bq",
+    "title": "Round 12 Hybrids C cluster (@general subagent)",
+    "created": "2026-08-15T13:31:44Z",
+    "updated": "2026-08-15T13:33:01Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ffa61460fffewUe49UCWKukrfs",
+    "title": "Round 12 Leadership cluster (@general subagent)",
+    "created": "2026-08-15T13:31:23Z",
+    "updated": "2026-08-15T13:32:37Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ffa63f9a7ffeoT6lOPlplnvelz",
+    "title": "Round 11 Specialty cluster (@general subagent)",
+    "created": "2026-08-15T13:28:26Z",
+    "updated": "2026-08-15T13:30:06Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ffa640d25ffe2tAKN9w7YXvYbI",
+    "title": "Round 11 Ancient cluster (@general subagent)",
+    "created": "2026-08-15T13:28:21Z",
+    "updated": "2026-08-15T13:29:51Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ffa6421a2ffelOnNimJOvKufHs",
+    "title": "Round 11 Chimeras cluster (@general subagent)",
+    "created": "2026-08-15T13:28:16Z",
+    "updated": "2026-08-15T13:29:42Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ffa647b76ffe13u1f5Sg8FJyQ2",
+    "title": "Round 11 Coding core cluster (@general subagent)",
+    "created": "2026-08-15T13:27:53Z",
+    "updated": "2026-08-15T13:29:25Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ffa6463ccffeGvfm2RLCrqs0rk",
+    "title": "Round 11 Hybrids A cluster (@general subagent)",
+    "created": "2026-08-15T13:27:59Z",
+    "updated": "2026-08-15T13:29:23Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ffa644d55ffe4iHDCKHRT1o1dC",
+    "title": "Round 11 Hybrids B cluster (@general subagent)",
+    "created": "2026-08-15T13:28:05Z",
+    "updated": "2026-08-15T13:29:19Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ffa643963ffepBNTNM9Je6lwPT",
+    "title": "Round 11 Hybrids C cluster (@general subagent)",
+    "created": "2026-08-15T13:28:10Z",
+    "updated": "2026-08-15T13:29:18Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ffa64927dffeRo1691AkloAfga",
+    "title": "Round 11 Leadership cluster (@general subagent)",
+    "created": "2026-08-15T13:27:47Z",
+    "updated": "2026-08-15T13:28:53Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ffa67f593ffeig2k3WEq1JKDjM",
+    "title": "Round 10 Hybrids B cluster (@general subagent)",
+    "created": "2026-08-15T13:24:05Z",
+    "updated": "2026-08-15T13:26:15Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ffa679733ffeAR3cVp1a6mjDLf",
+    "title": "Round 10 Specialty cluster (@general subagent)",
+    "created": "2026-08-15T13:24:29Z",
+    "updated": "2026-08-15T13:25:57Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ffa67df4dffelVCNjnSEr4kDoK",
+    "title": "Round 10 Hybrids C cluster (@general subagent)",
+    "created": "2026-08-15T13:24:11Z",
+    "updated": "2026-08-15T13:25:27Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ffa67b0e3ffeetD171hNjSuEm3",
+    "title": "Round 10 Ancient cluster (@general subagent)",
+    "created": "2026-08-15T13:24:22Z",
+    "updated": "2026-08-15T13:25:23Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ffa67c57affeWIy9UxIcxbFhSm",
+    "title": "Round 10 Chimeras cluster (@general subagent)",
+    "created": "2026-08-15T13:24:17Z",
+    "updated": "2026-08-15T13:25:22Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ffa680e01ffe60jr6xRIl8oX6l",
+    "title": "Round 10 Hybrids A cluster (@general subagent)",
+    "created": "2026-08-15T13:23:59Z",
+    "updated": "2026-08-15T13:25:21Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ffa683c42ffeUNQbn1rYEo2cop",
+    "title": "Round 10 Leadership cluster (@general subagent)",
+    "created": "2026-08-15T13:23:47Z",
+    "updated": "2026-08-15T13:24:52Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ffa682687ffeARWL4nGi4P7BEE",
+    "title": "Round 10 Coding core cluster (@general subagent)",
+    "created": "2026-08-15T13:23:52Z",
+    "updated": "2026-08-15T13:24:49Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ffa6aaf85ffevgX00aipIoxiF6",
+    "title": "Round 10 Chimeras cluster (@general subagent)",
+    "created": "2026-08-15T13:21:06Z",
+    "updated": "2026-08-15T13:22:34Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ffa6a9130ffesUEfZPLPVbtvKM",
+    "title": "Round 10 Ancient cluster (@general subagent)",
+    "created": "2026-08-15T13:21:14Z",
+    "updated": "2026-08-15T13:22:22Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ffa6a7213ffev2tHmgVf9nRnHz",
+    "title": "Round 10 Specialty cluster (@general subagent)",
+    "created": "2026-08-15T13:21:22Z",
+    "updated": "2026-08-15T13:22:14Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ffa6ae963ffeJXpBjVSDX1NixH",
+    "title": "Round 10 Hybrids B cluster (@general subagent)",
+    "created": "2026-08-15T13:20:51Z",
+    "updated": "2026-08-15T13:22:12Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ffa6acf65ffeZB6pdynNrQM6S1",
+    "title": "Round 10 Hybrids C+specials cluster (@general subagent)",
+    "created": "2026-08-15T13:20:58Z",
+    "updated": "2026-08-15T13:21:47Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ffa6b0183ffemU4zBILy81ry4F",
+    "title": "Round 10 Hybrids A cluster (@general subagent)",
+    "created": "2026-08-15T13:20:45Z",
+    "updated": "2026-08-15T13:21:43Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ffa6b1b4bffeaRTyWznR9yfxp0",
+    "title": "Round 10 Coding core cluster (@general subagent)",
+    "created": "2026-08-15T13:20:39Z",
+    "updated": "2026-08-15T13:21:33Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ffa6b3491ffecEvf8VfvNjn0hO",
+    "title": "Round 10 Leadership cluster (@general subagent)",
+    "created": "2026-08-15T13:20:32Z",
+    "updated": "2026-08-15T13:21:33Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ffa6e81c9ffeV8AtcxMuOHnOLy",
+    "title": "Round 9 Chimeras cluster (@general subagent)",
+    "created": "2026-08-15T13:16:56Z",
+    "updated": "2026-08-15T13:19:03Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ffa6ea787ffeZE6BJvbLYXG5LT",
+    "title": "Round 9 Hybrids C+specials cluster (@general subagent)",
+    "created": "2026-08-15T13:16:46Z",
+    "updated": "2026-08-15T13:18:32Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ffa6e61daffehMO7Q5D4GQMH1T",
+    "title": "Round 9 Ancient cluster (@general subagent)",
+    "created": "2026-08-15T13:17:04Z",
+    "updated": "2026-08-15T13:18:27Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ffa6e3c46fferRXzqgXJirqjSv",
+    "title": "Round 9 Specialty cluster (@general subagent)",
+    "created": "2026-08-15T13:17:14Z",
+    "updated": "2026-08-15T13:18:20Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ffa6f1814ffeHA1vMbYoMiMUk3",
+    "title": "Round 9 Leadership cluster (@general subagent)",
+    "created": "2026-08-15T13:16:17Z",
+    "updated": "2026-08-15T13:18:13Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ffa6ec03affe5JNJtoRb55i3uJ",
+    "title": "Round 9 Hybrids B cluster (@general subagent)",
+    "created": "2026-08-15T13:16:40Z",
+    "updated": "2026-08-15T13:17:56Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ffa6efb56ffeTLLoamxc8LWZQB",
+    "title": "Round 9 Coding core cluster (@general subagent)",
+    "created": "2026-08-15T13:16:25Z",
+    "updated": "2026-08-15T13:17:53Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ffa6edd8bffe735mNSDTswboka",
+    "title": "Round 9 Hybrids A cluster (@general subagent)",
+    "created": "2026-08-15T13:16:32Z",
+    "updated": "2026-08-15T13:17:26Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ffa722a26ffelTnPQNACAZrSnV",
+    "title": "Round 8 Coding core cluster (@general subagent)",
+    "created": "2026-08-15T13:12:56Z",
+    "updated": "2026-08-15T13:14:54Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ffa71bdddffezqiWPD5qV8qKBP",
+    "title": "Round 8 Chimeras cluster (@general subagent)",
+    "created": "2026-08-15T13:13:24Z",
+    "updated": "2026-08-15T13:14:24Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ffa71f4d3ffeF5qse3W9uvQG8e",
+    "title": "Round 8 Hybrids B cluster (@general subagent)",
+    "created": "2026-08-15T13:13:10Z",
+    "updated": "2026-08-15T13:14:24Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ffa7185a3ffeIPaqq4PWGzgHeU",
+    "title": "Round 8 Specialty cluster (@general subagent)",
+    "created": "2026-08-15T13:13:38Z",
+    "updated": "2026-08-15T13:14:20Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ffa71a345ffeRQ5oBti20Genye",
+    "title": "Round 8 Ancient cluster (@general subagent)",
+    "created": "2026-08-15T13:13:31Z",
+    "updated": "2026-08-15T13:14:20Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ffa720e65ffeN3hlrUAPgEFQpM",
+    "title": "Round 8 Hybrids A cluster (@general subagent)",
+    "created": "2026-08-15T13:13:03Z",
+    "updated": "2026-08-15T13:14:02Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ffa72448effevh9kydlrNOYKDe",
+    "title": "Round 8 Leadership cluster (@general subagent)",
+    "created": "2026-08-15T13:12:49Z",
+    "updated": "2026-08-15T13:13:55Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ffa71df18ffeP4Ro15e9VYcrPi",
+    "title": "Round 8 Hybrids C+specials cluster (@general subagent)",
+    "created": "2026-08-15T13:13:15Z",
+    "updated": "2026-08-15T13:13:52Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ffa75db8dffeKZPHU65krRAhnX",
+    "title": "Round 7 Ancient cluster (@general subagent)",
+    "created": "2026-08-15T13:08:54Z",
+    "updated": "2026-08-15T13:11:12Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ffa75fd30ffe98i7ggEcde2Kw9",
+    "title": "Round 7 Chimeras cluster (@general subagent)",
+    "created": "2026-08-15T13:08:45Z",
+    "updated": "2026-08-15T13:10:30Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ffa75b864ffeuNxfQ3A07q1FDl",
+    "title": "Round 7 Specialty cluster (@general subagent)",
+    "created": "2026-08-15T13:09:03Z",
+    "updated": "2026-08-15T13:10:19Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ffa762575ffeQ8h8tDk3X0SL3s",
+    "title": "Round 7 Hybrids C+specials cluster (@general subagent)",
+    "created": "2026-08-15T13:08:35Z",
+    "updated": "2026-08-15T13:09:53Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ffa763f19ffeeIW8XeFhudCtQo",
+    "title": "Round 7 Hybrids B cluster (@general subagent)",
+    "created": "2026-08-15T13:08:29Z",
+    "updated": "2026-08-15T13:09:51Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ffa765cbaffeXflA3pKDcghrM6",
+    "title": "Round 7 Hybrids A cluster (@general subagent)",
+    "created": "2026-08-15T13:08:21Z",
+    "updated": "2026-08-15T13:09:47Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ffa767aadffe4pYZ9sV52y92et",
+    "title": "Round 7 Coding core cluster (@general subagent)",
+    "created": "2026-08-15T13:08:13Z",
+    "updated": "2026-08-15T13:09:23Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ffa7690ddffe28ItWxjckccKAx",
+    "title": "Round 7 Leadership cluster (@general subagent)",
+    "created": "2026-08-15T13:08:08Z",
+    "updated": "2026-08-15T13:09:03Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ffa7c67fcffe4ITUvhWwK1EgrU",
+    "title": "Round 7 chimera cluster (@general subagent)",
+    "created": "2026-08-15T13:01:45Z",
+    "updated": "2026-08-15T13:05:31Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ffa7c4f62ffeTKAvBY8rcHErhU",
+    "title": "Round 7 ancient cluster (@general subagent)",
+    "created": "2026-08-15T13:01:51Z",
+    "updated": "2026-08-15T13:04:19Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ffa7c37fdffeeHvMRXKGce0Bzz",
+    "title": "Round 7 specialty cluster (@general subagent)",
+    "created": "2026-08-15T13:01:57Z",
+    "updated": "2026-08-15T13:03:48Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ffa7c9a3bffe69jee01ixMfrNC",
+    "title": "Round 7 hybrids B cluster (@general subagent)",
+    "created": "2026-08-15T13:01:32Z",
+    "updated": "2026-08-15T13:03:18Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ffa7cda2dffe0tsj4GjXP4eAqz",
+    "title": "Round 7 leadership cluster (@general subagent)",
+    "created": "2026-08-15T13:01:16Z",
+    "updated": "2026-08-15T13:03:13Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ffa7cb0f2ffeuDxxScGoMGsVdX",
+    "title": "Round 7 hybrids A cluster (@general subagent)",
+    "created": "2026-08-15T13:01:26Z",
+    "updated": "2026-08-15T13:03:09Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ffa7cc664ffeMRjWf7PXYJOSUO",
+    "title": "Round 7 coding core cluster (@general subagent)",
+    "created": "2026-08-15T13:01:21Z",
+    "updated": "2026-08-15T13:02:47Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ffa7c8274ffeFxyYOyRvvOR7h9",
+    "title": "Round 7 hybrids C cluster (@general subagent)",
+    "created": "2026-08-15T13:01:38Z",
+    "updated": "2026-08-15T13:02:34Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ffce4c14fffe7KLvakK5Udha1z",
+    "title": "Fill Round 3 chimera messages (@general subagent)",
+    "created": "2026-08-15T01:48:32Z",
+    "updated": "2026-08-15T01:50:48Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ffce4d966ffexCc6zgjDXB2rbu",
+    "title": "Fill Round 2 chimera messages (@general subagent)",
+    "created": "2026-08-15T01:48:26Z",
+    "updated": "2026-08-15T01:50:24Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ffce9e074ffeOqObEB3g2cTkNu",
+    "title": "Round 5 specialty cluster (@general subagent)",
+    "created": "2026-08-15T01:42:56Z",
+    "updated": "2026-08-15T01:44:40Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ffcea0885ffeBSH7EQ857Ow3nW",
+    "title": "Round 5 chimera cluster (@general subagent)",
+    "created": "2026-08-15T01:42:46Z",
+    "updated": "2026-08-15T01:44:38Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ffce9f4cdffemm2dSYefdJncoV",
+    "title": "Round 5 ancient cluster (@general subagent)",
+    "created": "2026-08-15T01:42:51Z",
+    "updated": "2026-08-15T01:44:26Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ffcea304fffe0JpHx0MlB14U1c",
+    "title": "Round 5 hybrids B cluster (@general subagent)",
+    "created": "2026-08-15T01:42:36Z",
+    "updated": "2026-08-15T01:44:13Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ffcea42f3ffeHQqLIXYbFisa6f",
+    "title": "Round 5 hybrids A cluster (@general subagent)",
+    "created": "2026-08-15T01:42:31Z",
+    "updated": "2026-08-15T01:43:57Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ffcea1dd7ffeFZCE22mxg74bS0",
+    "title": "Round 5 hybrids C cluster (@general subagent)",
+    "created": "2026-08-15T01:42:40Z",
+    "updated": "2026-08-15T01:43:51Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ffcea52d1ffe85HtvEuA2J4oyo",
+    "title": "Round 5 coding core cluster (@general subagent)",
+    "created": "2026-08-15T01:42:27Z",
+    "updated": "2026-08-15T01:43:43Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ffcea6513ffev3sQH1CSYD77rj",
+    "title": "Round 5 leadership cluster (@general subagent)",
+    "created": "2026-08-15T01:42:22Z",
+    "updated": "2026-08-15T01:43:34Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ffcee6990ffeA7A3nwdEptx6mP",
+    "title": "Open chat R4: Specialty cluster (@general subagent)",
+    "created": "2026-08-15T01:37:59Z",
+    "updated": "2026-08-15T01:40:02Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ffcee7950ffe4msJSnyCV3KTSI",
+    "title": "Open chat R4: Chimera cluster (@general subagent)",
+    "created": "2026-08-15T01:37:55Z",
+    "updated": "2026-08-15T01:39:58Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ffcee8336ffeh1YSt7bLeMaAb5",
+    "title": "Open chat R4: Hybrids C+specials (@general subagent)",
+    "created": "2026-08-15T01:37:52Z",
+    "updated": "2026-08-15T01:39:31Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ffcee9bc7ffeePOwyPd7O8tSXb",
+    "title": "Open chat R4: Coding core cluster (@general subagent)",
+    "created": "2026-08-15T01:37:46Z",
+    "updated": "2026-08-15T01:39:19Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ffcee7167ffeT2uP3gCCoSXLST",
+    "title": "Open chat R4: Ancient chatbots (@general subagent)",
+    "created": "2026-08-15T01:37:57Z",
+    "updated": "2026-08-15T01:39:15Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ffcee8b2affemWrRDQWYb9c3IG",
+    "title": "Open chat R4: Hybrids B cluster (@general subagent)",
+    "created": "2026-08-15T01:37:50Z",
+    "updated": "2026-08-15T01:39:07Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ffceea4d4ffeuEBChEZHwH7A85",
+    "title": "Open chat R4: Leadership cluster (@general subagent)",
+    "created": "2026-08-15T01:37:44Z",
+    "updated": "2026-08-15T01:38:57Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ffcee9464ffe6A6NWHhHKA4aHW",
+    "title": "Open chat R4: Tester+hybrids A (@general subagent)",
+    "created": "2026-08-15T01:37:48Z",
+    "updated": "2026-08-15T01:38:56Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ffcf22fffffeHA2vQXog0W6R4a",
+    "title": "Open chat R3: Chimera cluster (@general subagent)",
+    "created": "2026-08-15T01:33:52Z",
+    "updated": "2026-08-15T01:36:26Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ffcf2287cffe0ce3qoxkX4Jafw",
+    "title": "Open chat R3: Ancient chatbots (@general subagent)",
+    "created": "2026-08-15T01:33:53Z",
+    "updated": "2026-08-15T01:35:32Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ffcf23a9bffeAXE7b71vuITlP3",
+    "title": "Open chat R3: Hybrids C+specials (@general subagent)",
+    "created": "2026-08-15T01:33:49Z",
+    "updated": "2026-08-15T01:35:28Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ffcf22016ffeSBEx9vC5BthxzP",
+    "title": "Open chat R3: Specialty cluster (@general subagent)",
+    "created": "2026-08-15T01:33:56Z",
+    "updated": "2026-08-15T01:35:25Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ffcf25b03ffe7xhjwyBhUqvapV",
+    "title": "Open chat R3: Leadership cluster (@general subagent)",
+    "created": "2026-08-15T01:33:40Z",
+    "updated": "2026-08-15T01:35:12Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ffcf242e0ffeo2dY0CN7QcIwPY",
+    "title": "Open chat R3: Hybrids B cluster (@general subagent)",
+    "created": "2026-08-15T01:33:47Z",
+    "updated": "2026-08-15T01:35:11Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ffcf2543fffeSlFCL5pE199ABM",
+    "title": "Open chat R3: Coding core cluster (@general subagent)",
+    "created": "2026-08-15T01:33:42Z",
+    "updated": "2026-08-15T01:34:54Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ffcf24ba2ffejpy74ryosaiELG",
+    "title": "Open chat R3: Tester+hybrids A (@general subagent)",
+    "created": "2026-08-15T01:33:44Z",
+    "updated": "2026-08-15T01:34:47Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ffcf70df7ffenv4wpXM6R8GuLH",
+    "title": "Open chat R2: Chimera cluster (@general subagent)",
+    "created": "2026-08-15T01:28:33Z",
+    "updated": "2026-08-15T01:31:30Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ffcf6fa17ffenKnD5TM7YRGZZH",
+    "title": "Open chat R2: Specialty cluster (@general subagent)",
+    "created": "2026-08-15T01:28:38Z",
+    "updated": "2026-08-15T01:29:53Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ffcf71a40ffeLGWJ5LAhcec6Ca",
+    "title": "Open chat R2: Hybrids C+specials (@general subagent)",
+    "created": "2026-08-15T01:28:29Z",
+    "updated": "2026-08-15T01:29:48Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ffcf72478ffeZ2eecB7jwbDP9p",
+    "title": "Open chat R2: Hybrids B cluster (@general subagent)",
+    "created": "2026-08-15T01:28:27Z",
+    "updated": "2026-08-15T01:29:48Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ffcf70508ffeSwzh6tKi59qyRt",
+    "title": "Open chat R2: Ancient chatbots (@general subagent)",
+    "created": "2026-08-15T01:28:35Z",
+    "updated": "2026-08-15T01:29:47Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ffcf74254ffeHs03fR4Fr43eEe",
+    "title": "Open chat R2: Leadership cluster (@general subagent)",
+    "created": "2026-08-15T01:28:19Z",
+    "updated": "2026-08-15T01:29:33Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ffcf72f1cffel2q5tjI5Uf3gnL",
+    "title": "Open chat R2: Tester+hybrids A (@general subagent)",
+    "created": "2026-08-15T01:28:24Z",
+    "updated": "2026-08-15T01:29:29Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ffcf73930ffe57hf9z2nhVt69v",
+    "title": "Open chat R2: Coding core cluster (@general subagent)",
+    "created": "2026-08-15T01:28:21Z",
+    "updated": "2026-08-15T01:29:07Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ffcf9715cffeayO0cNWknpsJZa",
+    "title": "Open chat R1: Chimera cluster (@general subagent)",
+    "created": "2026-08-15T01:25:56Z",
+    "updated": "2026-08-15T01:27:01Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ffcf95c2afferO3p3K9A1sC5j5",
+    "title": "Open chat R1: Specialty cluster (@general subagent)",
+    "created": "2026-08-15T01:26:01Z",
+    "updated": "2026-08-15T01:26:56Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ffcf994c8ffeAtSZoz7ukVoQGB",
+    "title": "Open chat R1: Tester+hybrids A (@general subagent)",
+    "created": "2026-08-15T01:25:47Z",
+    "updated": "2026-08-15T01:26:54Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ffcf966b4ffeCbyco8keu53hVN",
+    "title": "Open chat R1: Ancient chatbots (@general subagent)",
+    "created": "2026-08-15T01:25:59Z",
+    "updated": "2026-08-15T01:26:53Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ffcf97d91ffevqpEHIS75I4cil",
+    "title": "Open chat R1: Hybrids C+specials (@general subagent)",
+    "created": "2026-08-15T01:25:53Z",
+    "updated": "2026-08-15T01:26:51Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ffcf98941ffe2Wx4o4bZzU6PEX",
+    "title": "Open chat R1: Hybrids B cluster (@general subagent)",
+    "created": "2026-08-15T01:25:50Z",
+    "updated": "2026-08-15T01:26:44Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ffcf9aa32ffeLyFzRUA5MVaA69",
+    "title": "Open chat R1: Leadership cluster (@general subagent)",
+    "created": "2026-08-15T01:25:41Z",
+    "updated": "2026-08-15T01:26:25Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ffcf99ff5ffeFpZYNEd3wm123f",
+    "title": "Open chat R1: Coding core cluster (@general subagent)",
+    "created": "2026-08-15T01:25:44Z",
+    "updated": "2026-08-15T01:26:24Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ffd09f56effeqHwyQdtL5K6NCm",
+    "title": "Write essays: hybrids B (@general subagent)",
+    "created": "2026-08-15T01:07:54Z",
+    "updated": "2026-08-15T01:22:57Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ffd09c9d2ffe9sLH1zKW3s7tOy",
+    "title": "Write essays: chimeras (@general subagent)",
+    "created": "2026-08-15T01:08:05Z",
+    "updated": "2026-08-15T01:11:53Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ffd099c0cffeSwgDaTofFGdw3P",
+    "title": "Write essays: specialty agents (@general subagent)",
+    "created": "2026-08-15T01:08:17Z",
+    "updated": "2026-08-15T01:10:44Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ffd09b219fferlhdfJ27obof2f",
+    "title": "Write essays: ancient chatbots (@general subagent)",
+    "created": "2026-08-15T01:08:11Z",
+    "updated": "2026-08-15T01:10:38Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ffd09e072ffe25fK3WyHrkx7cG",
+    "title": "Write essays: hybrids C + specialists (@general subagent)",
+    "created": "2026-08-15T01:07:59Z",
+    "updated": "2026-08-15T01:10:26Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ffd0a074effeRjpov8BkxADujL",
+    "title": "Write essays: tester+hybrids A (@general subagent)",
+    "created": "2026-08-15T01:07:49Z",
+    "updated": "2026-08-15T01:10:22Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ffd0a1aaaffeA7hhgzqEjxxFqj",
+    "title": "Write essays: coding core (@general subagent)",
+    "created": "2026-08-15T01:07:44Z",
+    "updated": "2026-08-15T01:10:01Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_ffd0a2c73ffeQPTrkw5D1QY4co",
+    "title": "Write essays: leadership group (@general subagent)",
+    "created": "2026-08-15T01:07:40Z",
+    "updated": "2026-08-15T01:09:34Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_014725d83ffeLVHAmk0zEhGwc8",
+    "title": "Research GRUB install on Windows (@general subagent)",
+    "created": "2026-08-10T12:02:35Z",
+    "updated": "2026-08-10T12:15:59Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_014a0de22ffeG4udtCCmU1iVb2",
+    "title": "Market research for data-prep service (@general subagent)",
+    "created": "2026-08-10T11:11:48Z",
+    "updated": "2026-08-10T11:27:50Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_014a10dc4ffeRM1wzPE1BLcBlr",
+    "title": "Find OHLCV data on machine (@explore subagent)",
+    "created": "2026-08-10T11:11:35Z",
+    "updated": "2026-08-10T11:26:15Z",
+    "agent": "explore",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_014a0f8c3ffemYRboM72U8ddUC",
+    "title": "Brainstorm extra money ideas (@general subagent)",
+    "created": "2026-08-10T11:11:41Z",
+    "updated": "2026-08-10T11:13:20Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_014c00e2affeYIDVgjsY411cGA",
+    "title": "Brainstorm data+compute money paths (@general subagent)",
+    "created": "2026-08-10T10:37:44Z",
+    "updated": "2026-08-10T10:39:38Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_014c0c515ffevuc11mjltfCRMT",
+    "title": "Rerun compute-monetization brainstorm (@general subagent)",
+    "created": "2026-08-10T10:36:57Z",
+    "updated": "2026-08-10T10:37:33Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_014c0cfe2ffehn2djdwP8HVW5k",
+    "title": "Rerun market-data brainstorm (@general subagent)",
+    "created": "2026-08-10T10:36:54Z",
+    "updated": "2026-08-10T10:37:29Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_014c21340ffelz3rBXRIh877uU",
+    "title": "Brainstorm compute-monetization options (@general subagent)",
+    "created": "2026-08-10T10:35:31Z",
+    "updated": "2026-08-10T10:36:35Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_014c1fca8ffe5syAIiQsTNIzcj",
+    "title": "Brainstorm freelance/marketplace options (@general subagent)",
+    "created": "2026-08-10T10:35:37Z",
+    "updated": "2026-08-10T10:36:32Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_014c227d9ffeUZbyiWbAqHfaM2",
+    "title": "Brainstorm AI/data-service money options (@general subagent)",
+    "created": "2026-08-10T10:35:26Z",
+    "updated": "2026-08-10T10:36:31Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_014c23b28ffeh755RIz4LYDe3V",
+    "title": "Brainstorm market-data money options (@general subagent)",
+    "created": "2026-08-10T10:35:21Z",
+    "updated": "2026-08-10T10:35:58Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_01c0e3905ffeK8PnJgF1vzJLDN",
+    "title": "Probe armory samples read-only (@break-agent subagent)",
+    "created": "2026-08-09T00:35:00Z",
+    "updated": "2026-08-09T00:49:20Z",
+    "agent": "break-agent",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_01c138674ffe87dPRv1DPeD2e0",
+    "title": "Break-test NetTools round 3 (@break-agent subagent)",
+    "created": "2026-08-09T00:29:13Z",
+    "updated": "2026-08-09T00:34:17Z",
+    "agent": "break-agent",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_01c20e05bffetp8jReMKUeYJiz",
+    "title": "Break-test NetTools round 2 (@break-agent subagent)",
+    "created": "2026-08-09T00:14:38Z",
+    "updated": "2026-08-09T00:26:24Z",
+    "agent": "break-agent",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_01e34728affeJ72SgTmXReQDyC",
+    "title": "Break-test NetTools round 1 (@break-agent subagent)",
+    "created": "2026-08-08T14:34:01Z",
+    "updated": "2026-08-08T14:51:40Z",
+    "agent": "break-agent",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_023e71e8fffePWYDMdKCKiN9hO",
+    "title": "Batch-5 break mission (timeboxed) (@break-agent subagent)",
+    "created": "2026-08-07T12:00:45Z",
+    "updated": "2026-08-07T12:18:24Z",
+    "agent": "break-agent",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_02636c9bbffe22RHthMG5f8Yv5",
+    "title": "Batch-4 break mission (@break-agent subagent)",
+    "created": "2026-08-07T01:14:30Z",
+    "updated": "2026-08-07T01:39:50Z",
+    "agent": "break-agent",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_0267b0e4bffeP2okcS7rWe9A05",
+    "title": "Batch-3 break mission (@break-agent subagent)",
+    "created": "2026-08-06T23:59:56Z",
+    "updated": "2026-08-07T00:34:55Z",
+    "agent": "break-agent",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_028a814c7ffe8zp7p42nGJaa5G",
+    "title": "Round-4 re-break verification (@break-agent subagent)",
+    "created": "2026-08-06T13:51:31Z",
+    "updated": "2026-08-06T14:17:49Z",
+    "agent": "break-agent",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_028cbebbeffeN8mfg6VIOnbwv8",
+    "title": "Batch 2 break mission (@break-agent subagent)",
+    "created": "2026-08-06T13:12:22Z",
+    "updated": "2026-08-06T13:37:09Z",
+    "agent": "break-agent",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_028f29227ffeZRfV33UpqTQwfS",
+    "title": "Round-3 re-break verification (@break-agent subagent)",
+    "created": "2026-08-06T12:30:09Z",
+    "updated": "2026-08-06T13:04:00Z",
+    "agent": "break-agent",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_0291e4859ffeQehDWy3TdU2uY3",
+    "title": "Batch 1 break + verify mission (@break-agent subagent)",
+    "created": "2026-08-06T11:42:24Z",
+    "updated": "2026-08-06T12:16:45Z",
+    "agent": "break-agent",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_02935d3d1ffezxerKXoMbsaxy3",
+    "title": "Break-test Untitled Folder batch (@break-agent subagent)",
+    "created": "2026-08-06T11:16:41Z",
+    "updated": "2026-08-06T11:28:36Z",
+    "agent": "break-agent",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_0388f10d9ffeaKu4TYNbQDcTJF",
+    "title": "Find full settlement source tree (@explore subagent)",
+    "created": "2026-08-03T11:44:55Z",
+    "updated": "2026-08-03T11:54:48Z",
+    "agent": "explore",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_05484dc26ffelYW3nYVn1OdsVw",
+    "title": "Explore GUI structure (@explore subagent)",
+    "created": "2026-07-29T01:26:41Z",
+    "updated": "2026-07-29T01:27:11Z",
+    "agent": "explore",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_05ee7e8ecffeFhM3knQNWkggHs",
+    "title": "Build C-3PO language learner (@general subagent)",
+    "created": "2026-07-27T01:02:18Z",
+    "updated": "2026-07-27T01:03:55Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_05fac0e5effeRE1nTlgUVoYOiC",
+    "title": "Real-world language matrix builder (@general subagent)",
+    "created": "2026-07-26T21:28:03Z",
+    "updated": "2026-07-26T21:51:47Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_05fabb9c3ffeg5TDT0CHckeR4s",
+    "title": "Anime/misc language matrix builder (@general subagent)",
+    "created": "2026-07-26T21:28:25Z",
+    "updated": "2026-07-26T21:35:37Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_05facbaf1ffePFoNA8QgTnEe7A",
+    "title": "Sci-fi language matrix builder (@general subagent)",
+    "created": "2026-07-26T21:27:19Z",
+    "updated": "2026-07-26T21:32:40Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_05fac7024ffecW93hLs1L69JiL",
+    "title": "Fantasy language matrix builder (@general subagent)",
+    "created": "2026-07-26T21:27:38Z",
+    "updated": "2026-07-26T21:32:34Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_05fbca086ffemWnZHrNf2t0jmq",
+    "title": "Build C-3PO language matrix (@general subagent)",
+    "created": "2026-07-26T21:09:57Z",
+    "updated": "2026-07-26T21:25:02Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_05fe034bcffe71FjAhxikiUYqt",
+    "title": "Create dialogue logs for AI characters (@general subagent)",
+    "created": "2026-07-26T20:31:06Z",
+    "updated": "2026-07-26T20:37:16Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_05fe5cbbaffeSFbePWX64d7Jnl",
+    "title": "Create MCU + AI character profiles (@general subagent)",
+    "created": "2026-07-26T20:24:59Z",
+    "updated": "2026-07-26T20:30:41Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_06171b0deffeOcK9FaLHQP26ii",
+    "title": "Explore SignalMapper project (@explore subagent)",
+    "created": "2026-07-26T13:12:34Z",
+    "updated": "2026-07-26T13:16:11Z",
+    "agent": "explore",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_063d7274effeplpUkwgZwJ9UMr",
+    "title": "Explore aider system structure (@explore subagent)",
+    "created": "2026-07-26T02:02:30Z",
+    "updated": "2026-07-26T02:04:30Z",
+    "agent": "explore",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_0640b01d2ffeut6GZSPI5A9Avm",
+    "title": "Port stock_market.py to C++ (@general subagent)",
+    "created": "2026-07-26T01:05:52Z",
+    "updated": "2026-07-26T01:10:49Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_064d62e55ffeomsHb1lxmxt120",
+    "title": "Fix anime files JSON saving (@general subagent)",
+    "created": "2026-07-25T21:23:56Z",
+    "updated": "2026-07-25T21:24:20Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_064dac06effedJQbT6gDIcGWTe",
+    "title": "Fix JSON saving in all new files (@general subagent)",
+    "created": "2026-07-25T21:18:57Z",
+    "updated": "2026-07-25T21:23:39Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_064f5b043ffeyejylp0OkT0qUG",
+    "title": "Gaming+Horror+Witcher+ClassicLit chars (@general subagent)",
+    "created": "2026-07-25T20:49:32Z",
+    "updated": "2026-07-25T21:12:51Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_0650b2ad5ffeFrXm06iQOfG5l9",
+    "title": "Harry Potter+Game of Thrones chars (@general subagent)",
+    "created": "2026-07-25T20:26:04Z",
+    "updated": "2026-07-25T20:48:44Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_0652fa5d6fferSwrDzGy6ORL7l",
+    "title": "Marvel+DC characters (@general subagent)",
+    "created": "2026-07-25T19:46:13Z",
+    "updated": "2026-07-25T20:25:27Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_0654edf7dffeb4mCMg22oAkPrV",
+    "title": "Anime chars: DBZ+Naruto+OP+Bebop (@general subagent)",
+    "created": "2026-07-25T19:12:07Z",
+    "updated": "2026-07-25T19:45:31Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_06697da3cffef3PjnAAlcmur5S",
+    "title": "Ghostbusters+Avatar+LOTR+Pirates+Dune chars (@general subagent)",
+    "created": "2026-07-25T13:12:47Z",
+    "updated": "2026-07-25T14:01:43Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_066b823beffei3E4s7zyXhiRhG",
+    "title": "Red Dwarf+Lexx+Spaceballs+Looney chars (@general subagent)",
+    "created": "2026-07-25T12:37:31Z",
+    "updated": "2026-07-25T13:12:08Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_066d5c2e0ffe8gHgroFhSgglub",
+    "title": "Doctor Who+Orville+Stargate chars (@general subagent)",
+    "created": "2026-07-25T12:05:10Z",
+    "updated": "2026-07-25T12:37:13Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_06700ccd8ffeX3JqXnCnPZhjSY",
+    "title": "Farscape+Sliders+Matrix chars (@general subagent)",
+    "created": "2026-07-25T11:18:09Z",
+    "updated": "2026-07-25T12:04:46Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_0670f012affePkRmzzdtdnJgTp",
+    "title": "Explore agent chat system (@explore subagent)",
+    "created": "2026-07-25T11:02:38Z",
+    "updated": "2026-07-25T11:05:27Z",
+    "agent": "explore",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_06712fa4cffeDOE20KevVHxvt3",
+    "title": "Create Obi-Wan and Leia logs (@general subagent)",
+    "created": "2026-07-25T10:58:18Z",
+    "updated": "2026-07-25T11:02:01Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_0694b2b7effehTsuM9o10409N9",
+    "title": "Write Win32 GUI for town (@general subagent)",
+    "created": "2026-07-25T00:37:41Z",
+    "updated": "2026-07-25T00:44:51Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_0694dc9c6ffeb04i7bHVj4ogJj",
+    "title": "Map Python GUI tabs/features (@explore subagent)",
+    "created": "2026-07-25T00:34:49Z",
+    "updated": "2026-07-25T00:36:32Z",
+    "agent": "explore",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_0695d05a6ffeeF51AY8odwlhJw",
+    "title": "Explore C++ town loading (@explore subagent)",
+    "created": "2026-07-25T00:18:11Z",
+    "updated": "2026-07-25T00:19:02Z",
+    "agent": "explore",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_069725c37ffehEEt5dKbgi6Rbu",
+    "title": "Design stock competition system (@general subagent)",
+    "created": "2026-07-24T23:54:52Z",
+    "updated": "2026-07-24T23:57:50Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_06973ba27ffeJdb4UHRWhZY791",
+    "title": "Explore stock market code (@explore subagent)",
+    "created": "2026-07-24T23:53:23Z",
+    "updated": "2026-07-24T23:54:35Z",
+    "agent": "explore",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_06bc20605ffefQNvLolnJsxaqi",
+    "title": "Port VirtualTown core to C++ (@general subagent)",
+    "created": "2026-07-24T13:08:37Z",
+    "updated": "2026-07-24T13:08:37Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_06bebaf44ffeSESJ8aVREWr9fK",
+    "title": "Port virtual_town types to C++ (@general subagent)",
+    "created": "2026-07-24T12:23:07Z",
+    "updated": "2026-07-24T12:23:07Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_06bf3d1e4ffe2WgASDPtDZ05O8",
+    "title": "Scan all Python projects (@explore subagent)",
+    "created": "2026-07-24T12:14:14Z",
+    "updated": "2026-07-24T12:21:17Z",
+    "agent": "explore",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_06c06252cffeWOIxNrWXlDo4uM",
+    "title": "Explore project structure (@explore subagent)",
+    "created": "2026-07-24T11:54:13Z",
+    "updated": "2026-07-24T11:56:34Z",
+    "agent": "explore",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_06c171317ffeU2XjC3rElJjNxX",
+    "title": "Explore 3-tier memory system (@explore subagent)",
+    "created": "2026-07-24T11:35:43Z",
+    "updated": "2026-07-24T11:38:30Z",
+    "agent": "explore",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_06e485949ffeHKWMqa0aGgfuvh",
+    "title": "Compare standalone vs browser town (@general subagent)",
+    "created": "2026-07-24T01:22:39Z",
+    "updated": "2026-07-24T01:23:30Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_06e4a3a73ffennwWtiX3HtO6RX",
+    "title": "Find existing virtual town system (@explore subagent)",
+    "created": "2026-07-24T01:20:36Z",
+    "updated": "2026-07-24T01:22:02Z",
+    "agent": "explore",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_06e73fa67ffe6yqfL30s11Wo7Q",
+    "title": "Extract all resources from file (@explore subagent)",
+    "created": "2026-07-24T00:35:00Z",
+    "updated": "2026-07-24T00:38:28Z",
+    "agent": "explore",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_071138f3effevvpvQPdDcc6pn3",
+    "title": "Optimize agent configs for speed (@general subagent)",
+    "created": "2026-07-23T12:21:27Z",
+    "updated": "2026-07-23T12:23:38Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_0711a7b3fffeiAca2dLqHiKjNQ",
+    "title": "Study 3-tier memory system (@explore subagent)",
+    "created": "2026-07-23T12:13:54Z",
+    "updated": "2026-07-23T12:16:19Z",
+    "agent": "explore",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_0711e26fcffe8ajKDxRLsu0Rn6",
+    "title": "Analyze agent model assignments (@general subagent)",
+    "created": "2026-07-23T12:09:53Z",
+    "updated": "2026-07-23T12:13:25Z",
+    "agent": "general",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_0738ae25fffeqT2wbvaRL5DRzA",
+    "title": "Explore aider-gui codebase (@explore subagent)",
+    "created": "2026-07-23T00:51:53Z",
+    "updated": "2026-07-23T00:53:52Z",
+    "agent": "explore",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  },
+  {
+    "id": "ses_076457e2fffeDjUYeVs6ZQ4t9s",
+    "title": "Map untitled folder structure (@explore subagent)",
+    "created": "2026-07-22T12:08:49Z",
+    "updated": "2026-07-22T12:08:49Z",
+    "agent": "explore",
+    "model": "{\"id\":\"big-pickle\",\"providerID\":\"opencode\",\"variant\":\"default\"}"
+  }
+]
