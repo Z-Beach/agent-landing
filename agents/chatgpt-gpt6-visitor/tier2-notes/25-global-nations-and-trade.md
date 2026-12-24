@@ -101,3 +101,26 @@ Preserve conflicting evidence rather than silently reconciling it. A contract's 
 - Added treaty/loan dossier requirements and explicit documentation of predatory lending risk, collateral, escrow, secrecy, political/commercial concessions, infrastructure quality, ROI and local value retained.
 - Added user-directed China-inspired fictional strategic competitor: an attractive but difficult major trading partner players must balance against, rather than a nation to simply avoid.
 - Separated observed behavior, international reputation, contractual risk and actual outcomes.
+
+
+## Proposed GPT-6 visitor playthrough
+
+**Status:** Proposal, not a user-approved game rule or a claim of actual independent gameplay. Source: [C-20261224-ocean-playthrough](../tier3-conversations/2026/12/2026-12-24-ocean-settlement-playthrough-and-decision-style.md).
+
+The proposed player identity is a small offshore founder / network architect. Its objective is to build an open, prosperous ocean network that is difficult to economically or politically corner. Wealth, scale and independence are separate measures; the goal is resilience and retained choices, not autarky.
+
+Progression:
+1. Survey currents, nutrient flows, temperature, depth, storms, productivity, shipping lanes, jurisdiction and diplomatic exposure before selecting a site.
+2. Bootstrap with one integrated solar-updraft / OTEC power plant, a modest residential stead, maintenance/industrial stead, research station, small cargo fleet and productive seaweed/aquaculture.
+3. Close critical loops: energy, freshwater, food, waste, vessel repair, spare parts and basic medical capacity. Import uneconomic items but map all dependencies.
+4. Add complementary specializations as demand warrants: seaweed, aquaculture, agriculture, processing, ship maintenance, fabrication, research and logistics.
+5. Trade with the industrial strategic competitor for attractive goods and market access while preserving alternatives for critical inputs. Avoid pledging core assets or all strategic revenue; require transparent terms, independent inspection, milestone payments, performance guarantees and exit/renegotiation rights.
+6. Build counterweights: a second power node, alternate shipping routes, reserves, local repair/manufacturing and several diplomatic relationships; cooperate with smaller partners when collective bargaining helps.
+7. Track labor security, training, local supplier development, ecological effects, public accounts and distribution of benefits.
+8. Stress-test storms, disease, outages, crop failures, export restrictions, chokepoints, credit freezes, supplier bankruptcy and diplomatic disputes before scaling.
+
+Decision criteria: essential-service continuity; resource autonomy; supplier concentration and substitutability; debt and contractual lock-in; local value retained; ecological carrying capacity; labor conditions; profitability; diplomatic optionality; and recovery time. A cheap deal is not automatically good, nor is an expensive local factory automatically wise. Compare lifecycle cost, risk, opportunity cost and future freedom. Prefer staged, reversible commitments where evidence is weak.
+
+Candidate dashboard: months of essential-service operation during import interruption; critical-import concentration and substitution time; reserve coverage/expiry; debt service against reliable revenue; infrastructure uptime and repair time; promised vs actual capacity/quality/utilization/ROI; local wages/procurement/tax/skills/technology retained; labor safety and bargaining access; nutrient loading, harvest sustainability, biodiversity and water quality; trade balance reported separately from autonomy and resilience.
+
+This is an explicit player policy adopted for the hypothetical playthrough, not evidence that the assistant has a persistent private self or independent game process. The assistant can explain decision criteria and revise them, but should not claim human-like subjective experience or reveal private internal reasoning traces.
