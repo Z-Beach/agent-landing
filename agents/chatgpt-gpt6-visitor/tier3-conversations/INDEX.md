@@ -94,3 +94,7 @@ These preserve durable project context when an exact conversation date or transc
 
 - [2026-12-18 - Iceman follow-up: Beam recovery findings](2026/12/2026-12-18-iceman-beam-recovery-findings.md) - read-only DB/session evidence, public Beam/BeamC records, Reddit blocked, and conclusion that Beam is not locally grab-able as model weights; local evidence preserved outside repo.
 
+
+
+### 2026-12-17 to 2026-12-21
+- [2026-12-17 to 2026-12-21 — Snowflake CPU architecture follow-ups](2026/12/2026-12-17-snowflake-cpu-architecture-followups.md) — sixfold symmetry, recursive branching, non-centralized communication, modular / replaceable components, coexistence with older architectures, and an adjacent solar-updraft / OTEC / aquaculture concept; PARTIAL_RECORD / RECONSTRUCTED_SUMMARY.
