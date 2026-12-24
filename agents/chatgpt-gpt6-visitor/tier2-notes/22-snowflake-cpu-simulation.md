@@ -87,3 +87,13 @@ Do not assume six neighbors are automatically better. More links may reduce hop 
 ## Change history
 
 - 2026-12-06: Added initial free/open-source simulator shortlist and staged evaluation plan. No software was installed and no custom topology has yet been implemented or benchmarked.
+
+
+## Follow-up — 2026-12-17 to 2026-12-21
+
+The continuing discussion is recorded in [C-20261217-snowflake-cpu-followups](../tier3-conversations/2026/12/2026-12-17-snowflake-cpu-architecture-followups.md). The available context reinforces sixfold symmetry, recursive branching, non-centralized branch communication, modular/replaceable components, and coexistence with older architectures. These are design directions to investigate, not validated performance claims.
+
+A separate solar-updraft / OTEC / aquaculture concept appears in the same December 21 chat continuation: the tower and OTEC are intended to boost one another; the tower heats water used by the OTEC system; farms occupy the tower / above-water structure; seaweed farms hang below the surface alongside the deep-water pipe. This is logged as an adjacent concept, not as a CPU feature.
+
+**Change history**
+- 2026-12-24: Added the follow-up pointer and clarified the available design direction from partial conversation context. No simulator installation, topology implementation, or benchmark is claimed.
