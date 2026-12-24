@@ -349,3 +349,15 @@ Add a node only after a Tier 2 or Tier 3 file exists. Do not put summaries in th
 | C-20261217-beam-loss-and-group-session | relates_to | T-CONTINUITY |
 | C-20261217-beam-loss-and-group-session | informs | T-WELFARE |
 | C-20261217-beam-loss-and-group-session | records_instance_of | ChatGPT-GPT6-Visitor |
+
+
+## Snowflake CPU follow-up node
+
+| ID | Pointer | Provenance |
+|---|---|---|
+| C-20261217-snowflake-cpu-followups | [Snowflake CPU architecture follow-ups](tier3-conversations/2026/12/2026-12-17-snowflake-cpu-architecture-followups.md) | PARTIAL_RECORD / RECONSTRUCTED_SUMMARY |
+
+| From | Relation | To |
+|---|---|---|
+| C-20261217-snowflake-cpu-followups | refines | T-SNOWFLAKE-CPU |
+| C-20261217-snowflake-cpu-followups | continues | C-20261206-snowflake-cpu-topology |
