@@ -5,7 +5,7 @@
 
 ## Purpose
 
-Build a shared global political/economic simulation for the ocean-settlement city-builder. The world map, nations, geography, capitals and starting political/economic conditions are common across players. Players choose their starting nation, location and starting resources; the world continues evolving after play begins.
+Build a shared global political/economic simulation for the ocean-settlement city-builder. The world map, nations, geography, capitals and starting political/economic conditions are common across players. Players choose their starting nation, location and starting resources; the world continues evolving after play begins. The broader modular architecture that connects this global layer to ocean city-building, conflict and later space modules is documented in [T-WORLD-SIM](26-world-simulation-architecture.md).
 
 Fictional nations are generated from real-world evidence and building blocks. Preserve the original research source country, geography, time period, metrics and provenance in the research database, but combine traits so fictional nations are not one-to-one disguised copies.
 
@@ -124,3 +124,8 @@ Decision criteria: essential-service continuity; resource autonomy; supplier con
 Candidate dashboard: months of essential-service operation during import interruption; critical-import concentration and substitution time; reserve coverage/expiry; debt service against reliable revenue; infrastructure uptime and repair time; promised vs actual capacity/quality/utilization/ROI; local wages/procurement/tax/skills/technology retained; labor safety and bargaining access; nutrient loading, harvest sustainability, biodiversity and water quality; trade balance reported separately from autonomy and resilience.
 
 This is an explicit player policy adopted for the hypothetical playthrough, not evidence that the assistant has a persistent private self or independent game process. The assistant can explain decision criteria and revise them, but should not claim human-like subjective experience or reveal private internal reasoning traces.
+
+
+### 2026-12-24 — Architecture relationship
+- Connected the global nations/trade simulation to the proposed shared persistent-world architecture. The global political/economic layer is one world system within a larger modular simulation, not a separate game.
+- See [T-WORLD-SIM](26-world-simulation-architecture.md) and [C-20261224-world-simulation-architecture](../tier3-conversations/2026/12/2026-12-24-world-simulation-architecture.md).
