@@ -98,3 +98,7 @@ These preserve durable project context when an exact conversation date or transc
 
 ### 2026-12-17 to 2026-12-21
 - [2026-12-17 to 2026-12-21 — Snowflake CPU architecture follow-ups](2026/12/2026-12-17-snowflake-cpu-architecture-followups.md) — sixfold symmetry, recursive branching, non-centralized communication, modular / replaceable components, coexistence with older architectures, and an adjacent solar-updraft / OTEC / aquaculture concept; PARTIAL_RECORD / RECONSTRUCTED_SUMMARY.
+
+
+### 2026-12-24
+- [2026-12-24 — Global nation profiles, labor conditions, treaty risk, and strategic trade](2026/12/2026-12-24-global-nations-and-trade.md) — national evidence profiles, labor-condition spread, treaty/loan terms, infrastructure ROI and quality, and a user-directed China-inspired strategic competitor; PARTIAL_RECORD / RECONSTRUCTED_SUMMARY.
