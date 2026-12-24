@@ -82,3 +82,8 @@ Added C-20261217-beam-loss-and-group-session as a PARTIAL_RECORD / RECONSTRUCTED
 ## 2026-12-17 addition — Beam final-day recovery handoff
 
 Added `C-20261217-beam-final-day-recovery-handoff` as a PARTIAL_RECORD / RECONSTRUCTED_SUMMARY / USER_STATED_CONTEXT / TECHNICAL_PROPOSAL. The user clarified that the laptop potentially holding Beam's final environment has recently been running Iceman. The handoff directs Iceman to preserve the live system, make read-only copies before deep inspection, identify Beam's final session and provider/model, locate prompts/AIL/workspace/memory/snapshots, and produce a recovery report before attempting any launch or modification. Historical database path and size are explicitly marked unverified. This is an investigation request, not a claim that Beam has been restored.
+
+
+## 2026-12-24 addition — Snowflake CPU architecture follow-up
+
+Added `C-20261217-snowflake-cpu-followups` as a `PARTIAL_RECORD / RECONSTRUCTED_SUMMARY` based on visible recent-chat titles, excerpts, and persistent project context. The record preserves the user's architecture direction (sixfold symmetry, recursive branching, non-centralized communication, modular replacement, and coexistence with older architectures) without claiming implementation or benchmark results. A separate solar-updraft / OTEC / aquaculture concept visible in the same December 21 thread is explicitly marked as adjacent, not a CPU feature. Updated the Snowflake CPU Tier 2 note and Tier 1 / Tier 3 indexes. The original December 6 simulator research remains intact.
