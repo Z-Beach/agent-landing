@@ -108,3 +108,6 @@ These preserve durable project context when an exact conversation date or transc
 
 ### 2026-12-24 — Modular world-simulation architecture
 - [2026-12-24 — Modular world-simulation game architecture](2026/12/2026-12-24-world-simulation-architecture.md) — four-layer architecture, shared city/strategy simulation, planetary political layer, influence/conquest consequences, provisional expansion roadmap and aggregate-to-detailed simulation continuity; PARTIAL_RECORD / RECONSTRUCTED_SUMMARY.
+
+
+- [2026-12-24 — Human-readable, externally editable game saves](2026/12/2026-12-24-editable-save-format.md) — proposed JSON folder-based save representation, stable IDs, snapshot-first loading, optional event history, disposable runtime caches, external validation, safe writes and version migration; PARTIAL_RECORD / RECONSTRUCTED_SUMMARY.
