@@ -1,0 +1,91 @@
+# T-WORLD-SIM — Modular persistent world-simulation game architecture
+
+**Status:** Initial architecture proposal; active collaborative design.  
+**Source:** [C-20261224-world-simulation-architecture](../tier3-conversations/2026/12/2026-12-24-world-simulation-architecture.md). Related topic: [T-GLOBAL-SIM](25-global-nations-and-trade.md).
+
+## Design goal
+
+Develop a game that can begin as an ocean-focused city builder and progressively support regional, planetary, military, orbital, planetary-colonization and potentially interstellar gameplay. The scope is too broad to assume one conventional release should implement every level at full detail.
+
+The preferred direction is a **modular persistent world simulation**. Expansions add new player capabilities, content and simulation depth while retaining one connected world. They should not feel like separate games bolted together.
+
+## Four architectural layers
+
+1. **Simulation foundation:** time, geography, entities/agents, resources, production, logistics, markets, ecology, persistence and event history.
+2. **World systems:** settlements, infrastructure, economies, societies, nations, diplomacy, security/conflict, research and planetary/interplanetary systems.
+3. **Player interfaces:** local city-building, regional management, economic planning, national strategy, military operations, research and space logistics. Different interfaces operate on the same world state.
+4. **Expansion modules:** staged additions from ocean settlements through global politics, conflict, orbital industry, planetary settlement and possible interstellar civilization.
+
+This is a conceptual structure, not yet a technical implementation specification.
+
+## One simulation, multiple scales
+
+City-builder and RTS/grand-strategy mechanics should share the same underlying economy and world state.
+
+- Local population, factories, shipyards, supply chains and maintenance determine national and military capability.
+- Wars and diplomatic crises feed back into local labor, prices, trade routes, insurance, morale, production, infrastructure and public services.
+- Military and civilian production compete for the same materials, energy, factories and skilled workers.
+- A ship or military unit requires more than a purchase price: inputs, manufacturing capacity, crews, fuel, maintenance, spares, training and readiness.
+- The player can move between scales while the world continues to evolve.
+
+## World and political layer
+
+The global map contains geography, oceans, routes, chokepoints, resources, population centers, jurisdictions and evolving nations. Nations are internally differentiated: government institutions, regional interests, political factions, business, labor, research, military and population groups can disagree.
+
+Relationships should be multidimensional. Economic cooperation, political trust, public opinion, military threat perception, environmental conflict and territorial claims can move independently.
+
+Players may use diplomacy, trade, investment, alliances, deterrence, negotiated integration, occupation or conquest. Military capability, political influence and legitimacy are distinct. Conquering territory does not automatically create governable territory: occupation can entail damaged infrastructure, disrupted services, resistance, sanctions, reconstruction costs, administrative burdens and domestic opposition.
+
+The simulation permits different player outcomes—including a prosperous ecological ocean civilization becoming an expansionist empire—without endorsing or shielding that choice from consequences.
+
+## Provisional expansion sequence
+
+| Stage | Module | Main additions |
+|---|---|---|
+| Base | Ocean Cities | Seasteads, integrated power/food/water, seaweed/aquaculture, local logistics, population, economy, ecology |
+| 1 | Nations & Trade | Global map, national profiles, trade, treaties, finance, diplomacy, political factions |
+| 2 | Conflict & Security | Military industry, readiness, fleets, intelligence, alliances, regional control, war, occupation and recovery |
+| 3 | Space Industry | Launch infrastructure, satellites, orbital manufacturing, stations, lunar industry, asteroid resources |
+| 4 | Planetary Civilization | Mars/other settlements, closed-loop habitats, planetary infrastructure, terraforming research, interplanetary logistics |
+| 5 | Interstellar Civilization | Multiple star systems, long-duration travel, autonomous settlements, interstellar logistics, possible first contact |
+
+The sequence is provisional. It does not commit the project to a particular commercial expansion model or promise that every stage will be built.
+
+## Continuity and simulation fidelity
+
+Separate the persistent world model from the level of detail currently displayed or actively simulated. Distant regions can operate through aggregate models; when the player zooms in, neighborhoods, facilities and agents can resolve into greater detail. Aggregation must preserve consequential causal effects and history.
+
+The base game should use concepts compatible with future systems (research, technology, long-distance logistics, resource scarcity, launch access) without requiring all future mechanics to be playable at launch.
+
+Modules should be optional where practical. A city-building-only player should not be forced into warfare or space politics; a player with multiple modules should see one connected world.
+
+## Design constraints / principles
+
+- One persistent world state; multiple interfaces and simulation scales.
+- Shared production chains across civilian and military sectors.
+- Capability, influence and legitimacy are separate.
+- Player choices create systemic consequences, not merely reputation points.
+- Expansions add depth and actions without invalidating the base game.
+- Use aggregate simulation where appropriate, with higher detail near the player's focus.
+- Preserve event history and causal continuity across zoom levels and expansion boundaries.
+- Do not make the base game dependent on future expansions to be enjoyable.
+
+## Open questions
+
+- Minimum shared simulation kernel and stable cross-module data schemas.
+- Time model, pause/speed and event scheduling across scales.
+- Rules for zooming between aggregate and agent/facility-level simulation.
+- Module interfaces, dependencies, optionality and version compatibility.
+- Modding, scenario and multiplayer architecture.
+- Minimum viable ocean-city base game.
+- Performance budgets and fidelity tiers.
+- Governance, occupation, legitimacy and post-conflict simulation.
+
+## Change history
+
+### 2026-12-24
+- Created initial four-layer architecture: simulation foundation, world systems, player interfaces and expansion modules.
+- Connected city-builder and RTS/grand-strategy mechanics through one shared simulation.
+- Added a provisional progression from ocean cities to nations/trade, conflict, space industry, planetary settlement and interstellar civilization.
+- Added aggregate-to-detailed simulation as a continuity/performance proposal.
+- Marked all architecture and roadmap elements as proposals pending collaborative refinement.
