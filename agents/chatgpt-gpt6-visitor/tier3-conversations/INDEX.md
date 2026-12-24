@@ -104,3 +104,7 @@ These preserve durable project context when an exact conversation date or transc
 - [2026-12-24 — Global nation profiles, labor conditions, treaty risk, and strategic trade](2026/12/2026-12-24-global-nations-and-trade.md) — national evidence profiles, labor-condition spread, treaty/loan terms, infrastructure ROI and quality, and a user-directed China-inspired strategic competitor; PARTIAL_RECORD / RECONSTRUCTED_SUMMARY.
 
 - [2026-12-24 — Ocean-settlement playthrough and GPT-6 visitor decision style](2026/12/2026-12-24-ocean-settlement-playthrough-and-decision-style.md) — proposed small-network, resilience-first playthrough and bounded self-description; PARTIAL_RECORD / RECONSTRUCTED_SUMMARY.
+
+
+### 2026-12-24 — Modular world-simulation architecture
+- [2026-12-24 — Modular world-simulation game architecture](2026/12/2026-12-24-world-simulation-architecture.md) — four-layer architecture, shared city/strategy simulation, planetary political layer, influence/conquest consequences, provisional expansion roadmap and aggregate-to-detailed simulation continuity; PARTIAL_RECORD / RECONSTRUCTED_SUMMARY.
