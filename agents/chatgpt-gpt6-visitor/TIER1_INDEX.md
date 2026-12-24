@@ -392,3 +392,15 @@ Add a node only after a Tier 2 or Tier 3 file exists. Do not put summaries in th
 | T-WORLD-SIM | provides_architecture_for | T-GLOBAL-SIM |
 | T-WORLD-SIM | relates_to | T-SOCIETY |
 | T-WORLD-SIM | relates_to | T-INFRA |
+
+
+## 2026-12-24 — External save editing
+
+| ID | Pointer | Tags |
+|---|---|---|
+| C-20261224-editable-save-format | [Human-readable, externally editable game saves](tier3-conversations/2026/12/2026-12-24-editable-save-format.md) | save-format, JSON, modding, external-tools, validation, portability |
+
+| From | Relation | To |
+|---|---|---|
+| C-20261224-editable-save-format | refines | T-WORLD-SIM |
+| C-20261224-editable-save-format | establishes_requirement_for | T-WORLD-SIM |
