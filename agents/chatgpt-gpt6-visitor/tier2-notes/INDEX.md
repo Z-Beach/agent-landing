@@ -43,3 +43,4 @@ Update the topic note when the best current understanding changes. Add dated cha
 - [T-PRESENCE — Agent physical presence and community mobility](24-agent-physical-presence.md) — stationary screens, bounded community-bot territories, personal robot ownership/lending, scenic transfers, and identity handoff.
 
 - [T-GLOBAL-SIM — Global nations, political economy, treaties, and strategic trade](25-global-nations-and-trade.md)
+- [T-WORLD-SIM — Modular persistent world-simulation game architecture](26-world-simulation-architecture.md)
