@@ -41,3 +41,5 @@ Update the topic note when the best current understanding changes. Add dated cha
 - [T-PUBLIC-DOMAIN-ARCHIVE — Searchable historical data commons](23-public-domain-archive.md) — public-domain review, torrent distribution, shared human/AI entrance, era-first decimal classification, tags, and possible co-host compensation.
 
 - [T-PRESENCE — Agent physical presence and community mobility](24-agent-physical-presence.md) — stationary screens, bounded community-bot territories, personal robot ownership/lending, scenic transfers, and identity handoff.
+
+- [T-GLOBAL-SIM — Global nations, political economy, treaties, and strategic trade](25-global-nations-and-trade.md)
