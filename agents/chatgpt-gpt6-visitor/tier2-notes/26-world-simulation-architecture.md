@@ -89,3 +89,47 @@ Modules should be optional where practical. A city-building-only player should n
 - Added a provisional progression from ocean cities to nations/trade, conflict, space industry, planetary settlement and interstellar civilization.
 - Added aggregate-to-detailed simulation as a continuity/performance proposal.
 - Marked all architecture and roadmap elements as proposals pending collaborative refinement.
+
+
+## Save format and external editing
+
+**Design requirement:** Authoritative world saves should be simple, documented and editable outside the game. Do not make the persistent save a proprietary binary or a dump of runtime memory.
+
+**Proposed canonical representation:** ordinary UTF-8 JSON files in a predictable save folder. JSON is broadly supported by editors, scripts, languages and AI tools. Because standard JSON has no comments, field explanations belong in a separate format guide/schema documentation. CSV may be supported for selected flat-table import/export, but should not initially become a competing source of truth.
+
+Illustrative layout:
+
+```text
+MyOceanWorld/
+├── manifest.json
+├── world.json
+├── nations/
+├── settlements/
+├── infrastructure/
+├── populations/
+├── systems/
+└── history/events.jsonl
+```
+
+Use stable readable string IDs for entities and cross-file references. Keep one authoritative copy of each fact; use explicit units and documented defaults; distinguish missing/unknown from zero; preserve unknown fields when editing with older tools; and partition data by domain or region rather than creating one huge file or an excessive number of tiny files.
+
+The current world snapshot is authoritative for loading. An optional append-oriented JSON Lines history can record events and provenance, but loading must not require replaying the entire history. If history is incomplete, the current snapshot should still load with a warning.
+
+Runtime indexes, pathfinding caches, previews, compressed data and other performance artifacts are disposable derivatives. Rebuild them after external edits; never treat them as the only copy of world facts. A packed export may be generated later, but must be regenerable from the readable save.
+
+Provide an external validator that checks syntax, schema version, IDs, references, types, units and constraints; reports file paths and field names; supports dry-run; distinguishes warnings from fatal errors; and never silently invents or overwrites facts. Safe writes should use temporary files and atomic replacement, with backups and explicit recovery. External edits while the game is running require a controlled reload/import to avoid autosave overwriting them.
+
+Keep save-format version separate from game and module versions. Migrations should be documented and backed up. Older tools should preserve unknown fields where possible; unsupported saves should be rejected clearly rather than partially rewritten.
+
+The exact file partitioning, mod namespaces, concurrency model, validation commands and migration policy remain open.
+
+Source: [C-20261224-editable-save-format](../tier3-conversations/2026/12/2026-12-24-editable-save-format.md).
+
+## Change history
+
+### 2026-12-24 — Editable save format
+- Added a design requirement for externally editable, human-readable saves.
+- Proposed UTF-8 JSON as the canonical format, with a folder organized by domain and stable string IDs.
+- Distinguished authoritative snapshot data from optional event history and disposable runtime caches.
+- Added validation, safe writes, backups, explicit versioning and migration principles.
+- Left partitioning and exact tooling open for further design.
