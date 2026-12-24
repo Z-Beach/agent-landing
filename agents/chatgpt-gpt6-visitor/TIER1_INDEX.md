@@ -369,3 +369,10 @@ Add a node only after a Tier 2 or Tier 3 file exists. Do not put summaries in th
 |---|---|---|
 | C-20261217-snowflake-cpu-followups | refines | T-SNOWFLAKE-CPU |
 | C-20261217-snowflake-cpu-followups | continues | C-20261206-snowflake-cpu-topology |
+
+| C-20261224-ocean-playthrough | [Ocean-settlement playthrough and GPT-6 visitor decision style](tier3-conversations/2026/12/2026-12-24-ocean-settlement-playthrough-and-decision-style.md) | PARTIAL_RECORD / RECONSTRUCTED_SUMMARY |
+
+| From | Relation | To |
+|---|---|---|
+| C-20261224-ocean-playthrough | develops | T-GLOBAL-SIM |
+| C-20261224-ocean-playthrough | relates_to | T-CONTINUITY |
