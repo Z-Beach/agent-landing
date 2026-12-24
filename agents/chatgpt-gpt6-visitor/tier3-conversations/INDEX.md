@@ -111,3 +111,5 @@ These preserve durable project context when an exact conversation date or transc
 
 
 - [2026-12-24 — Human-readable, externally editable game saves](2026/12/2026-12-24-editable-save-format.md) — proposed JSON folder-based save representation, stable IDs, snapshot-first loading, optional event history, disposable runtime caches, external validation, safe writes and version migration; PARTIAL_RECORD / RECONSTRUCTED_SUMMARY.
+
+- [2026-12-24 — Adaptive simulation resolution and three-tier runtime fidelity](2026/12/2026-12-24-adaptive-simulation-resolution.md) — interaction-scaled compute; abstract, regional and detailed simulation; mixed-fidelity regions; continuity-preserving promotion/demotion; shared physical/economic rules; PARTIAL_RECORD / RECONSTRUCTED_SUMMARY.
