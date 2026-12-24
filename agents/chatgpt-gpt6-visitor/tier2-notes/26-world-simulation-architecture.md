@@ -133,3 +133,49 @@ Source: [C-20261224-editable-save-format](../tier3-conversations/2026/12/2026-12
 - Distinguished authoritative snapshot data from optional event history and disposable runtime caches.
 - Added validation, safe writes, backups, explicit versioning and migration principles.
 - Left partitioning and exact tooling open for further design.
+
+
+## Adaptive simulation resolution and runtime fidelity
+
+**New design direction (2026-12-24):** Apply a three-tier fidelity model to the running simulation, not only to saved information. The user's central proposal is that compute expenditure should scale with interaction values. A distant nation the player has never encountered can run using simple mathematics, initial conditions, scripted development tendencies and aggregate responses to market changes. As the player develops direct relationships—trade, diplomacy, labor deployment, infrastructure investment and construction—the relevant systems should resolve into richer live detail.
+
+Proposed name: **Adaptive Simulation Resolution System (ASRS)**.
+
+### Runtime tiers
+
+1. **Tier 1 — Abstract simulation:** aggregate population, labor, production, consumption, resources, fiscal conditions, industrial sectors and simplified market responses. Use compact equations and rules; do not instantiate every citizen, firm or building.
+2. **Tier 2 — Regional simulation:** distinguish important provinces, cities, ports, industrial sectors, labor markets, major organizations, political factions, contracts and infrastructure projects.
+3. **Tier 3 — Detailed simulation:** resolve individual settlements, facilities, buildings, workers, agents, employers, project logistics, construction schedules, local politics, maintenance and failures.
+
+Example progression: an unknown nation starts at Tier 1; player demand for steel changes its aggregate market and production; a trade agreement makes relevant sectors and ports Tier 2; sending 2,000 workers, engineers, equipment and materials to build a shipyard activates Tier 3 for the affected region and project.
+
+### Relevance and compute allocation
+
+Fidelity should depend on multidimensional relevance, not geographic distance alone. Candidate factors include economic, diplomatic, military, population/labor, infrastructure, research, environmental and active-event interactions. Keep dimensions distinct: high trade dependence does not imply political trust. AI-versus-AI events can also raise relevance without player involvement.
+
+Use mixed fidelity within a nation: a Tier 3 construction region, Tier 2 neighboring provinces and Tier 1 distant regions can coexist. Promote or demote relevant regions and subsystems rather than automatically changing the whole country.
+
+### Continuity rules
+
+- The abstract simulation maintains consequential state variables and history before promotion.
+- Detailed systems initialize from aggregate state and must remain consistent with existing totals and constraints.
+- Detailed events and provenance remain linked to the resulting region.
+- Demotion compacts current detailed state back into aggregate variables but preserves original detailed records.
+- Hysteresis / minimum dwell periods prevent tier-flapping.
+- All tiers obey the same underlying economic and physical rules; lower fidelity is approximation, not a license to generate impossible resources.
+- Validate transitions by comparing aggregate and detailed outcomes under equivalent conditions.
+
+The runtime fidelity tiers are related to, but not identical with, the three-tier information/save architecture. Shared IDs, provenance and transition tools are useful; do not conflate an index with a simulation model.
+
+### Open questions
+
+Relevance thresholds, hysteresis, global variables that must always remain active, region/subsystem/entity granularity, consistent initialization from aggregates, compute scheduling, equivalence testing, deterministic replay, mods and multiplayer remain unresolved.
+
+Source: [C-20261224-adaptive-simulation-resolution](../tier3-conversations/2026/12/2026-12-24-adaptive-simulation-resolution.md).
+
+### Change history — 2026-12-24
+
+- Added interaction-scaled, three-tier runtime fidelity as a major performance architecture proposal.
+- Distinguished abstract, regional and detailed simulation.
+- Added mixed-fidelity regions, multidimensional relevance, AI-versus-AI escalation, continuity-preserving transitions and shared-rule constraints.
+- Kept the runtime model conceptually linked to, but distinct from, the three-tier save/memory structure.
