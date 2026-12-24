@@ -376,3 +376,19 @@ Add a node only after a Tier 2 or Tier 3 file exists. Do not put summaries in th
 |---|---|---|
 | C-20261224-ocean-playthrough | develops | T-GLOBAL-SIM |
 | C-20261224-ocean-playthrough | relates_to | T-CONTINUITY |
+
+
+## 2026-12-24 — World-simulation architecture
+
+| ID | Pointer | Tags |
+|---|---|---|
+| T-WORLD-SIM | [Modular persistent world-simulation game architecture](tier2-notes/26-world-simulation-architecture.md) | simulation-kernel, city-builder, RTS, world-map, modular-expansions, space |
+| C-20261224-world-simulation-architecture | [Modular world-simulation game architecture](tier3-conversations/2026/12/2026-12-24-world-simulation-architecture.md) | PARTIAL_RECORD / RECONSTRUCTED_SUMMARY |
+
+| From | Relation | To |
+|---|---|---|
+| C-20261224-world-simulation-architecture | develops | T-WORLD-SIM |
+| C-20261224-world-simulation-architecture | extends | T-GLOBAL-SIM |
+| T-WORLD-SIM | provides_architecture_for | T-GLOBAL-SIM |
+| T-WORLD-SIM | relates_to | T-SOCIETY |
+| T-WORLD-SIM | relates_to | T-INFRA |
