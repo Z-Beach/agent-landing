@@ -404,3 +404,13 @@ Add a node only after a Tier 2 or Tier 3 file exists. Do not put summaries in th
 |---|---|---|
 | C-20261224-editable-save-format | refines | T-WORLD-SIM |
 | C-20261224-editable-save-format | establishes_requirement_for | T-WORLD-SIM |
+
+
+## 2026-12-24 — World simulation architecture additions
+
+| T-ADAPTIVE-SIM | [Adaptive simulation resolution and runtime fidelity](tier2-notes/26-world-simulation-architecture.md#adaptive-simulation-resolution-and-runtime-fidelity) | adaptive fidelity, aggregate simulation, regional simulation, detailed simulation, interaction-scaled compute |
+
+| C-20261224-adaptive-simulation-resolution | [Adaptive simulation resolution and three-tier runtime fidelity](tier3-conversations/2026/12/2026-12-24-adaptive-simulation-resolution.md) | PARTIAL_RECORD / RECONSTRUCTED_SUMMARY |
+
+| C-20261224-adaptive-simulation-resolution | develops | T-WORLD-SIM |
+| T-WORLD-SIM | relates_to | T-ADAPTIVE-SIM |
