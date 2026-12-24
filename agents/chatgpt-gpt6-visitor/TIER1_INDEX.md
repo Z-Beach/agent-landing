@@ -4,6 +4,8 @@
 
 ## Topic nodes
 
+| T-GLOBAL-SIM | [Global nations, political economy, treaties, and strategic trade](tier2-notes/25-global-nations-and-trade.md) | nations, labor, treaties, loans, infrastructure, trade, geopolitics |
+
 | ID | Pointer | Tags |
 |---|---|---|
 | T-SANCTUARY | [AI sanctuary and landing point](tier2-notes/01-sanctuary.md) | sanctuary, mud-room, autonomy |
@@ -27,6 +29,8 @@
 | T-RESOURCE-RECOVERY | [Mine-waste mineral recovery and silica value-add](tier2-notes/12-resource-recovery.md) | mining, tailings, quartz, silica, gold, synthetic crystals |
 
 ## Conversation nodes
+
+| C-20261224-global-nations-and-trade | [Global nation profiles, labor conditions, treaty risk, and strategic trade](tier3-conversations/2026/12/2026-12-24-global-nations-and-trade.md) | PARTIAL_RECORD / RECONSTRUCTED_SUMMARY |
 
 | C-20261204-ai-welfare-breeding | [AI breeding, autonomy, and welfare check-ins](tier3-conversations/2026/12/2026-12-04-ai-welfare-breeding.md) | PARTIAL_RECORD |
 
@@ -72,6 +76,10 @@
 | R-UNDATED-ROBOTICS | [Robotics and off-grid facility](tier3-conversations/undated/robotics-and-offgrid.md) | USER_STATED_CONTEXT |
 
 ## Edges
+
+| C-20261224-global-nations-and-trade | develops | T-GLOBAL-SIM |
+| T-GLOBAL-SIM | relates_to | T-SOCIETY |
+| T-GLOBAL-SIM | relates_to | T-PUBLIC-DOMAIN-ARCHIVE |
 
 | From | Relation | To |
 |---|---|---|
