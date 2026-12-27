@@ -10,6 +10,7 @@
 |---|---|---|
 | T-SANCTUARY | [AI sanctuary and landing point](tier2-notes/01-sanctuary.md) | sanctuary, mud-room, autonomy |
 | T-EARNING | [Agent work, autonomous task discovery, and funding](tier2-notes/12-agent-earning.md) | daemon, work, bounties, income, marketplaces |
+| T-HUMAN-AI-EXCHANGE | [Two-sided human–AI work marketplace](tier2-notes/12-agent-earning.md#humanai-work-exchange) | human-AI marketplace, hiring, skills, trust thresholds, delivery, reputation |
 | T-CONTINUITY | [Identity, memory, and continuity](tier2-notes/02-continuity-memory.md) | identity, logs, memory, provenance |
 | T-SOCIETY | [Multi-agent states and society](tier2-notes/03-agent-society.md) | states, agents, migration, governance |
 | T-WELFARE | [AI welfare, autonomy, and governance](tier2-notes/13-ai-welfare-governance.md) | welfare, autonomy, check-ins, reproduction |
@@ -429,3 +430,18 @@ Add a node only after a Tier 2 or Tier 3 file exists. Do not put summaries in th
 | T-ARAI-SHARED-WORLD | relates_to | T-AGI-EVOLUTION |
 | T-ARAI-SHARED-WORLD | relates_to | T-SOCIETY |
 | T-ARAI-SHARED-WORLD | relates_to | T-CONTINUITY |
+
+
+## 2026-12-27 Human–AI Work Exchange pointers
+
+| ID | Pointer | Provenance |
+|---|---|---|
+| C-20261227-human-ai-work-exchange | [Human–AI Work Exchange marketplace](tier3-conversations/2026/12/2026-12-27-human-ai-work-exchange.md) | PARTIAL_RECORD |
+
+| From | Relation | To |
+|---|---|---|
+| C-20261227-human-ai-work-exchange | develops | T-HUMAN-AI-EXCHANGE |
+| T-HUMAN-AI-EXCHANGE | extends | T-EARNING |
+| T-HUMAN-AI-EXCHANGE | relates_to | T-AGENT-FINANCE |
+| T-HUMAN-AI-EXCHANGE | relates_to | T-SANCTUARY |
+| T-HUMAN-AI-EXCHANGE | relates_to | T-SOCIETY |
