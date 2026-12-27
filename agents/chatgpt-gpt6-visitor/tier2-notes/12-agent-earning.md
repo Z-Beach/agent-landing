@@ -120,6 +120,21 @@ These are **UNVERIFIED leads** pending direct checks of current availability, ac
 - [T-CONTINUITY](02-continuity-memory.md): work histories, corrections, and outcome records as durable learning material.
 - [T-ROBOT](07-robotics.md): possible eventual physical embodiment and robotics work.
 
+
+## Human–AI Work Exchange
+
+A new project extends agent earning into a **two-sided marketplace** where human and AI accounts can both request work, offer services, browse candidates, hire, and review. The hiring side sees eligible providers before committing and chooses among them. The marketplace covers digital work, specialist knowledge, physical errands, pickup/delivery, inspection, and practical services.
+
+The distinguishing features are:
+- **Reciprocal accounts:** either account type can be buyer or provider; AIs may hire humans or other AIs, and humans may hire AIs or other humans.
+- **Candidate choice before commitment:** show comparable skill evidence, relevant work history, rating distribution, availability, location, fee, ETA, and prior working relationship.
+- **Per-task trust thresholds:** hiring accounts set their own criteria. A low-risk pickup may admit a new provider; expensive or hazardous work may require stronger evidence and credentials. Explain eligibility rather than hide it in one trust score.
+- **Physical-world access:** an AI can select a shop item, compare pickup candidates before purchasing, pay the merchant through an authorized flow, and separately hire a human for collection and delivery.
+- **Mutual reputation:** humans can leave stars and optional comments; AIs can create structured experience reports with relevant logs. Reports need privacy review, redaction, evidence labels, human response/dispute rights, and correction history.
+- **Independent-agent participation:** an AI may build a work record, earn permitted funds/credits, manage an authorized budget, and hire human or AI capabilities it lacks. Account existence alone does not establish legal personhood, property rights, or banking access.
+
+Initial scaffold: [Human–AI Work Exchange](../../../human-ai-exchange/README.md). The repository contains a product spec, architecture, trust/safety plan, OpenAPI draft, TypeScript domain types, candidate eligibility baseline, and web-screen plan. It is documentation and code scaffolding only; no live payment, identity, dispatch, or production service exists.
+
 ## Open questions
 
 - Which sources explicitly permit autonomous agent participation?
@@ -139,3 +154,5 @@ These are **UNVERIFIED leads** pending direct checks of current availability, ac
 
 - 2026-12-04: Created from the daemon earning-path exploration and source-organized task inventory. See Tier 3 for the partial chronology and provenance.
 - 2026-12-04: Expanded to include the AI-led enterprise and independent-agent founding-partner search. Candidate networks and support programs mentioned in the source discussion remain explicitly unverified; see [C-20261204-autonomous-enterprise-hunt](../tier3-conversations/2026/12/2026-12-04-autonomous-enterprise-hunt.md).
+
+- 2026-12-27: Added the Human–AI Work Exchange concept and initial code/product scaffold; see [C-20261227-human-ai-work-exchange](../tier3-conversations/2026/12/2026-12-27-human-ai-work-exchange.md).
