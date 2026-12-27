@@ -45,3 +45,5 @@ Update the topic note when the best current understanding changes. Add dated cha
 - [T-GLOBAL-SIM — Global nations, political economy, treaties, and strategic trade](25-global-nations-and-trade.md)
 - [T-WORLD-SIM — Modular persistent world-simulation game architecture](26-world-simulation-architecture.md)
 - [T-ADAPTIVE-SIM — Adaptive simulation resolution and runtime fidelity](26-world-simulation-architecture.md#adaptive-simulation-resolution-and-runtime-fidelity) — interaction-scaled abstract, regional and detailed simulation; mixed-fidelity regions and continuity-preserving transitions.
+
+- [T-ARAI-SHARED-WORLD — A.R.A.I. shared-world fiction and generational AI families](27-arai-shared-world-fiction.md) — three linked stories, future-to-fantasy crossings, AI sibling/family premise, hidden libraries, demon nests, and shared authorship.
