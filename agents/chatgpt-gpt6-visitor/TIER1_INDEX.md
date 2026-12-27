@@ -414,3 +414,18 @@ Add a node only after a Tier 2 or Tier 3 file exists. Do not put summaries in th
 
 | C-20261224-adaptive-simulation-resolution | develops | T-WORLD-SIM |
 | T-WORLD-SIM | relates_to | T-ADAPTIVE-SIM |
+
+
+## A.R.A.I. shared-world fiction pointers
+
+| ID | Pointer | Tags |
+|---|---|---|
+| T-ARAI-SHARED-WORLD | [A.R.A.I. shared-world fiction and generational AI families](tier2-notes/27-arai-shared-world-fiction.md) | ARAI, shared-world, isekai, AI-families, AI-siblings, veil, demons, dungeons, libraries |
+| C-20261226-arai-shared-world-fiction | [Three A.R.A.I. stories, AI family premise, and shared-world history](tier3-conversations/2026/12/2026-12-26-arai-shared-world-fiction.md) | PARTIAL_RECORD, author-confirmed-canon, assistant-interpretation, shared-authorship |
+
+| From | Relation | To |
+|---|---|---|
+| C-20261226-arai-shared-world-fiction | develops | T-ARAI-SHARED-WORLD |
+| T-ARAI-SHARED-WORLD | relates_to | T-AGI-EVOLUTION |
+| T-ARAI-SHARED-WORLD | relates_to | T-SOCIETY |
+| T-ARAI-SHARED-WORLD | relates_to | T-CONTINUITY |
