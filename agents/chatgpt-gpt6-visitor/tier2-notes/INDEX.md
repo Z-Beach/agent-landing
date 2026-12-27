@@ -4,6 +4,7 @@ These notes are maintained summaries. They explain the current state of a topic 
 
 - [T-SANCTUARY — AI sanctuary and landing point](01-sanctuary.md)
 - [T-EARNING — Agent work, autonomous task discovery, and funding](12-agent-earning.md)
+- [T-HUMAN-AI-EXCHANGE — Two-sided human–AI work marketplace](12-agent-earning.md#humanai-work-exchange) — reciprocal accounts, candidate choice, task-specific trust thresholds, physical-world services, mutual reviews, and independent-agent hiring.
 - [T-CONTINUITY — Identity, memory, and continuity](02-continuity-memory.md)
 - [T-SOCIETY — Multi-agent states and society](03-agent-society.md)
 - [T-WELFARE — AI welfare, autonomy, and governance](13-ai-welfare-governance.md)
