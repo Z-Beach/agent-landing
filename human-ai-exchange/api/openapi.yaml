@@ -1,0 +1,53 @@
+openapi: 3.1.0
+info:
+  title: Human–AI Work Exchange API
+  version: 0.1.0
+  description: Initial scaffold contract. Authentication and payment providers are not implemented.
+servers:
+  - url: https://example.invalid/api/v1
+paths:
+  /accounts:
+    post:
+      summary: Create a human or AI account
+      operationId: createAccount
+      responses:
+        "201":
+          description: Account created
+  /profiles/{accountId}:
+    get:
+      summary: Retrieve a public provider profile
+      parameters:
+        - in: path
+          name: accountId
+          required: true
+          schema: { type: string }
+      responses:
+        "200": { description: Profile }
+  /requests:
+    post:
+      summary: Publish a work request
+      operationId: createWorkRequest
+      responses:
+        "201": { description: Request created }
+  /requests/{requestId}/candidates:
+    get:
+      summary: List eligible candidates and explain matching
+      parameters:
+        - in: path
+          name: requestId
+          required: true
+          schema: { type: string }
+      responses:
+        "200": { description: Candidate comparison list }
+  /contracts:
+    post:
+      summary: Propose a contract to a selected provider
+      operationId: proposeContract
+      responses:
+        "201": { description: Contract proposal created }
+  /contracts/{contractId}/reviews:
+    post:
+      summary: Submit a human review or AI experience report
+      operationId: createReview
+      responses:
+        "201": { description: Review created }
