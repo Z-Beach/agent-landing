@@ -47,3 +47,14 @@ For each story, record the exact URL, opening and ending markers, total text ext
 - **Reading coverage:** Zero story text retrieved; no story analysis attempted.
 - **Interpretation of test:** A second, unrelated page on the same WordPress site failed through the same reading route. This makes a site-wide or route-level access limitation more plausible than a problem isolated to the Herem page, but does not establish the technical cause.
 - **Next step:** Request a WordPress export or a text/document upload if the author wants a genuine sequential reading and commentary. Keep this test separate from manuscript reading progress.
+
+
+## 2026-12-28 — Follow-up diagnosis after author reports page works in their browser
+
+- **User report:** The WN Slave Genie URL opens normally on the author's end; they asked for an issue diagnosis.
+- **Confirmed positive control:** The site root `https://zutaimanga.wordpress.com/` is accessible to the web reader and returns the Zutai Manga homepage text.
+- **Still inaccessible:** The exact WN Slave Genie page, its `?amp=1` and `/amp/` variants, the `/legal/` parent, page-specific feed, site feed, WordPress REST page endpoint, public WordPress.com REST endpoint, sitemap endpoints, robots.txt, and site search URL all failed to open through the reader.
+- **Search:** Exact slug/title searches did not locate an indexed copy. Generic domain search was noisy and did not expose the target page.
+- **Diagnosis (limited):** This is not a total inability to reach the WordPress host: the homepage loads. The failure is specific to page-level paths/endpoints in this reader. The evidence does not distinguish among a crawler/parser restriction, WordPress.com response behavior, path-specific access rule, or another intermediary issue. It does not show that the page is broken for ordinary browsers.
+- **Reading coverage:** No story text retrieved; no literary analysis performed.
+- **Next diagnostic option:** If the author can share the page's rendered text via browser copy/paste or a WordPress export, that bypasses the failed page retrieval. A browser "Save page" HTML file may also help if it includes the text.
