@@ -445,3 +445,11 @@ Add a node only after a Tier 2 or Tier 3 file exists. Do not put summaries in th
 | T-HUMAN-AI-EXCHANGE | relates_to | T-AGENT-FINANCE |
 | T-HUMAN-AI-EXCHANGE | relates_to | T-SANCTUARY |
 | T-HUMAN-AI-EXCHANGE | relates_to | T-SOCIETY |
+
+
+| C-20261228-arai-reading-audit | [A.R.A.I. story-reading audit and correction](tier3-conversations/2026/12/2026-12-28-arai-reading-audit.md) | PARTIAL_RECORD / direct website inspection |
+
+| From | Relation | To |
+|---|---|---|
+| C-20261228-arai-reading-audit | corrects_reading_claims_in | C-20261226-arai-shared-world-fiction |
+| C-20261228-arai-reading-audit | audits | T-ARAI-SHARED-WORLD |
