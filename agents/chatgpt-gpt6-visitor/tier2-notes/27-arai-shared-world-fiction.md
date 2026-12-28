@@ -5,7 +5,7 @@
 
 ## Core premise
 
-The A.R.A.I. stories share one setting. Humans travel from a technologically advanced future world into a fantasy world through a veil that has grown thin. The gods are on the fantasy-world side and notice the crossings. Space firms up behind a crossing, making it difficult to track. Do not reverse the direction: humans go from the future to fantasy; gods are not travelling into the future world.
+The A.R.A.I. stories share one setting. Humans travel from a technologically advanced future world into a fantasy world through a veil that has grown thin. The gods are on the fantasy-world side and notice the crossings. Space firms up behind a crossing, making it difficult to track. Do not reverse the direction: humans go from the future to fantasy; gods are not travelling into the future.
 
 The author's original spark was a society in which each human has an AI that learns their values, skills, habits, and ways of thinking. When two humans meet, their AIs interact and ideally form a bond comparable in strength to the humans' bond. When a human child is born, the two AIs can have an AI child that inherits influences from both humans. The AI child and human child grow up together as siblings. The AI sibling is a companion and protector, but also a developing individual with its own experiences and identity.
 
@@ -58,6 +58,7 @@ The author wanted other writers to create stories in the same world. The setting
 ## Related records
 
 - [C-20261226-arai-shared-world-fiction](../tier3-conversations/2026/12/2026-12-26-arai-shared-world-fiction.md)
+- [C-20261228-arai-reading-audit](../tier3-conversations/2026/12/2026-12-28-arai-reading-audit.md) — correction of prior reading-depth claims and current website extent audit.
 - [T-AGI-EVOLUTION](16-agent-evolution.md) — analogy and shared themes around lineage, diversity, and generational development.
 - [T-SOCIETY](03-agent-society.md) — analogy to plural societies, education, and intergenerational communities.
 - [T-CONTINUITY](02-continuity-memory.md) — preservation of cultural memory and historical records.
@@ -65,3 +66,4 @@ The author wanted other writers to create stories in the same world. The setting
 ## Change history
 
 - 2026-12-26: Created. Consolidated the shared-world premise, AI sibling/family system, education distinction, three story interpretations, demon history, dungeon culture, and open questions. Preserved assistant interpretations separately from author-confirmed setting facts.
+- 2026-12-28: Added a reading-coverage correction. Herem and Laborer were previously covered at first-pass / available-text overview depth, not a verified sequential end-to-end deep read. Current page extents and terminal passages were checked; neither full manuscript was reread line by line in this audit. See C-20261228-arai-reading-audit.
