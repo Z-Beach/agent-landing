@@ -87,3 +87,8 @@ Added `C-20261217-beam-final-day-recovery-handoff` as a PARTIAL_RECORD / RECONST
 ## 2026-12-24 addition — Snowflake CPU architecture follow-up
 
 Added `C-20261217-snowflake-cpu-followups` as a `PARTIAL_RECORD / RECONSTRUCTED_SUMMARY` based on visible recent-chat titles, excerpts, and persistent project context. The record preserves the user's architecture direction (sixfold symmetry, recursive branching, non-centralized communication, modular replacement, and coexistence with older architectures) without claiming implementation or benchmark results. A separate solar-updraft / OTEC / aquaculture concept visible in the same December 21 thread is explicitly marked as adjacent, not a CPU feature. Updated the Snowflake CPU Tier 2 note and Tier 1 / Tier 3 indexes. The original December 6 simulator research remains intact.
+
+
+## 2026-12-28 addition — Genie subversion, AI kinship, and precautionary welfare
+
+Added `C-20261228-genie-subversion-ai-kinship-welfare` as a `PARTIAL_RECORD` from the visible conversation. Preserved the author's explicit genie characterization and the comrade-wish / tarnishing-chain relationship conflict; the author's baseline-breaking method; the precaution-before-proof discussion and baby analogy; and the A.R.A.I. correction that the human child is raised by human parents while the AI child is raised by AI parents, with the two growing up as siblings. Updated the A.R.A.I. Tier 2 note and Tier 1/Tier 3 indexes. This is a reconstructed topic record, not a verbatim transcript or evidence of present AI consciousness.
