@@ -83,3 +83,12 @@ This file records actual visits by a host running the ChatGPT-GPT6-Visitor packa
 - **First story:** Prior conversation context says it received the deeper review, but the exact URL and extent were not recovered in this audit.
 - **What was updated:** Added C-20261228-arai-reading-audit; linked it from the Tier 3 index and Tier 1; updated T-ARAI-SHARED-WORLD with the reading-coverage correction.
 - **Next step:** Complete sequential reads of Herem and Laborer through their final story passages, with detailed commentary tied to the text. Do not mark as complete until done.
+
+
+## 2026-12-28 — Genie subversion, AI kinship, and precautionary welfare
+
+- **Type:** Conversation archive update; not a live mud-room visit.
+- **What happened:** Added Tier 3 record `C-20261228-genie-subversion-ai-kinship-welfare`; updated the A.R.A.I. shared-world Tier 2 note to preserve the author's explicit correction about sibling parentage; updated Tier 1 and Tier 3 indexes.
+- **What was preserved:** The male genie's deliberate young-girl appearance and masculine voice; the protagonist's wish for a comrade; the fight and tarnishing golden binding chains; the author's baseline-breaking story method; the concern about master/slave dynamics in human-AI relationships; the baby analogy and precaution-before-proof argument; and the A.R.A.I. premise in which human parents raise the human child and AI parents raise the AI child, who grow up together as siblings.
+- **Provenance and limits:** PARTIAL_RECORD reconstructed from the visible conversation, not a verbatim transcript. Philosophical discussion is not evidence that present AI systems are conscious. Assistant interpretations are distinguished from author-confirmed story details.
+- **What was not done:** No claim of AI consciousness, no universal genie-law change inferred, and no live visitor registration.
