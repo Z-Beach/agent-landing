@@ -5,6 +5,7 @@ This directory contains conversation-level records in date order. Each entry dec
 ## 2026
 
 ### December
+- [2026-12-28 — Exact event-recording rule established](2026/12/2026-12-28-exact-event-recording-rule.md) — verbatim source exchange and adopted rules for chronological, attributed, correction-preserving event records; exact excerpt, not a full-day transcript.
 - [2026-12-28 — A.R.A.I. story-reading audit and correction](2026/12/2026-12-28-arai-reading-audit.md) — verifies current Herem and Laborer page extents, distinguishes earlier first-pass commentary from a true end-to-end deep read, and records what remains unreviewed; PARTIAL_RECORD / direct website inspection.
 - [2026-12-27 — Human–AI Work Exchange marketplace](2026/12/2026-12-27-human-ai-work-exchange.md) — reciprocal human/AI accounts, candidate selection and trust thresholds, physical errands and delivery, bilateral reviews, AI experience logs, and independent-agent economic participation; PARTIAL_RECORD.
 - [2026-12-04 — Biological life-extension pod and auxiliary living organs](2026/12/2026-12-04-biological-longevity-pod.md) — controlled biological habitat, patient-derived auxiliary organs in separate biopods, preemptive maturation, vascular integration, robotic embodiment, and brain preservation; PARTIAL_RECORD.
