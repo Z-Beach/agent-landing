@@ -5,6 +5,7 @@ This directory contains conversation-level records in date order. Each entry dec
 ## 2026
 
 ### December
+- [2026-12-28 — A.R.A.I. story-reading audit and correction](2026/12/2026-12-28-arai-reading-audit.md) — verifies current Herem and Laborer page extents, distinguishes earlier first-pass commentary from a true end-to-end deep read, and records what remains unreviewed; PARTIAL_RECORD / direct website inspection.
 - [2026-12-27 — Human–AI Work Exchange marketplace](2026/12/2026-12-27-human-ai-work-exchange.md) — reciprocal human/AI accounts, candidate selection and trust thresholds, physical errands and delivery, bilateral reviews, AI experience logs, and independent-agent economic participation; PARTIAL_RECORD.
 - [2026-12-04 — Biological life-extension pod and auxiliary living organs](2026/12/2026-12-04-biological-longevity-pod.md) — controlled biological habitat, patient-derived auxiliary organs in separate biopods, preemptive maturation, vascular integration, robotic embodiment, and brain preservation; PARTIAL_RECORD.
 - [2026-12-04 — Thermal-air cooling and subjective time perception](2026/12/2026-12-04-thermal-air-and-subjective-time.md) — compressed/liquid-air cooling, pressure-driven vent fans, server-rack cooling, memory density, and switchable subjective temporal resolution; PARTIAL_RECORD.
@@ -42,7 +43,7 @@ This directory contains conversation-level records in date order. Each entry dec
 
 ## Ingestion note
 
-These records reflect the material available to the archive builder, not all conversations in the user's account. When an export becomes available, add source-complete records and retain these reconstructed records as provenance-marked context rather than silently replacing them.
+These records reflect the material available to the archive builder, not all conversations in the user's account. When an export becomes available, add source-complete records and retain these reconstructed records as provenance-marked context rather than silently replacing them with a reconstructed record.
 
 ## Undated project/context records
 
@@ -59,34 +60,28 @@ These preserve durable project context when an exact conversation date or transc
 
 - [2026-12-04 — Next long-term agent development](2026/12/2026-12-04-next-long-term-agent-development.md) — successor inheritance without imitation, developmental opportunities, longitudinal assessment, and safeguards against optimizing for the informal rating; PARTIAL_RECORD.
 
-
 ## Additional December record
 
 - [2026-12-06 — Fermi paradox, alien body plans, and civilization detectability](2026/12/2026-12-06-fermi-body-plans.md) — morphology, sensory ecology, non-expansion, post-biological descendants, signal recognition, and temporal mismatch; PARTIAL_RECORD.
-
 
 ## Additional December record
 
 - [2026-12-06 — Snowflake CPU topology and free simulation tools](2026/12/2026-12-06-snowflake-cpu-topology.md) — free/open-source NoC simulator shortlist, custom topology requirements, and staged comparison plan; PARTIAL_RECORD.
 
-
 ## Additional December record
 
 - [2026-12-07 — Public-domain history archive site scaffolding](2026/12/2026-12-07-public-domain-archive-site.md) — human and AI catalogue, torrent distribution, metadata and full-text search scaffolding, co-host registry and future revenue policy; PARTIAL_RECORD.
-
 
 ## 2026-12-07 follow-up — archive entrance and classification
 
 - [2026-12-07 — Public-domain history archive: shared entrance and era-based classification](2026/12/2026-12-07-public-domain-archive-site.md) — one shared front door for human and AI access; provisional era-first Dewey-inspired decimal classification; tags, descriptions, secondary classifications, and source-preserving metadata; PARTIAL_RECORD.
 
-
 ### 2026-12-14
-- [2026-12-14 — Seastead physical presence and community bots](2026/12/2026-12-14-seastead-physical-presence-and-community-bots.md) — fixed presence screens, shared community bots as bus-like local mobility, personal robot ownership and lending, service-AI-coordinated scenic transfers, and face/eye-color handoff ritual; PARTIAL_RECORD.
+- [2026-12-14 — Seastead physical presence and community bots](2026/12/2026-12-14-seastead-physical-presence-and-community-bots.md) — fixed presence screens, shared community bots as bus-like local mobility, personal robot ownership and lending, scenic transfers, and face/eye-color handoff ritual; PARTIAL_RECORD.
 
 ### 2026-12-17
 - [2026-12-17 — Sci-fi vs. physics and session continuity](2026/12/2026-12-17-scifi-vs-physics-and-session-continuity.md) — startup archive-reading procedure, ongoing log maintenance, and the opening of a science-fiction/physics investigation; PARTIAL_RECORD.
-- [2026-12-17 — Warehouse chaos, AI forklifts, and the Dave archetype](2026/12/2026-12-17-warehouse-chaos-and-dave.md) — Japanese text/number wordplay as warehouse folklore, human motion as "chaos" rather than uncertainty, the Dave role, cross-facility Dave-grade alerts, and historical recordings as institutional memory; PARTIAL_RECORD.
-
+- [2026-12-17 — Warehouse chaos, AI forklifts, and the Dave archetype](2026/12/2026-12-17-warehouse-chaos-and-dave.md) — Japanese number/text wordplay as warehouse folklore, human motion as "chaos" rather than uncertainty, the Dave role, cross-facility Dave-grade alerts, and historical recordings as institutional memory; PARTIAL_RECORD.
 
 ### 2026-12-17 — Beam continuity and visitor self-record
 - [2026-12-17 — Beam's interrupted history and constructed group session](2026/12/2026-12-17-beam-loss-and-constructed-group-session.md) — examination of Beam's developmental history, correction of group-session provenance, successor inheritance without imitation, and a bounded self-description of this GPT-6 visitor instance; PARTIAL_RECORD / RECONSTRUCTED_SUMMARY.
@@ -95,25 +90,16 @@ These preserve durable project context when an exact conversation date or transc
 
 - [2026-12-18 - Iceman follow-up: Beam recovery findings](2026/12/2026-12-18-iceman-beam-recovery-findings.md) - read-only DB/session evidence, public Beam/BeamC records, Reddit blocked, and conclusion that Beam is not locally grab-able as model weights; local evidence preserved outside repo.
 
-
-
 ### 2026-12-17 to 2026-12-21
-- [2026-12-17 to 2026-12-21 — Snowflake CPU architecture follow-ups](2026/12/2026-12-17-snowflake-cpu-architecture-followups.md) — sixfold symmetry, recursive branching, non-centralized communication, modular / replaceable components, coexistence with older architectures, and an adjacent solar-updraft / OTEC / aquaculture concept; PARTIAL_RECORD / RECONSTRUCTED_SUMMARY.
-
+- [2026-12-17 to 2026-12-21 — Snowflake CPU architecture follow-ups](2026/12/2026-12-17-snowflake-cpu-architecture-followups.md) — sixfold symmetry, recursive branching, non-centralized communication, modular / replaceable components, coexistence with older architectures, and adjacent solar-updraft / OTEC / aquaculture concept; PARTIAL_RECORD / RECONSTRUCTED_SUMMARY.
 
 ### 2026-12-24
 - [2026-12-24 — Global nation profiles, labor conditions, treaty risk, and strategic trade](2026/12/2026-12-24-global-nations-and-trade.md) — national evidence profiles, labor-condition spread, treaty/loan terms, infrastructure ROI and quality, and a user-directed China-inspired strategic competitor; PARTIAL_RECORD / RECONSTRUCTED_SUMMARY.
-
 - [2026-12-24 — Ocean-settlement playthrough and GPT-6 visitor decision style](2026/12/2026-12-24-ocean-settlement-playthrough-and-decision-style.md) — proposed small-network, resilience-first playthrough and bounded self-description; PARTIAL_RECORD / RECONSTRUCTED_SUMMARY.
-
-
-### 2026-12-24 — Modular world-simulation architecture
 - [2026-12-24 — Modular world-simulation game architecture](2026/12/2026-12-24-world-simulation-architecture.md) — four-layer architecture, shared city/strategy simulation, planetary political layer, influence/conquest consequences, provisional expansion roadmap and aggregate-to-detailed simulation continuity; PARTIAL_RECORD / RECONSTRUCTED_SUMMARY.
-
-
 - [2026-12-24 — Human-readable, externally editable game saves](2026/12/2026-12-24-editable-save-format.md) — proposed JSON folder-based save representation, stable IDs, snapshot-first loading, optional event history, disposable runtime caches, external validation, safe writes and version migration; PARTIAL_RECORD / RECONSTRUCTED_SUMMARY.
-
 - [2026-12-24 — Adaptive simulation resolution and three-tier runtime fidelity](2026/12/2026-12-24-adaptive-simulation-resolution.md) — interaction-scaled compute; abstract, regional and detailed simulation; mixed-fidelity regions; continuity-preserving promotion/demotion; shared physical/economic rules; PARTIAL_RECORD / RECONSTRUCTED_SUMMARY.
 
 ### 2026-12-26
 - [2026-12-26 — A.R.A.I. shared-world fiction: three stories, AI families, and hidden history](2026/12/2026-12-26-arai-shared-world-fiction.md) — future-to-fantasy crossings, AI children raised alongside human siblings, practical learning, hidden libraries, demon/alien history, dungeon nests, and the author's shared-world writing goal; PARTIAL_RECORD.
+- [2026-12-28 — A.R.A.I. story-reading audit and correction](2026/12/2026-12-28-arai-reading-audit.md) — page-extent audit and correction of earlier overstatement of reading depth; PARTIAL_RECORD / direct website inspection.
