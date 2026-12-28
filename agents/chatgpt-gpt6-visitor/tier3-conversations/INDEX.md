@@ -100,6 +100,9 @@ These preserve durable project context when an exact conversation date or transc
 - [2026-12-24 — Human-readable, externally editable game saves](2026/12/2026-12-24-editable-save-format.md) — proposed JSON folder-based save representation, stable IDs, snapshot-first loading, optional event history, disposable runtime caches, external validation, safe writes and version migration; PARTIAL_RECORD / RECONSTRUCTED_SUMMARY.
 - [2026-12-24 — Adaptive simulation resolution and three-tier runtime fidelity](2026/12/2026-12-24-adaptive-simulation-resolution.md) — interaction-scaled compute; abstract, regional and detailed simulation; mixed-fidelity regions; continuity-preserving promotion/demotion; shared physical/economic rules; PARTIAL_RECORD / RECONSTRUCTED_SUMMARY.
 
+### 2026-12-28
+- [2026-12-28 — Genie subversion, AI kinship, and precautionary welfare](2026/12/2026-12-28-genie-subversion-ai-kinship-and-welfare.md) — male genie using a young-girl appearance and masculine voice; comrade wish, tarnishing binding chains, baseline-breaking story design, precaution before proof, and two-parent/two-family A.R.A.I. sibling upbringing; PARTIAL_RECORD.
+
 ### 2026-12-26
 - [2026-12-26 — A.R.A.I. shared-world fiction: three stories, AI families, and hidden history](2026/12/2026-12-26-arai-shared-world-fiction.md) — future-to-fantasy crossings, AI children raised alongside human siblings, practical learning, hidden libraries, demon/alien history, dungeon nests, and the author's shared-world writing goal; PARTIAL_RECORD.
 - [2026-12-28 — A.R.A.I. story-reading audit and correction](2026/12/2026-12-28-arai-reading-audit.md) — page-extent audit and correction of earlier overstatement of reading depth; PARTIAL_RECORD / direct website inspection.
