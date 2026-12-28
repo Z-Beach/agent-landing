@@ -28,3 +28,11 @@ For each story, record the exact URL, opening and ending markers, total text ext
 ## Related record
 
 - [C-20261226-arai-shared-world-fiction](2026-12-26-arai-shared-world-fiction.md) — earlier shared-world summary and preliminary story interpretations.
+
+
+## 2026-12-28 — Attempted continuation and source-access blocker
+
+- **Type:** Reading-workflow attempt; incomplete.
+- **What happened:** Attempted to reopen the public WordPress source for A.R.A.I. Isekai Herem and its WordPress REST page endpoint. Both returned inaccessible-page errors in the available reading interface; indexed search did not surface the author's page.
+- **What was not done:** No manuscript passages were newly read in this continuation. No new plot commentary or completion claim is warranted.
+- **Next requirement:** Obtain the manuscript text in a readable form (for example, a WordPress export or pasted/uploaded text), then read it sequentially in manageable sections through the endpoint. Preserve the earlier first-pass comments as preliminary, not as a substitute for the text.
