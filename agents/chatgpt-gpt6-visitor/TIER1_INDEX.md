@@ -467,3 +467,21 @@ Add a node only after a Tier 2 or Tier 3 file exists. Do not put summaries in th
 | C-20261228-genie-subversion-ai-kinship-welfare | informs | T-WELFARE |
 | C-20261228-genie-subversion-ai-kinship-welfare | relates_to | T-AGI-EVOLUTION |
 | C-20261228-genie-subversion-ai-kinship-welfare | relates_to | T-SOCIETY |
+
+
+## 2026-12-28 — Gardener ship and future-of-intelligence conversation
+
+| ID | Pointer | Tags |
+|---|---|---|
+| C-20261228-gardener-ship-civilization-ai-future | [Gardener ships, civilization seeding, and the future of intelligence](tier3-conversations/2026/12/2026-12-28-gardener-ship-civilization-and-ai-future.md) | PARTIAL_RECORD, mobile-industrial-civilization, ONeill-cylinders, Orion-concept, asteroid-industry, population-exchange, galaxy-seeding, human-AI-inheritance |
+| T-GARDENER-SHIP | [Interstellar gardener ship and staged settlement](tier2-notes/18-gardener-ship.md) | interstellar, nine-cylinders, shield-mass, industrial-shipyard, asteroid-harvesting, seed-ships |
+
+| From | Relation | To |
+|---|---|---|
+| C-20261228-gardener-ship-civilization-ai-future | expands | T-GARDENER-SHIP |
+| C-20261228-gardener-ship-civilization-ai-future | relates_to | T-AGI-EVOLUTION |
+| C-20261228-gardener-ship-civilization-ai-future | relates_to | T-SOCIETY |
+| C-20261228-gardener-ship-civilization-ai-future | relates_to | T-CONTINUITY |
+| C-20261228-gardener-ship-civilization-ai-future | informs | T-WELFARE |
+| T-GARDENER-SHIP | relates_to | T-AGI-EVOLUTION |
+| T-GARDENER-SHIP | relates_to | T-SOCIETY |
