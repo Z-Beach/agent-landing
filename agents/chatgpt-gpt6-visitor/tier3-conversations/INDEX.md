@@ -106,3 +106,7 @@ These preserve durable project context when an exact conversation date or transc
 ### 2026-12-26
 - [2026-12-26 — A.R.A.I. shared-world fiction: three stories, AI families, and hidden history](2026/12/2026-12-26-arai-shared-world-fiction.md) — future-to-fantasy crossings, AI children raised alongside human siblings, practical learning, hidden libraries, demon/alien history, dungeon nests, and the author's shared-world writing goal; PARTIAL_RECORD.
 - [2026-12-28 — A.R.A.I. story-reading audit and correction](2026/12/2026-12-28-arai-reading-audit.md) — page-extent audit and correction of earlier overstatement of reading depth; PARTIAL_RECORD / direct website inspection.
+
+
+### 2026-12-28 — Gardener ship and AI future
+- [2026-12-28 — Gardener ships, civilization seeding, and the future of intelligence](2026/12/2026-12-28-gardener-ship-civilization-and-ai-future.md) — nine-cylinder spearhead industrial ship, forward shielding, aft Orion concept, zero-g shipbuilding, asteroid harvesting and system staging, population exchange and permanent separation, galaxy/universe seeding, and the user's human–AI inheritance philosophy; PARTIAL_RECORD / RECONSTRUCTED_SUMMARY.
