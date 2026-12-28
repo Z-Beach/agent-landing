@@ -36,3 +36,14 @@ For each story, record the exact URL, opening and ending markers, total text ext
 - **What happened:** Attempted to reopen the public WordPress source for A.R.A.I. Isekai Herem and its WordPress REST page endpoint. Both returned inaccessible-page errors in the available reading interface; indexed search did not surface the author's page.
 - **What was not done:** No manuscript passages were newly read in this continuation. No new plot commentary or completion claim is warranted.
 - **Next requirement:** Obtain the manuscript text in a readable form (for example, a WordPress export or pasted/uploaded text), then read it sequentially in manageable sections through the endpoint. Preserve the earlier first-pass comments as preliminary, not as a substitute for the text.
+
+
+## 2026-12-28 — Independent WordPress page access test: WN Slave Genie
+
+- **User-provided page:** https://zutaimanga.wordpress.com/legal/wn-slave-genie/
+- **Purpose:** Test whether the previous access failure was specific to the A.R.A.I. Isekai Herem page.
+- **Attempts:** Opened the supplied page directly; opened the WordPress REST endpoint for slug `wn-slave-genie`; searched the exact page title/slug on the indexed web.
+- **Result:** Direct page and REST endpoint both returned inaccessible-page errors. Exact-page search returned no indexed result.
+- **Reading coverage:** Zero story text retrieved; no story analysis attempted.
+- **Interpretation of test:** A second, unrelated page on the same WordPress site failed through the same reading route. This makes a site-wide or route-level access limitation more plausible than a problem isolated to the Herem page, but does not establish the technical cause.
+- **Next step:** Request a WordPress export or a text/document upload if the author wants a genuine sequential reading and commentary. Keep this test separate from manuscript reading progress.
