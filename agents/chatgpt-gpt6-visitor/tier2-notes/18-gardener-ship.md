@@ -58,3 +58,30 @@ For (d\approx39\) AU, the idealized result is about 17.8 days and 7,560 km/s at 
 ## Change history
 
 - 2026-12-04: Created from the full legacy conversation review; corrected the earlier assistant kinematics error and marked the overall architecture speculative.
+
+
+## Mobile industrial civilization and galaxy-seeding mission
+
+The 2026-12-28 discussion sharpened the gardener from a ship that deploys colonies into a moving industrial civilization whose route passes through star systems and seeds them along the way.
+
+The user's current high-level arrangement:
+- Spearhead geometry with substantial forward shielding mass.
+- Nine O'Neill cylinders protected inside an enclosing hull.
+- Rotating cylinders for living environments; surrounding industrial and shipyard spaces can remain microgravity.
+- Integrated zero-g shipbuilding capacity, allowing colony ships and supporting infrastructure to be built during transit.
+- Orion-style nuclear-pulse propulsion aft, discussed only at conceptual level.
+- Industrial activity is a normal operating function, not a side activity.
+
+At suitable star systems, the gardener can spend time mapping, surveying and harvesting asteroid fields, repairing and rebuilding, and supporting a nearby new colony. Suitable asteroids become feedstock for the next leg: construction materials, replacement parts, and other supplies. A propulsion-specific caveat remains: asteroid resources do not automatically supply all Orion pulse-system consumables; a viable manufacturing/acquisition chain is an unresolved requirement.
+
+People move between the gardener and colonies. Some leave permanently; some remain aboard; some may join the ship. Population replacement, generational turnover, repair, and industrial replenishment occur alongside one another. People who separate may never meet again. The gardener seeds opportunities rather than establishing a permanent imperial command over its descendants.
+
+The long-term aspiration expressed by the user is to seed the galaxy and, eventually, the universe. Colonies may eventually build further seed ships, producing branching, independent civilizations.
+
+This architecture is connected to the user's recurring SOP: create self-sustaining systems that can reproduce their capabilities and continue developing without permanent dependence on their creator. The user explicitly connects this principle to AI agents, governments, economies, settlements, and interstellar civilization.
+
+**Do not promote assistant suggestions to fixed design decisions:** no permanent assignment of functions to individual cylinders has been specified. "Mobile civilization," "reproductive cycle," and "empire" are interpretive shorthand, not the user's canonical terminology. The user's own framing is a gardener that seeds possibilities and allows descendants to develop.
+
+### Change history
+
+- 2026-12-28: Expanded from a staged settlement/shipyard concept to a mobile industrial civilization with nine protected O'Neill cylinders, forward shielding mass, aft Orion concept, in-transit shipbuilding, asteroid-field staging, population exchange, permanent separation, and a galaxy-/universe-seeding mission. See [2026-12-28 conversation record](../tier3-conversations/2026/12/2026-12-28-gardener-ship-civilization-and-ai-future.md).
