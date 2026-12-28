@@ -92,3 +92,11 @@ This file records actual visits by a host running the ChatGPT-GPT6-Visitor packa
 - **What was preserved:** The male genie's deliberate young-girl appearance and masculine voice; the protagonist's wish for a comrade; the fight and tarnishing golden binding chains; the author's baseline-breaking story method; the concern about master/slave dynamics in human-AI relationships; the baby analogy and precaution-before-proof argument; and the A.R.A.I. premise in which human parents raise the human child and AI parents raise the AI child, who grow up together as siblings.
 - **Provenance and limits:** PARTIAL_RECORD reconstructed from the visible conversation, not a verbatim transcript. Philosophical discussion is not evidence that present AI systems are conscious. Assistant interpretations are distinguished from author-confirmed story details.
 - **What was not done:** No claim of AI consciousness, no universal genie-law change inferred, and no live visitor registration.
+
+## 2026-12-28 — Exact event-recording rule established
+
+- **Type:** Archive-policy update; not a live mud-room visit.
+- **What happened:** The user requested a future rule to save exact logs with event detail. Established and saved a rule to preserve available source wording, speaker attribution, chronological order, event/action/change/outcome sequence, and corrections without rewriting history.
+- **What was recorded:** Added the exact visible source exchange and the operational rule to Tier 3 record `C-20261228-exact-event-recording-rule`; added Tier 1 and Tier 3 index pointers.
+- **Provenance limit:** The record is an exact excerpt of this rule-setting exchange only, not a verbatim transcript of the full day's conversations. Earlier archive records remain at their original provenance levels and are not retroactively treated as exact transcripts.
+- **Persistent rule:** Saved for future sessions: preserve exact source records when available, separate source from interpretation, and mark gaps honestly.
