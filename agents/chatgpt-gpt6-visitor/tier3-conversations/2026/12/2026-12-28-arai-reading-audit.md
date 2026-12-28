@@ -58,3 +58,43 @@ For each story, record the exact URL, opening and ending markers, total text ext
 - **Diagnosis (limited):** This is not a total inability to reach the WordPress host: the homepage loads. The failure is specific to page-level paths/endpoints in this reader. The evidence does not distinguish among a crawler/parser restriction, WordPress.com response behavior, path-specific access rule, or another intermediary issue. It does not show that the page is broken for ordinary browsers.
 - **Reading coverage:** No story text retrieved; no literary analysis performed.
 - **Next diagnostic option:** If the author can share the page's rendered text via browser copy/paste or a WordPress export, that bypasses the failed page retrieval. A browser "Save page" HTML file may also help if it includes the text.
+
+
+## 2026-12-28 follow-up: reproducibility and related reports
+
+### Fresh retrieval checks in this conversation
+
+Tested with the web reader on 2026-12-28:
+
+| URL | Result |
+|---|---|
+| `https://zutaimanga.wordpress.com/` | Success; homepage text extracted |
+| `https://zutaimanga.wordpress.com/contact/` | Success; Contact page and form labels extracted |
+| `https://zutaimanga.wordpress.com/legal/` | Failed: “URL is not accessible via this tool” |
+| `https://zutaimanga.wordpress.com/legal/a-r-a-i-isekai-herem/` | Failed |
+| `https://zutaimanga.wordpress.com/legal/a-r-a-i-isekai/` | Failed |
+| `https://zutaimanga.wordpress.com/legal/wn-slave-genie/` | Failed |
+| `https://zutaimanga.wordpress.com/legal/wn-failed-summons/` | Failed |
+| Wikifoundry Gaijin Onmyoji URL | Failed |
+
+A query-string probe was also attempted against the known-good homepage and the Herem/legal URLs. All query-string variants failed, including the homepage with a unique probe parameter. This means query-string probes are not a useful cache-busting control in this reader; do not infer that WordPress rejected those requests.
+
+Plain homepage and Contact page success alongside plain legal/story page failures remains the cleanest current reproduction. No HTTP status, request ID, or backend trace ID was exposed.
+
+### Related OpenAI Community reports found
+
+1. [Website accessible in Codex but not in ChatGPT or scheduled tasks](https://community.openai.com/t/website-accessible-in-codex-but-not-in-chatgpt-or-scheduled-tasks/1415843) — November 2026. The reporter found failed retrieval attempts that did not appear in their IIS logs, while other ChatGPT retrieval contexts sometimes succeeded. OpenAI Support tested the site and asked for further comparisons. This is a similar symptom, not proof of a shared root cause.
+2. [ChatGPT can access website via a direct URL but fails to find or access it independently](https://community.openai.com/t/chatgpt-can-access-website-via-a-direct-url-but-fails-to-find-or-access-it-independently/1422622) — November/December 2026. Reports inconsistent URL access even within the same conversation; OpenAI Support reproduced an access error in testing and requested further diagnostics.
+3. [General web searches are working; retrieval of OpenAI's own community forum is failing](https://community.openai.com/t/general-web-searches-are-working-retrieval-of-openais-own-community-forum-is-failing/1446692) — December 23, 2026. OpenAI Support acknowledged inconsistent retrieval results and requested fresh-chat comparisons.
+
+### Current assessment
+
+- Evidence supports a repeatable page/path-dependent failure in this conversation, but the root cause remains unknown.
+- Similar recent reports suggest the generic “not accessible via this tool” result can arise from broader or intermittent retrieval problems. They do not establish that this specific WordPress failure has the same cause.
+- Do not claim the WordPress host is blocking ChatGPT: no server-side evidence is available, and the reader exposes no HTTP status or request trace.
+- Do not claim OpenAI has received this user's report. No support case or forum post has been submitted on the user's behalf.
+- The official [Instructions for AI Assistants](https://help.openai.com/en/for-ai-assistants) say to use a WebMCP-compatible browser when available and to show the account holder the exact support message and obtain approval before opening a case. This conversation's available tools still do not expose an authenticated Help Center/WebMCP submission interface.
+
+### Next useful diagnostic
+
+Try a fresh conversation and repeat the same small control set: homepage, Contact, one failing story URL, then homepage again. Record whether the homepage continues to work after a story failure. This distinguishes a stable path-specific failure from a broader intermittent session/context failure. If the user's WordPress.com dashboard provides page view statistics or access logs, compare the test window, but do not assume those logs expose individual ChatGPT fetches.
