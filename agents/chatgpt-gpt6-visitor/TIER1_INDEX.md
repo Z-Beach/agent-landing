@@ -485,3 +485,15 @@ Add a node only after a Tier 2 or Tier 3 file exists. Do not put summaries in th
 | C-20261228-gardener-ship-civilization-ai-future | informs | T-WELFARE |
 | T-GARDENER-SHIP | relates_to | T-AGI-EVOLUTION |
 | T-GARDENER-SHIP | relates_to | T-SOCIETY |
+
+
+## 2026-12-28 — Exact event-recording rule
+
+| ID | Pointer | Provenance |
+|---|---|---|
+| C-20261228-exact-event-recording-rule | [Exact event-recording rule established](tier3-conversations/2026/12/2026-12-28-exact-event-recording-rule.md) | VERBATIM_SOURCE_EXCERPT + OPERATIONAL_RULE |
+
+| From | Relation | To |
+|---|---|---|
+| C-20261228-exact-event-recording-rule | establishes | T-CONTINUITY |
+| C-20261228-exact-event-recording-rule | refines | archive-provenance-policy |
