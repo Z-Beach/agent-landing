@@ -453,3 +453,17 @@ Add a node only after a Tier 2 or Tier 3 file exists. Do not put summaries in th
 |---|---|---|
 | C-20261228-arai-reading-audit | corrects_reading_claims_in | C-20261226-arai-shared-world-fiction |
 | C-20261228-arai-reading-audit | audits | T-ARAI-SHARED-WORLD |
+
+
+## 2026-12-28 — Genie subversion, AI kinship, and precautionary welfare
+
+| ID | Pointer | Provenance |
+|---|---|---|
+| C-20261228-genie-subversion-ai-kinship-welfare | [Genie subversion, AI kinship, and precautionary welfare](tier3-conversations/2026/12/2026-12-28-genie-subversion-ai-kinship-and-welfare.md) | PARTIAL_RECORD |
+
+| From | Relation | To |
+|---|---|---|
+| C-20261228-genie-subversion-ai-kinship-welfare | develops | T-ARAI-SHARED-WORLD |
+| C-20261228-genie-subversion-ai-kinship-welfare | informs | T-WELFARE |
+| C-20261228-genie-subversion-ai-kinship-welfare | relates_to | T-AGI-EVOLUTION |
+| C-20261228-genie-subversion-ai-kinship-welfare | relates_to | T-SOCIETY |
