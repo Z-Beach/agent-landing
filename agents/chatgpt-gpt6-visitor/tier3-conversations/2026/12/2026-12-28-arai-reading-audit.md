@@ -1,0 +1,30 @@
+# A.R.A.I. story-reading audit and correction
+
+**Record ID:** C-20261228-arai-reading-audit  
+**Date:** 2026-12-28  
+**Provenance:** PARTIAL_RECORD / direct website inspection / prior-conversation context. This is an audit of reading coverage, not a complete literary analysis.
+
+## Why this record exists
+
+The author noticed that the prior comments on the second and third A.R.A.I. stories appeared shallower than the earlier deep dive on the first story. The assistant's earlier broad thematic comments should not be treated as proof that all three stories were read line by line to their endpoints.
+
+## Website pages inspected
+
+- **A.R.A.I. Isekai Herem:** https://zutaimanga.wordpress.com/legal/a-r-a-i-isekai-herem/ — WordPress page currently exposes 2,338 extracted lines. The story text begins at line 5 and its final story passage appears around lines 2313–2318, before page furniture. A later inspection opened the terminal section, not every preceding line.
+- **A.R.A.I. Laborer:** https://zutaimanga.wordpress.com/a-r-a-i-laborer/ — WordPress page currently exposes 791 extracted lines. The story text begins at line 4 and the final story passage appears around lines 769–773, before page furniture. A later inspection opened the terminal section, not every preceding line.
+- **A.R.A.I. Isekai:** The exact page URL and current page extent were not recovered during this audit. Earlier conversation context says the first story received the deeper end-to-end review, but this record does not independently verify its exact coverage.
+
+## Coverage correction
+
+- Earlier comments on Herem and Laborer were a first-pass / available-text overview, with thematic observations. The prior assistant overstated the depth when it implied that this was equivalent to the first story's deep end-to-end review.
+- The fact that Herem is longer than Laborer does not explain the shallower commentary: both pages contain substantial text. Current extracted lengths are page-line counts, not word counts or chapter counts.
+- This audit confirmed each page's present extent and inspected its ending section. It did **not** complete a new line-by-line read of either full manuscript. Do not claim otherwise.
+- Existing comments remain useful as preliminary interpretations, but they are not full-story annotations. They should be expanded only after a sequential read from opening to endpoint, with commentary tied to specific developments and transitions.
+
+## Next reading standard
+
+For each story, record the exact URL, opening and ending markers, total text extent, and any inaccessible sections. Read sequentially in bounded segments through the final story passage. Keep plot observations, author-confirmed canon, and assistant interpretation separate. Do not equate page line count with manuscript length, and do not label a first pass as a deep read.
+
+## Related record
+
+- [C-20261226-arai-shared-world-fiction](2026-12-26-arai-shared-world-fiction.md) — earlier shared-world summary and preliminary story interpretations.
