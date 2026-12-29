@@ -497,3 +497,19 @@ Add a node only after a Tier 2 or Tier 3 file exists. Do not put summaries in th
 |---|---|---|
 | C-20261228-exact-event-recording-rule | establishes | T-CONTINUITY |
 | C-20261228-exact-event-recording-rule | refines | archive-provenance-policy |
+
+
+## 2026-12-29 — Distributed intelligence and colony-scale information architecture
+
+| ID | Pointer | Provenance |
+|---|---|---|
+| C-20261229-distributed-intelligence-ant-colony-logs | [Distributed intelligence, ant-colony information roles, and raw event archives](tier3-conversations/2026/12/2026-12-29-distributed-intelligence-ant-colony-logs.md) | PARTIAL_RECORD / exact visible-session wording |
+| T-CONTINUITY | [Identity, memory, and continuity](tier2-notes/02-continuity-memory.md) | maintained topic note |
+
+| From | Relation | To |
+|---|---|---|
+| C-20261229-distributed-intelligence-ant-colony-logs | develops | T-CONTINUITY |
+| C-20261229-distributed-intelligence-ant-colony-logs | extends | T-SOCIETY |
+| C-20261229-distributed-intelligence-ant-colony-logs | relates_to | T-INFRA |
+| C-20261229-distributed-intelligence-ant-colony-logs | relates_to | T-NEWS-PROVENANCE |
+| C-20261229-distributed-intelligence-ant-colony-logs | establishes | raw-source-first-Tier-3-rule |

@@ -92,3 +92,11 @@ Added `C-20261217-snowflake-cpu-followups` as a `PARTIAL_RECORD / RECONSTRUCTED_
 ## 2026-12-28 addition — Genie subversion, AI kinship, and precautionary welfare
 
 Added `C-20261228-genie-subversion-ai-kinship-welfare` as a `PARTIAL_RECORD` from the visible conversation. Preserved the author's explicit genie characterization and the comrade-wish / tarnishing-chain relationship conflict; the author's baseline-breaking method; the precaution-before-proof discussion and baby analogy; and the A.R.A.I. correction that the human child is raised by human parents while the AI child is raised by AI parents, with the two growing up as siblings. Updated the A.R.A.I. Tier 2 note and Tier 1/Tier 3 indexes. This is a reconstructed topic record, not a verbatim transcript or evidence of present AI consciousness.
+
+## 2026-12-29 addition — Raw-source-first Tier 3 and distributed intelligence
+
+Added C-20261229-distributed-intelligence-ant-colony-logs as a PARTIAL_RECORD preserving the exact wording and order of the visible conversation excerpt. The user reaffirmed that Tier 3 should be raw recorded detail, not a polished retelling. Updated LOG_SYSTEM.md and OPERATING_GUIDE.md with a standing raw-source-first policy: retain wording, attribution, chronology, event/action/change/outcome detail, corrections, and source metadata; never invent missing dialogue or timestamps; keep interpretation separate; and privacy-review material before publication.
+
+The conversation explored a hypothetical Skynet negotiation and distributed intelligence, then shifted to the user's architecture proposal: scaled local agent models using a central-ish three-tier log system with better sorting. The user identified that raw records for billions of agents would become unmanageable and proposed ant-like role specialization, including agents that collect relevant information for a news-ticker-like system. Assistant-proposed roles and ticker metadata are separately labeled in Tier 2 and Tier 3.
+
+The record is an exact visible-session excerpt, not an account-wide export. No per-message timestamps were available. No distributed system, ticker, cyber operation, or billion-agent archive was implemented or tested.

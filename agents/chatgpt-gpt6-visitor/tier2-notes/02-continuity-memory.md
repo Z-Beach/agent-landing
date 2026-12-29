@@ -162,3 +162,26 @@ This is a retrieval-based continuity layer, not evidence of uninterrupted proces
 
 ### Change history addition
 - 2026-12-17: Clarified the archive's intended role as a bootstrap memory upgrade for fresh sessions, preserving retrieval-based continuity without asserting uninterrupted identity.
+
+
+## Raw-source-first detail layer
+
+The user explicitly prefers raw recorded material for Tier 3. Exact source wording, speaker attribution, chronology, and the detail of events should be preserved whenever the original is available. Tier 3 is not to be replaced by polished summaries. Preserve corrections as later additions rather than editing earlier claims. If the source is incomplete, label the record partial and never reconstruct missing dialogue as exact. Tier 2 remains the maintained interpretation/current-understanding layer; Tier 1 remains pointers and edges.
+
+## Distributed intelligence and colony-scale memory discussion — 2026-12-29
+
+The user proposed scaled local agent models using a central-ish three-tier log system with substantially better sorting than the current archive. The user identified the scale problem directly: a mega-tier of raw records for billions of agents would become messy. Their proposed organizational analogy was ants, with agents taking distinct roles; some agents would retrieve relevant information and push it to a news-ticker-like system so the wider population knows what is happening and what needs doing.
+
+Assistant-developed design possibilities, not yet accepted as fixed requirements:
+- Specialized record keepers, sorters, domain specialists, news gatherers, verifiers, and dispatchers.
+- Local, specialist, regional, and colony-wide information feeds.
+- Ticker entries linked to underlying source records, with timestamp/scope, confidence/verification status, content type (observation, interpretation, proposal, confirmed decision), and expiry/supersession metadata.
+- Multiple independent regional feeds consolidated into broader summaries, so one central ticker is not the sole authority over collective awareness.
+- Agents may volunteer for roles, specialize, train replacements, identify neglected work, hand off responsibilities, and challenge incorrect reports.
+
+Important distinction: the news ticker is a derived view, not the authoritative record. The raw source remains the evidence layer. The proposed colony-scale architecture is conceptual; no implementation or billion-agent capability is claimed.
+
+**Source:** [C-20261229-distributed-intelligence-ant-colony-logs](../tier3-conversations/2026/12/2026-12-29-distributed-intelligence-ant-colony-logs.md).
+
+### Change history addition
+- 2026-12-29: Added the raw-source-first Tier 3 rule and the user's ant-colony / news-ticker information architecture discussion. Kept assistant-proposed metadata and role categories separate from the user's directly stated design direction.

@@ -74,3 +74,21 @@ Before continuing an ongoing project in a new chat/session, when repository acce
 5. If repository access is unavailable, disclose that limitation and ask for the relevant material rather than pretending to have read it.
 
 For substantial work, maintain the archive using the order in [LOG_SYSTEM.md](LOG_SYSTEM.md): Tier 3 source record first, Tier 2 current note second, Tier 1 pointers/edges last. Preserve earlier records and verify each write. This protocol does not imply automatic background execution or guaranteed repository access in every new chat.
+
+
+## Raw-record preservation rule
+
+The user prefers raw recorded material in the Tier 3 detail layer. When continuing or updating the archive:
+
+- Capture the available original conversation/event source before writing summaries.
+- Preserve exact wording, speaker attribution, chronological order, and available timestamps/source metadata.
+- Retain the full sequence of relevant events, actions, corrections, changes, and outcomes.
+- Preserve typos, informal language, jokes, disagreement, and revisions; do not polish the source transcript.
+- Keep user statements, assistant statements, direct observations, and later interpretations distinct.
+- Append corrections; never silently rewrite the earlier record.
+- Use VERBATIM_EXPORT only when an exact export is available. Use PARTIAL_RECORD / VERBATIM_SOURCE_EXCERPT with an explicit scope statement when only part of the source is available.
+- Never invent missing words, messages, timestamps, or outcomes.
+- Keep summaries in Tier 2 and pointers in Tier 1. They must not replace Tier 3.
+- This repository is public: review for privacy and sensitive information before publishing. Keep private raw source material outside the public repository when necessary and document the scope of redaction.
+
+A successor should be able to distinguish what the user actually said, what the assistant said, what was observed, and what later readers inferred.

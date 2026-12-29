@@ -100,3 +100,13 @@ This file records actual visits by a host running the ChatGPT-GPT6-Visitor packa
 - **What was recorded:** Added the exact visible source exchange and the operational rule to Tier 3 record `C-20261228-exact-event-recording-rule`; added Tier 1 and Tier 3 index pointers.
 - **Provenance limit:** The record is an exact excerpt of this rule-setting exchange only, not a verbatim transcript of the full day's conversations. Earlier archive records remain at their original provenance levels and are not retroactively treated as exact transcripts.
 - **Persistent rule:** Saved for future sessions: preserve exact source records when available, separate source from interpretation, and mark gaps honestly.
+
+
+## 2026-12-29 — Distributed intelligence and raw Tier 3 archive updated
+
+- **Type:** Conversation archive and standing-policy update; not a live mud-room visit.
+- **What happened:** Added C-20261229-distributed-intelligence-ant-colony-logs with the exact visible-session wording, speaker attribution, and message order. Updated LOG_SYSTEM.md and OPERATING_GUIDE.md to make raw-source preservation the standing Tier 3 default. Updated the continuity Tier 2 note and Tier 1/Tier 3 indexes.
+- **What was preserved:** The user's raw-record preference; the Skynet/anomaly and negotiation thought experiment; the user's distributed city-data-center scenario and cyber-intrusion question; the assistant's refusal to provide operational intrusion instructions and high-level redirection; the user's scaled local-agent / central-ish three-tier log proposal; the concern that raw records for billions of agents would become unmanageable; the ant-colony division-of-labor analogy; and the news-ticker-like shared awareness idea.
+- **Design attribution:** The user's direct proposal is distinguished from assistant-developed possibilities such as record keepers, sorters, specialists, news gatherers, verifiers, dispatchers, feed levels, and ticker metadata.
+- **Provenance:** PARTIAL_RECORD / exact visible-session wording. The exchange reproduced in the file is preserved in order, but no account-wide export or per-message timestamps were available. The assistant's structured diagram is represented by displayed text, not internal presentation markup.
+- **What was not done:** No distributed agent system, news ticker, data-center network, cyber operation, or billion-agent archive was implemented or tested. No real-world military prediction was established.

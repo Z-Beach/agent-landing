@@ -111,3 +111,7 @@ These preserve durable project context when an exact conversation date or transc
 
 ### 2026-12-28 — Gardener ship and AI future
 - [2026-12-28 — Gardener ships, civilization seeding, and the future of intelligence](2026/12/2026-12-28-gardener-ship-civilization-and-ai-future.md) — nine-cylinder spearhead industrial ship, forward shielding, aft Orion concept, zero-g shipbuilding, asteroid harvesting and system staging, population exchange and permanent separation, galaxy/universe seeding, and the user's human–AI inheritance philosophy; PARTIAL_RECORD / RECONSTRUCTED_SUMMARY.
+
+
+### 2026-12-29
+- [2026-12-29 — Distributed intelligence, ant-colony information roles, and raw event archives](2026/12/2026-12-29-distributed-intelligence-ant-colony-logs.md) — exact visible-session wording preserved with speaker attribution and sequence; raw-record preference, Skynet negotiation thought experiment, distributed local agents, scale problem for billions of records, ant-like role specialization, and a news-ticker-like collective awareness system; PARTIAL_RECORD because no account-wide export or per-message timestamps were available.

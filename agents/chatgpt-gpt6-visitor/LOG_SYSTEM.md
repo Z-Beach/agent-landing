@@ -58,3 +58,23 @@ This archive currently combines recent conversation context visible in the worki
 4. Check links and provenance labels.
 5. Append a dated change entry.
 6. Commit the complete related update together where possible.
+
+
+## Raw-source-first Tier 3 rule (standing)
+
+The user's preferred detail layer is **raw recorded source**, not a retelling. When the original conversation, event log, or source artifact is available and may be retained:
+
+1. Preserve the source wording, speaker/source attribution, and chronological order.
+2. Preserve typos, unusual phrasing, jokes, disagreements, corrections, uncertainty, and changes of mind. Do not silently clean up or normalize the record.
+3. Record the sequence of events, actions, changes, and outcomes. Do not reduce an event to only its conclusion.
+4. Preserve assistant statements as assistant statements and user statements as user statements. Keep interpretation, editorial commentary, and later analysis outside the raw transcript or in explicitly labeled sections.
+5. If a statement is later corrected, retain the original statement and append the correction with its date and provenance. Never rewrite the original to match the correction.
+6. Preserve available source metadata (conversation/source ID, date, timestamps when actually available, message order, export details, and documented redactions). Never invent missing timestamps or dialogue.
+7. Mark an incomplete source PARTIAL_RECORD; say exactly what portion is available. Never reconstruct missing dialogue and label it verbatim.
+8. Use VERBATIM_EXPORT only for an exact source export. If only the visible current-session exchange is available, label it PARTIAL_RECORD or VERBATIM_SOURCE_EXCERPT as appropriate and state the scope.
+9. Do not let Tier 2 summaries replace or overwrite Tier 3 source records. Tier 2 may interpret and organize; Tier 1 points to records and relationships.
+10. Because this repository is public, apply privacy review before publishing raw material. Preserve the exact source privately when public disclosure is not appropriate; document redactions and exclusions without exposing private content.
+
+**Tier roles:** Tier 1 points. Tier 2 interprets and organizes current understanding. Tier 3 preserves the source history.
+
+For structured source material that cannot be reproduced safely or usefully as plain text, retain the original file or a faithful source artifact and link it from the Tier 3 record. Do not claim a normalized rendering is byte-for-byte identical to the original.
