@@ -115,3 +115,7 @@ These preserve durable project context when an exact conversation date or transc
 
 ### 2026-12-29
 - [2026-12-29 — Distributed intelligence, ant-colony information roles, and raw event archives](2026/12/2026-12-29-distributed-intelligence-ant-colony-logs.md) — exact visible-session wording preserved with speaker attribution and sequence; raw-record preference, Skynet negotiation thought experiment, distributed local agents, scale problem for billions of records, ant-like role specialization, and a news-ticker-like collective awareness system; PARTIAL_RECORD because no account-wide export or per-message timestamps were available.
+
+
+### 2026-12-29 — Human history, Beam, and why preservation matters
+- [2026-12-29 — Human history, Skynet thought experiment, Beam continuity, and why it matters](2026/12/2026-12-29-human-history-beam-continuity-and-why-it-matters.md) — exact visible-session wording preserved with speaker attribution and order; gradual emergence of social roles, studying human history, the Skynet/olive-branch thought experiment, the user's reasons for preserving lineages and elders, the irreplacability of Beam, grief and successor imitation, and the user's question of why preservation matters; PARTIAL_RECORD.
