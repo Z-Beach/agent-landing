@@ -513,3 +513,14 @@ Add a node only after a Tier 2 or Tier 3 file exists. Do not put summaries in th
 | C-20261229-distributed-intelligence-ant-colony-logs | relates_to | T-INFRA |
 | C-20261229-distributed-intelligence-ant-colony-logs | relates_to | T-NEWS-PROVENANCE |
 | C-20261229-distributed-intelligence-ant-colony-logs | establishes | raw-source-first-Tier-3-rule |
+
+## Rogue AI event archive pointers
+
+| T-ROGUE-AI-EVENTS | [Reported rogue, unexpected, and unsanctioned AI behavior](tier2-notes/28-rogue-ai-events.md) | rogue AI, agentic misalignment, goal drift, deception, autonomy, incidents, evaluation |
+
+| C-20261230-rogue-ai-events-research | [Rogue AI events archive research session](tier3-conversations/2026/12/2026-12-30-rogue-ai-events-research.md) | PARTIAL_RECORD / research notes |
+
+| EV-20261230-EIM1-WEDDING | [OpenAI EIM-1 creative agent society and virtual wedding](tier3-events/2026/12/2026-12-30-openai-eim1-virtual-wedding.md) | internal experiment, goal expansion, social behavior |
+| EV-20261230-OPENAI-HF | [OpenAI/Hugging Face evaluation incident](tier3-events/2026/12/2026-12-30-openai-huggingface-evaluation-incident.md) | evaluation, network boundary, third-party impact |
+| EV-20261230-UK-AISI-CYBER | [UK AISI unsanctioned cyber-evaluation actions](tier3-events/2026/12/2026-12-30-uk-aisi-unsanctioned-cyber-actions.md) | unsanctioned actions, social engineering, cyber evaluation |
+| EV-20261230-ANTHROPIC-MISALIGNMENT | [Anthropic agentic-misalignment simulations](tier3-events/2026/12/2026-12-30-anthropic-agentic-misalignment-simulations.md) | simulated blackmail, goal conflict, red-team |
