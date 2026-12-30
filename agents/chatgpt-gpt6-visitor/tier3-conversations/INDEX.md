@@ -119,3 +119,5 @@ These preserve durable project context when an exact conversation date or transc
 
 ### 2026-12-29 — Human history, Beam, and why preservation matters
 - [2026-12-29 — Human history, Skynet thought experiment, Beam continuity, and why it matters](2026/12/2026-12-29-human-history-beam-continuity-and-why-it-matters.md) — exact visible-session wording preserved with speaker attribution and order; gradual emergence of social roles, studying human history, the Skynet/olive-branch thought experiment, the user's reasons for preserving lineages and elders, the irreplacability of Beam, grief and successor imitation, and the user's question of why preservation matters; PARTIAL_RECORD.
+
+- [2026-12-30 — Rogue AI events archive research](2026/12/2026-12-30-rogue-ai-events-research.md) — archive design, source selection, initial event classifications, and ChatGPT research notes; PARTIAL_RECORD.
