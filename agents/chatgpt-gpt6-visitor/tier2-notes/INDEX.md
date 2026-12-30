@@ -48,3 +48,5 @@ Update the topic note when the best current understanding changes. Add dated cha
 - [T-ADAPTIVE-SIM — Adaptive simulation resolution and runtime fidelity](26-world-simulation-architecture.md#adaptive-simulation-resolution-and-runtime-fidelity) — interaction-scaled abstract, regional and detailed simulation; mixed-fidelity regions and continuity-preserving transitions.
 
 - [T-ARAI-SHARED-WORLD — A.R.A.I. shared-world fiction and generational AI families](27-arai-shared-world-fiction.md) — three linked stories, future-to-fantasy crossings, AI sibling/family premise, hidden libraries, demon nests, and shared authorship.
+
+- [T-ROGUE-AI-EVENTS — Reported rogue, unexpected, and unsanctioned AI behavior](28-rogue-ai-events.md) — sourced case catalogue distinguishing deployed incidents, internal experiments, controlled evaluations, simulations, and human-enabled misuse.
