@@ -85,3 +85,38 @@ This architecture is connected to the user's recurring SOP: create self-sustaini
 ### Change history
 
 - 2026-12-28: Expanded from a staged settlement/shipyard concept to a mobile industrial civilization with nine protected O'Neill cylinders, forward shielding mass, aft Orion concept, in-transit shipbuilding, asteroid-field staging, population exchange, permanent separation, and a galaxy-/universe-seeding mission. See [2026-12-28 conversation record](../tier3-conversations/2026/12/2026-12-28-gardener-ship-civilization-and-ai-future.md).
+
+
+## 2026-12-31 clarification — exact spear-tip geometry and industrial gaps
+
+The user corrected the prior broad description and restated the physical layout explicitly:
+
+- The spear tip is a **shaped dumb mass used as a shield**.
+- Behind the shield are **nine O'Neill cylinders in a hex-diamond pattern**.
+- A hull is clad over all nine cylinders.
+- The enclosed spaces between the cylinders form a **breathable zero-g environment** intended for industrial work.
+- Those shielded gaps are used to build colony ships, which are then sent to seed new planets.
+- At the rear, a shock system holds/supports the Orion drive.
+- The user proposes using multiple grades of nuclear pulse units so thrust can vary from pulse to pulse.
+
+This clarification should take precedence over any assistant-generated alternative geometry. Do not assign permanent functions to individual cylinders unless the user later specifies them. The user described the gaps as breathable and zero-g; detailed pressure-boundary layout, fire/industrial separation, radiation protection, and structural engineering remain open.
+
+## Biosphere purpose and living seed stocks
+
+The user emphasized that a gardener ship is a **chunk of Earth** intended to leave behind seeds that grow into their own copies of Earth. It carries many ecosystems, many populations, and many different needs. Farms are not only food factories: maintaining living plant populations allows ongoing reproduction and helps keep seed stocks viable for longer than simply storing seeds. This is a living, evolving biological reserve, not just a frozen cargo archive.
+
+## Propulsion reserve and return-first mission rule
+
+The user proposed an illustrative mass budget: 100k total mass, 75 fuel, 25 ship; spend 50 fuel to accelerate and retain 25 for braking. The user's stated preference is to keep the additional unspent fuel as contingency capacity rather than consume it for more acceleration. It may be needed for unforeseen problems, a return trajectory, a gravity-assist/slingshot home, or because there may be no refueling station at the destination.
+
+The user summarized the mission philosophy as: **"the trip aint done till we are all home"**.
+
+The user also expects an Orion-class gardener ship to carry the tools and industrial capability to make its own propulsion fuel/supplies. The precise nuclear fuel cycle, feedstocks, production chain, and pulse-unit design remain unspecified. Do not treat "can mine and manufacture" as proof that every required nuclear material can be produced locally.
+
+**Important accounting note:** "100k mass" was the user's conceptual example; kilograms were introduced by the assistant as an illustrative unit and were not specified by the user. The example is not a verified vehicle mass or performance calculation.
+
+See [2026-12-31 visible-session transcript and clarification](../tier3-conversations/2026/12/2026-12-31-spear-tipped-gardener-ship-clarification.md).
+
+### Change history
+
+- 2026-12-31: Added user's explicit geometry, breathable zero-g industrial spaces, colony-ship shipyard role, biosphere/seed viability purpose, variable-pulse Orion concept, onboard propulsion-supply expectation, and reserve/return-first mission philosophy.
