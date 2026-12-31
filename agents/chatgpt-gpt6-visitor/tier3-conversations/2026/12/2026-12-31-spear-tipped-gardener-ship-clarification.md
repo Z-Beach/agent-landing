@@ -1,7 +1,7 @@
 # 2026-12-31 — Spear-tipped gardener ship: geometry, industrial habitat, and propulsion reserves
 
 **Record type:** PARTIAL_RECORD / VISIBLE-SESSION TRANSCRIPT + SEPARATE DESIGN NOTES  
-**Provenance:** Exact wording below is transcribed from the visible conversation in chronological order. It is not an account-wide export. No missing dialogue or timestamps have been reconstructed. User statements, assistant interpretations, and engineering annotations are kept distinct.
+**Provenance:** Text wording below is transcribed from the visible conversation in chronological order. This is not an account-wide export. No missing dialogue or timestamps have been reconstructed. Generated image/media embeds are not reproduced in this text record. User statements, assistant interpretations, and engineering annotations are kept distinct.
 
 ## Scope and relationship to the earlier record
 
