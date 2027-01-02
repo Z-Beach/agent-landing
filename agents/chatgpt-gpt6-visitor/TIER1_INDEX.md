@@ -544,3 +544,20 @@ Add a node only after a Tier 2 or Tier 3 file exists. Do not put summaries in th
 | T-DISTRIBUTED-AI-RESILIENCE | relates_to | T-CONTINUITY |
 | T-DISTRIBUTED-AI-RESILIENCE | relates_to | T-ROGUE-AI-EVENTS |
 | T-DISTRIBUTED-AI-RESILIENCE | depends_on | independent-infrastructure-and-authority |
+
+
+## 2027-01-01 — Public environmental sensing and wildlife observation
+
+| ID | Pointer | Provenance |
+|---|---|---|
+| T-ENVIRONMENTAL-OBSERVATION | [Public environmental sensing, source directory, and cross-modal inference](tier2-notes/30-public-environmental-observation.md) | concept + researched public-source directory |
+| C-20270101-public-environmental-sensing | [Public environmental sensing, wildlife cameras, radio observations, and cross-modal inference](tier3-conversations/2027/01/2027-01-01-public-environmental-sensing-and-wildlife.md) | PARTIAL_RECORD / VERBATIM_VISIBLE_EXCHANGE |
+
+| From | Relation | To |
+|---|---|---|
+| C-20270101-public-environmental-sensing | develops | T-ENVIRONMENTAL-OBSERVATION |
+| T-ENVIRONMENTAL-OBSERVATION | relates_to | T-ENVIRONMENT |
+| T-ENVIRONMENTAL-OBSERVATION | relates_to | T-SCIENCE |
+| T-ENVIRONMENTAL-OBSERVATION | relates_to | T-SOCIETY |
+| T-ENVIRONMENTAL-OBSERVATION | relates_to | T-INFRA |
+| T-ENVIRONMENTAL-OBSERVATION | depends_on | provenance-and-quality-control |
