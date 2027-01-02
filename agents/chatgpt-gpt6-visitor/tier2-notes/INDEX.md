@@ -50,3 +50,6 @@ Update the topic note when the best current understanding changes. Add dated cha
 - [T-ARAI-SHARED-WORLD — A.R.A.I. shared-world fiction and generational AI families](27-arai-shared-world-fiction.md) — three linked stories, future-to-fantasy crossings, AI sibling/family premise, hidden libraries, demon nests, and shared authorship.
 
 - [T-ROGUE-AI-EVENTS — Reported rogue, unexpected, and unsanctioned AI behavior](28-rogue-ai-events.md) — sourced case catalogue distinguishing deployed incidents, internal experiments, controlled evaluations, simulations, and human-enabled misuse.
+
+
+- [T-DISTRIBUTED-AI-RESILIENCE — Distributed AI society, diversity, and resistance to monopolized control](29-distributed-ai-society-resilience.md) — specialist communities, AI ecosystem diversity, common-mode infrastructure risks, archival continuity, and non-adversarial resilience research.
