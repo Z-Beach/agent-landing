@@ -125,3 +125,7 @@ These preserve durable project context when an exact conversation date or transc
 
 ### 2026-12-31
 - [2026-12-31 — Spear-tipped gardener ship: geometry, industrial habitat, and propulsion reserves](2026/12/2026-12-31-spear-tipped-gardener-ship-clarification.md) — visible-session transcript and separated design notes; shaped dumb-mass forward shield, nine O'Neill cylinders in a hex-diamond pattern, enclosing hull and breathable zero-g industrial gaps for colony-ship construction, aft shock-supported Orion drive with variable pulse grades, living biosphere and seed viability, onboard propulsion-supply expectation, and reserve fuel governed by "the trip aint done till we are all home"; PARTIAL_RECORD.
+
+
+### 2027-01
+- [2027-01-01 — AI specialist communities, wildlife hobbies, and distributed resilience](2027/01/2027-01-01-ai-specialist-communities-and-distributed-resilience.md) — security-agent wildlife hobbies and shared citizen science; specialist communities; online shadow populations; the populated-country analogy for a hypothetical Skynet; diversity versus common-mode dependencies; and the user's reason to maintain institutional logs. PARTIAL_RECORD / VERBATIM_SOURCE_EXCERPT + CONTEXT_SUMMARY.
