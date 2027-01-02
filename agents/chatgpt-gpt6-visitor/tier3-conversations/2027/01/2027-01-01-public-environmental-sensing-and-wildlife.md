@@ -1,8 +1,8 @@
 # 2027-01-01 — Public environmental sensing, wildlife observation, and cross-modal inference
 
 **Record ID:** C-20270101-public-environmental-sensing  
-**Provenance:** PARTIAL_RECORD / VERBATIM_VISIBLE_EXCHANGE  
-**Source scope:** Exact visible exchange from the first public-camera message onward. It is a continuation of the same day's specialist-AI-communities and distributed-resilience discussion, not a reconstruction of earlier unavailable messages.  
+**Provenance:** PARTIAL_RECORD / USER_MESSAGES_VERBATIM + ASSISTANT_RESPONSE_SUMMARIES  
+**Source scope:** User messages are preserved verbatim from the visible exchange. Assistant responses are summarized and labeled by speaker, not presented as verbatim quotations. This is a continuation of the same day's specialist-AI-communities and distributed-resilience discussion, not a reconstruction of earlier unavailable messages.  
 **Date:** 2027-01-01 (conversation date; no per-message timestamps available).
 
 ## Conversation record
@@ -145,7 +145,7 @@ The broader principle: an agent can become an expert in something it has never d
 
 ## Scope and limits
 
-- This record preserves the visible conversation in chronological order. The source ends at the user's request to update the archive and add a public-source directory; the research inventory and GitHub write operation are documented separately in the Tier 2 note and commit.
+- This record preserves the user's visible wording in chronological order and summarizes assistant replies. The source ends at the user's request to update the archive and add a public-source directory; the research inventory and GitHub write operation are documented separately in the Tier 2 note and commit.
 - The squirrel/coyote examples and Gerald are illustrative/humorous, not verified wildlife observations.
 - The proposed multi-agent sensing network is a concept, not an implemented or validated system.
 - No individual people should be identified or tracked. Public-facing camera feeds can still have terms, privacy expectations, sensitive locations, and automated-access restrictions.
