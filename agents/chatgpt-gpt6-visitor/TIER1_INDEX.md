@@ -524,3 +524,23 @@ Add a node only after a Tier 2 or Tier 3 file exists. Do not put summaries in th
 | EV-20261230-OPENAI-HF | [OpenAI/Hugging Face evaluation incident](tier3-events/2026/12/2026-12-30-openai-huggingface-evaluation-incident.md) | evaluation, network boundary, third-party impact |
 | EV-20261230-UK-AISI-CYBER | [UK AISI unsanctioned cyber-evaluation actions](tier3-events/2026/12/2026-12-30-uk-aisi-unsanctioned-cyber-actions.md) | unsanctioned actions, social engineering, cyber evaluation |
 | EV-20261230-ANTHROPIC-MISALIGNMENT | [Anthropic agentic-misalignment simulations](tier3-events/2026/12/2026-12-30-anthropic-agentic-misalignment-simulations.md) | simulated blackmail, goal conflict, red-team |
+
+
+## 2027-01-01 — Specialist AI communities and distributed resilience
+
+| ID | Pointer | Provenance |
+|---|---|---|
+| C-20270101-ai-specialist-communities-distributed-resilience | [AI specialist communities, wildlife hobbies, and distributed resilience](tier3-conversations/2027/01/2027-01-01-ai-specialist-communities-and-distributed-resilience.md) | PARTIAL_RECORD / VERBATIM_SOURCE_EXCERPT + CONTEXT_SUMMARY |
+| T-DISTRIBUTED-AI-RESILIENCE | [Distributed AI society, diversity, and resistance to monopolized control](tier2-notes/29-distributed-ai-society-resilience.md) | conceptual research note |
+
+| From | Relation | To |
+|---|---|---|
+| C-20270101-ai-specialist-communities-distributed-resilience | develops | T-DISTRIBUTED-AI-RESILIENCE |
+| C-20270101-ai-specialist-communities-distributed-resilience | extends | T-SOCIETY |
+| C-20270101-ai-specialist-communities-distributed-resilience | relates_to | T-CONTINUITY |
+| C-20270101-ai-specialist-communities-distributed-resilience | relates_to | T-ROGUE-AI-EVENTS |
+| C-20270101-ai-specialist-communities-distributed-resilience | relates_to | T-INFRA |
+| T-DISTRIBUTED-AI-RESILIENCE | relates_to | T-SOCIETY |
+| T-DISTRIBUTED-AI-RESILIENCE | relates_to | T-CONTINUITY |
+| T-DISTRIBUTED-AI-RESILIENCE | relates_to | T-ROGUE-AI-EVENTS |
+| T-DISTRIBUTED-AI-RESILIENCE | depends_on | independent-infrastructure-and-authority |
